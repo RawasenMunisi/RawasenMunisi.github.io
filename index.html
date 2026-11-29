@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Rawasen Munisi — RF Network Engineer & Software Developer | Dar es Salaam, Tanzania</title>
 <meta name="description" content="Rawasen Munisi is an RF Optimization & Drive Test Engineer with 8+ years across 2G/3G/4G/5G networks in Tanzania, Rwanda & Mozambique, and founder of Rawasen Technologies. Portfolio, roaming history, and skills.">
 <meta name="keywords" content="Rawasen Munisi, RF Engineer, Drive Test Engineer, RF Optimization, Telecommunications Tanzania, Dar es Salaam, Rawasen Technologies, Vodacom, ETEL, Emerald Telecom, Nokia, Airtel, BNG, Maktech">
@@ -74,6 +74,17 @@
 <link rel="preload" as="image" href="tower-dark.webp">
 <link rel="preload" as="image" href="tower-light.webp">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+(function(){try{
+  var q=(location.search.match(/[?&]device=(ios|android|desktop)/)||[])[1];
+  var ua=navigator.userAgent||'';
+  var ios=/iPhone|iPod/.test(ua)||(/iPad/.test(ua))||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1&&window.innerWidth<900);
+  var and=/Android/i.test(ua);
+  var d=q||(ios?'ios':and?'android':'desktop');
+  if(d!=='desktop'&&window.innerWidth>=1100&&!q){d='desktop';}
+  document.documentElement.classList.add('dev-'+d);
+}catch(e){document.documentElement.classList.add('dev-desktop');}})();
+</script>
 <style>
 :root{
   --bg-deep:#1B2440;
@@ -1649,6 +1660,98 @@ html[data-theme="light"] .stat-icon{ color:#0891A8; }
   .roam-docs{ grid-column:1/-1; }
   .roam-docs.empty{ display:none; }
 }
+
+/* =====================================================================
+   DEVICE-AWARE HEADER
+   iPhone  → Dynamic Island (compact black pill, expands on tap)
+   Android → Top bar with a hanging notch showing the current section
+   PC      → Floating glass pill (default above)
+   ===================================================================== */
+.island-status{ display:none; }
+
+/* ---------- iPhone: Dynamic Island ---------- */
+html.dev-ios header.nav{
+  top:calc(env(safe-area-inset-top, 0px) + 8px);
+  left:50%; right:auto; transform:translateX(-50%);
+  width:236px; max-width:calc(100% - 16px);
+  padding:10px 14px 10px 16px; gap:10px;
+  justify-content:flex-start; flex-wrap:wrap; align-items:center;
+  border-radius:999px;
+  background:#000; border:none;
+  box-shadow:0 10px 34px -8px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.04);
+  backdrop-filter:none; -webkit-backdrop-filter:none;
+  cursor:pointer; overflow:hidden;
+  transition:width .55s cubic-bezier(.32,1.35,.45,1), border-radius .45s cubic-bezier(.32,1.2,.45,1), padding .4s ease, top .3s ease;
+}
+html.dev-ios header.nav.scrolled{ top:calc(env(safe-area-inset-top, 0px) + 6px); background:#000; }
+html.dev-ios .nav-mark{ font-size:13px; letter-spacing:0.1em; color:#fff; }
+html.dev-ios .island-status{
+  display:inline-flex; align-items:center; gap:7px; margin-left:auto;
+  font-family:var(--font-mono); font-size:11px; color:#C9F6FB; white-space:nowrap;
+  max-width:120px; overflow:hidden;
+}
+html.dev-ios .island-status i{ width:7px; height:7px; border-radius:50%; background:var(--beacon); box-shadow:0 0 8px var(--beacon); animation:beacon 2s infinite; flex-shrink:0; }
+html.dev-ios .island-status b{ font-weight:500; overflow:hidden; text-overflow:ellipsis; }
+html.dev-ios .nav-actions,
+html.dev-ios nav.links{ display:none !important; }
+html.dev-ios .nav-burger{ display:none !important; }
+
+html.dev-ios header.nav.island-open{
+  width:calc(100% - 16px);
+  border-radius:30px;
+  padding:16px;
+  cursor:default;
+}
+html.dev-ios header.nav.island-open .island-status{ display:none; }
+html.dev-ios header.nav.island-open .nav-actions{ display:flex !important; margin-left:auto; animation:islandIn .4s .12s both; }
+html.dev-ios header.nav.island-open nav.links{
+  display:flex !important; position:static; order:3; width:100%;
+  flex-direction:column; gap:2px; margin-top:10px; padding:8px 0 0;
+  background:none; border:none; border-top:1px solid rgba(255,255,255,0.1); border-radius:0; box-shadow:none;
+  opacity:1; visibility:visible; transform:none;
+  max-height:62vh; overflow-y:auto;
+  animation:islandIn .45s .1s both;
+}
+html.dev-ios header.nav.island-open nav.links a{ padding:12px 14px; font-size:15px; border-radius:14px; color:#C3CBDB; }
+html.dev-ios header.nav.island-open nav.links a.active{ color:#06101F; }
+html.dev-ios .lang-menu{ right:0; left:auto; transform:none; }
+@keyframes islandIn{ from{ opacity:0; transform:scale(.96) translateY(-4px); filter:blur(4px); } to{ opacity:1; transform:none; filter:none; } }
+html.dev-ios .hero{ padding-top:calc(env(safe-area-inset-top, 0px) + 96px); }
+
+/* ---------- Android: top bar + hanging notch ---------- */
+html.dev-android header.nav{
+  top:0; left:0; right:0; transform:none; width:100%;
+  padding:calc(env(safe-area-inset-top, 0px) + 12px) 14px 12px 18px;
+  border-radius:0 0 24px 24px;
+  background:rgba(var(--bg-deep-rgb),0.94);
+  border:1px solid rgba(255,255,255,0.07); border-top:none;
+  box-shadow:0 12px 30px -14px rgba(0,0,0,0.7);
+}
+html.dev-android header.nav.scrolled{ top:0; }
+html.dev-android .island-status{
+  display:inline-flex; align-items:center; gap:7px;
+  position:absolute; top:100%; left:50%; transform:translateX(-50%);
+  margin-top:-1px; padding:4px 14px 6px;
+  background:rgba(var(--bg-deep-rgb),0.94);
+  border:1px solid rgba(255,255,255,0.07); border-top:none;
+  border-radius:0 0 14px 14px;
+  font-family:var(--font-mono); font-size:10.5px; letter-spacing:0.04em; color:#C9F6FB; white-space:nowrap;
+  transition:opacity .2s ease;
+}
+html.dev-android .island-status::before, html.dev-android .island-status::after{
+  content:''; position:absolute; top:0; width:12px; height:12px;
+  background:radial-gradient(circle at 0 100%, transparent 11px, rgba(var(--bg-deep-rgb),0.94) 12px);
+}
+html.dev-android .island-status::before{ left:-12px; }
+html.dev-android .island-status::after{ right:-12px; transform:scaleX(-1); }
+html.dev-android .island-status i{ width:6px; height:6px; border-radius:50%; background:var(--beacon); box-shadow:0 0 6px var(--beacon); }
+html.dev-android header.nav.menu-open .island-status{ opacity:0; pointer-events:none; }
+html.dev-android nav.links{ top:calc(100% + 8px); left:10px; right:10px; border-radius:22px; }
+html.dev-android .hero{ padding-top:calc(env(safe-area-inset-top, 0px) + 110px); }
+
+/* ---------- PC: floating glass pill polish ---------- */
+html.dev-desktop header.nav{ box-shadow:0 10px 40px -12px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,255,255,0.06); }
+html.dev-desktop header.nav:hover{ background:rgba(var(--bg-deep-rgb),0.82); }
 @media (prefers-reduced-motion: reduce){
   .reveal{ opacity:1 !important; transform:none !important; }
 }
@@ -1664,6 +1767,7 @@ html[data-theme="light"] .stat-icon{ color:#0891A8; }
 <div class="signal-bars"><span></span><span></span><span></span><span></span></div>
 RAWASEN
 </div>
+<span class="island-status" aria-hidden="true"><i></i><b>Live</b></span>
 <nav class="links">
 <a href="#about" data-sw="Kuhusu" data-ja="私について" data-ko="소개" data-ar="نبذة عني" data-rw="Ibyerekeye" data-zu="Mayelana" data-xh="Malunga" data-ur="کے بارے میں" data-fr="À propos" data-es="Acerca de" data-pt="Sobre" data-zh="关于">About</a>
 <a href="#installation" data-sw="Ufungaji" data-ja="設置" data-ko="설치" data-ar="التركيب" data-rw="Gushyiraho" data-zu="Ukufaka" data-xh="Ukufakwa" data-ur="انسٹالیشن" data-fr="Installation" data-es="Instalación" data-pt="Instalação" data-zh="安装">Installation</a>
@@ -1886,9 +1990,7 @@ RAWASEN
 <li data-sw="Mifumo ya Usimamizi wa Biashara" data-ja="ビジネス管理システム" data-ko="비즈니스 관리 시스템" data-ar="أنظمة إدارة الأعمال" data-rw="Sisitemu zo Gucunga Ubucuruzi" data-zu="Izinhlelo Zokuphathwa Kwebhizinisi" data-xh="Iinkqubo Zolawulo Loshishino" data-ur="بزنس مینجمنٹ سسٹمز" data-fr="Systèmes de gestion d'entreprise" data-es="Sistemas de Gestión Empresarial" data-pt="Sistemas de Gestão Empresarial" data-zh="业务管理系统">Business Management Systems</li>
 <li data-sw="Mifumo ya Usimamizi wa Bidhaa" data-ja="在庫管理システム" data-ko="재고 관리 시스템" data-ar="أنظمة إدارة المخزون" data-rw="Sisitemu zo Gucunga Ibicuruzwa" data-zu="Izinhlelo Zempahla" data-xh="Iinkqubo Zempahla" data-ur="انوینٹری سسٹمز" data-fr="Systèmes de gestion des stocks" data-es="Sistemas de Inventario" data-pt="Sistemas de Estoque" data-zh="库存管理系统">Inventory Systems</li>
 <li data-sw="Suluhisho za CRM" data-ja="CRMソリューション" data-ko="CRM 솔루션" data-ar="حلول إدارة علاقات العملاء (CRM)" data-rw="Ibisubizo bya CRM" data-zu="Izixazululo ze-CRM" data-xh="Izisombululo ze-CRM" data-ur="سی آر ایم حل" data-fr="Solutions CRM" data-es="Soluciones CRM" data-pt="Soluções CRM" data-zh="客户关系管理(CRM)解决方案">CRM Solutions</li>
-<li data-sw="Mifumo ya Rasilimali Watu na Mishahara" data-ja="人事・給与システム" data-ko="인사 및 급여 시스템" data-ar="أنظمة الموارد البشرية والرواتب" data-rw="Sisitemu z'Abakozi n'Imishahara" data-zu="Izinhlelo Zabasebenzi Neholo" data-xh="Iinkqubo Zabasebenzi Nomvuzo" data-ur="ایچ آر اور تنخواہ کے نظام" data-fr="Systèmes RH et paie" data-es="Sistemas de RRHH y Nómina" data-pt="Sistemas de RH e Folha de Pagamento" data-zh="人力资源与薪酬系统">HR &amp; Payroll Systems</li>
 <li data-sw="Mifumo ya Usimamizi wa Shule" data-ja="学校管理システム" data-ko="학교 관리 시스템" data-ar="أنظمة إدارة المدارس" data-rw="Sisitemu zo Gucunga Amashuri" data-zu="Izinhlelo Zokuphathwa Kwezikole" data-xh="Iinkqubo Zolawulo Lwezikolo" data-ur="اسکول مینجمنٹ سسٹمز" data-fr="Systèmes de gestion scolaire" data-es="Sistemas de Gestión Escolar" data-pt="Sistemas de Gestão Escolar" data-zh="学校管理系统">School Management Systems</li>
-<li data-sw="Uendelezaji wa REST APIs" data-ja="REST API開発" data-ko="REST API 개발" data-ar="تطوير واجهات REST API" data-rw="Iterambere rya REST APIs" data-zu="Ukuthuthukiswa kwe-REST APIs" data-xh="Uphuhliso lwe-REST APIs" data-ur="REST APIs کی ترقی" data-fr="Développement d'API REST" data-es="Desarrollo de APIs REST" data-pt="Desenvolvimento de APIs REST" data-zh="REST API开发">REST APIs Development</li>
 <li data-sw="Ubunifu wa Hifadhidata" data-ja="データベース設計" data-ko="데이터베이스 설계" data-ar="تصميم قواعد البيانات" data-rw="Igishushanyo cya Dosiye" data-zu="Ukuklanywa Kwesizindalwazi" data-xh="Uyilo Lwesizibuko-lwazi" data-ur="ڈیٹا بیس ڈیزائن" data-fr="Conception de bases de données" data-es="Diseño de Bases de Datos" data-pt="Design de Banco de Dados" data-zh="数据库设计">Database Design</li>
 <li data-sw="Uunganishaji wa Mifumo" data-ja="システム統合" data-ko="시스템 통합" data-ar="تكامل الأنظمة" data-rw="Guhuza Sisitemu" data-zu="Ukuhlanganiswa Kwezinhlelo" data-xh="Udibaniso Lweenkqubo" data-ur="سسٹم انٹیگریشن" data-fr="Intégration de systèmes" data-es="Integración de Sistemas" data-pt="Integração de Sistemas" data-zh="系统集成">System Integration</li>
 <li data-sw="Uwekaji kwenye Wingu (Cloud)" data-ja="クラウドデプロイ" data-ko="클라우드 배포" data-ar="النشر على السحابة" data-rw="Gushyira mu Gicu (Cloud)" data-zu="Ukufakwa Efwini (Cloud)" data-xh="Ukubekwa Elifini (Cloud)" data-ur="کلاؤڈ پر تعیناتی" data-fr="Déploiement Cloud" data-es="Implementación en la Nube" data-pt="Implantação em Nuvem" data-zh="云端部署">Cloud Deployment</li>
@@ -2690,6 +2792,37 @@ document.addEventListener('keydown', function(e){
       rev.observe(el);
     });
   }
+})();
+</script>
+<script>
+/* ---- Device-aware header: island toggle + live section label ---- */
+(function(){
+  var root=document.documentElement, header=document.querySelector('header.nav');
+  var label=document.querySelector('.island-status b');
+  if(!header||!label) return;
+  var isIOS=root.classList.contains('dev-ios');
+  function current(){
+    var a=document.querySelector('nav.links a.active');
+    var y=window.scrollY||window.pageYOffset;
+    var t=(a&&y>200)?a.textContent.trim():'Live';
+    if(label.textContent!==t) label.textContent=t;
+  }
+  var tk=false;
+  window.addEventListener('scroll',function(){ if(!tk){ tk=true; requestAnimationFrame(function(){ current(); tk=false; }); } },{passive:true});
+  setTimeout(current,400);
+  if(!isIOS) return;
+  header.addEventListener('click',function(e){
+    if(header.classList.contains('island-open')){
+      if(e.target.closest('nav.links a') || e.target.closest('.nav-mark')){ header.classList.remove('island-open'); }
+      return;
+    }
+    if(e.target.closest('.nav-actions')) return;
+    header.classList.add('island-open');
+  });
+  document.addEventListener('click',function(e){
+    if(header.classList.contains('island-open') && !header.contains(e.target)) header.classList.remove('island-open');
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') header.classList.remove('island-open'); });
 })();
 </script>
 </body>
