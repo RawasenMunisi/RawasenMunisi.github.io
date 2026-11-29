@@ -73,7 +73,7 @@
 <link rel="preconnect" href="https://afrotel-group.com">
 <link rel="preload" as="image" href="tower-dark.webp">
 <link rel="preload" as="image" href="tower-light.webp">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg-deep:#1B2440;
@@ -215,7 +215,7 @@ header.nav{
 .signal-bars span:nth-child(3){ height:11px; animation-delay:0.3s; }
 .signal-bars span:nth-child(4){ height:14px; animation-delay:0.45s; }
 @keyframes pulse{ 0%,100%{ opacity:0.35; } 50%{ opacity:1; } }
-nav.links{ display:flex; gap:22px; font-size:12px; white-space:nowrap; color:var(--text-muted); font-family:'IBM Plex Mono', monospace; text-shadow: 0 1px 4px rgba(0,0,0,0.5); }
+nav.links{ display:flex; gap:30px; font-size:12.5px; color:var(--text-muted); font-family:'IBM Plex Mono', monospace; text-shadow: 0 1px 4px rgba(0,0,0,0.5); }
 nav.links a:hover{ color:var(--cyan); }
 
 .theme-toggle{
@@ -519,7 +519,7 @@ h1.headline .accent{ color:var(--cyan); }
 
 /* ===== ABOUT ===== */
 /* subtle code texture on every section that isn't showing the tower photo */
-.about, .bands, .project, .clients, .handover, .cloudran, .hobbies, .contact{
+.about, .bands, .project, .clients, .handover, .cloudran, .hobbies, .contact, .certs{
   background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyODAiIGhlaWdodD0iMjgwIj4KICA8ZyBmaWxsPSIjNENEOUU4IiBmaWxsLW9wYWNpdHk9IjAuMTAiIGZvbnQtZmFtaWx5PSJJQk0gUGxleCBNb25vLCBtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTIiPgogICAgPHRleHQgeD0iOCIgeT0iMjAiPjAxMDAxPC90ZXh0PgogICAgPHRleHQgeD0iMTE4IiB5PSIyMCI+R0VUIC9yZjwvdGV4dD4KICAgIDx0ZXh0IHg9IjgiIHk9IjUwIj4weDNGMkE8L3RleHQ+CiAgICA8dGV4dCB4PSIxNjAiIHk9IjUwIj57IH08L3RleHQ+CiAgICA8dGV4dCB4PSIzNCIgeT0iODAiPmZuIG9wdGltaXplKCk8L3RleHQ+CiAgICA8dGV4dCB4PSI4IiB5PSIxMTAiPmNvbnN0IGtwaSA9PC90ZXh0PgogICAgPHRleHQgeD0iMTgyIiB5PSIxMTAiPjEwMTEwPC90ZXh0PgogICAgPHRleHQgeD0iNjQiIHk9IjE0MCI+cmV0dXJuIHRydWU7PC90ZXh0PgogICAgPHRleHQgeD0iOCIgeT0iMTcwIj5pbXBvcnQgcmY8L3RleHQ+CiAgICA8dGV4dCB4PSIxNjAiIHk9IjE3MCI+YXN5bmM8L3RleHQ+CiAgICA8dGV4dCB4PSIxMiIgeT0iMjAwIj53aGlsZSgxKTo8L3RleHQ+CiAgICA8dGV4dCB4PSIxNDAiIHk9IjIwMCI+MHhBNDwvdGV4dD4KICAgIDx0ZXh0IHg9IjQ0IiB5PSIyMzAiPi8vIEtQSSBvazwvdGV4dD4KICAgIDx0ZXh0IHg9IjgiIHk9IjI2MCI+MDExMTA8L3RleHQ+CiAgICA8dGV4dCB4PSIxNzIiIHk9IjI2MCI+ZGIoLTkyKTwvdGV4dD4KICA8L2c+Cjwvc3ZnPgo=");
   background-repeat:repeat;
   background-size:280px 280px;
@@ -532,7 +532,8 @@ html[data-theme="light"] .clients,
 html[data-theme="light"] .handover,
 html[data-theme="light"] .cloudran,
 html[data-theme="light"] .hobbies,
-html[data-theme="light"] .contact{
+html[data-theme="light"] .contact,
+html[data-theme="light"] .certs{
   background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyODAiIGhlaWdodD0iMjgwIj4KICA8ZyBmaWxsPSIjMDg5MUE4IiBmaWxsLW9wYWNpdHk9IjAuMTQiIGZvbnQtZmFtaWx5PSJJQk0gUGxleCBNb25vLCBtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTIiPgogICAgPHRleHQgeD0iOCIgeT0iMjAiPjAxMDAxPC90ZXh0PgogICAgPHRleHQgeD0iMTE4IiB5PSIyMCI+R0VUIC9yZjwvdGV4dD4KICAgIDx0ZXh0IHg9IjgiIHk9IjUwIj4weDNGMkE8L3RleHQ+CiAgICA8dGV4dCB4PSIxNjAiIHk9IjUwIj57IH08L3RleHQ+CiAgICA8dGV4dCB4PSIzNCIgeT0iODAiPmZuIG9wdGltaXplKCk8L3RleHQ+CiAgICA8dGV4dCB4PSI4IiB5PSIxMTAiPmNvbnN0IGtwaSA9PC90ZXh0PgogICAgPHRleHQgeD0iMTgyIiB5PSIxMTAiPjEwMTEwPC90ZXh0PgogICAgPHRleHQgeD0iNjQiIHk9IjE0MCI+cmV0dXJuIHRydWU7PC90ZXh0PgogICAgPHRleHQgeD0iOCIgeT0iMTcwIj5pbXBvcnQgcmY8L3RleHQ+CiAgICA8dGV4dCB4PSIxNjAiIHk9IjE3MCI+YXN5bmM8L3RleHQ+CiAgICA8dGV4dCB4PSIxMiIgeT0iMjAwIj53aGlsZSgxKTo8L3RleHQ+CiAgICA8dGV4dCB4PSIxNDAiIHk9IjIwMCI+MHhBNDwvdGV4dD4KICAgIDx0ZXh0IHg9IjQ0IiB5PSIyMzAiPi8vIEtQSSBvazwvdGV4dD4KICAgIDx0ZXh0IHg9IjgiIHk9IjI2MCI+MDExMTA8L3RleHQ+CiAgICA8dGV4dCB4PSIxNzIiIHk9IjI2MCI+ZGIoLTkyKTwvdGV4dD4KICA8L2c+Cjwvc3ZnPgo=");
   background-repeat:repeat;
   background-size:280px 280px;
@@ -987,38 +988,676 @@ html[data-theme="light"] .footer-credit .logo-light{ display:block; }
 @media (prefers-reduced-motion: reduce){
   *{ animation:none !important; transition:none !important; }
 }
-.gallery{ }
-.gal-filters{ display:flex; flex-wrap:wrap; gap:10px; margin:0 0 26px; }
-.gal-filter{ font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--text-muted); background:transparent; border:1px solid var(--line); border-radius:20px; padding:8px 16px; cursor:pointer; transition:all .2s ease; min-height:36px; }
-.gal-filter:hover{ color:var(--text-primary); border-color:var(--cyan); }
-.gal-filter.active{ color:var(--bg-deep); background:var(--cyan); border-color:var(--cyan); }
-.gal-grid{ columns:3 280px; column-gap:16px; }
-.gal-item{ position:relative; display:block; width:100%; margin:0 0 16px; padding:0; border:1px solid var(--line); border-radius:10px; overflow:hidden; cursor:zoom-in; background:var(--bg-panel); break-inside:avoid; }
-.gal-item img{ display:block; width:100%; height:auto; transition:transform .5s ease; }
-.gal-item:hover img{ transform:scale(1.04); }
-.gal-item:hover{ border-color:var(--cyan); }
-.gal-cap{ position:absolute; left:0; right:0; bottom:0; padding:28px 14px 12px; text-align:left; font-family:'IBM Plex Mono', monospace; font-size:11px; color:#fff; background:linear-gradient(transparent, rgba(0,0,0,.72)); opacity:0; transform:translateY(6px); transition:all .25s ease; }
-.gal-item:hover .gal-cap, .gal-item:focus-visible .gal-cap{ opacity:1; transform:none; }
-.gal-play{ position:absolute; left:50%; top:50%; width:58px; height:58px; margin:-29px 0 0 -29px; border-radius:50%; background:rgba(0,0,0,.55); border:2px solid var(--cyan); }
-.gal-play::after{ content:""; position:absolute; left:22px; top:16px; border-style:solid; border-width:13px 0 13px 20px; border-color:transparent transparent transparent #fff; }
-.gal-lightbox{ position:fixed; inset:0; z-index:2000; display:none; align-items:center; justify-content:center; background:rgba(5,8,20,.92); backdrop-filter:blur(6px); }
-.gal-lightbox.open{ display:flex; }
-.gal-lb-figure{ margin:0; max-width:92vw; display:flex; flex-direction:column; align-items:center; gap:12px; }
-.gal-lb-media video{ width:min(92vw, 960px); }
-.gal-lb-media img, .gal-lb-media video{ display:block; max-width:92vw; max-height:80vh; border-radius:10px; box-shadow:0 0 0 1px rgba(76,217,232,.2); background:#000; }
-.gal-lb-cap{ font-family:'IBM Plex Mono', monospace; font-size:12px; color:#cfd6e4; text-align:center; }
-.gal-lb-close, .gal-lb-nav{ position:absolute; background:rgba(255,255,255,.06); color:#fff; border:1px solid rgba(255,255,255,.18); border-radius:50%; width:48px; height:48px; font-size:22px; line-height:1; cursor:pointer; }
-.gal-lb-close{ top:18px; right:18px; font-size:16px; }
-.gal-lb-nav{ top:50%; margin-top:-24px; font-size:30px; }
-.gal-lb-nav.prev{ left:18px; } .gal-lb-nav.next{ right:18px; }
-.gal-lb-close:hover, .gal-lb-nav:hover{ border-color:var(--cyan); color:var(--cyan); }
-@media (max-width:1240px){ nav.links{ gap:14px; font-size:11px; } }
-@media (max-width:1060px){ nav.links{ gap:10px; font-size:10.5px; } }
-@media (max-width:640px){ .gal-grid{ columns:2 150px; column-gap:10px; } .gal-item{ margin-bottom:10px; } .gal-lb-nav{ top:auto; bottom:18px; margin:0; } }
+
+/* =====================================================================
+   MODERN REFRESH (v2) — design layer only.
+   Background photos/textures above are untouched; this block restyles
+   type, cards, buttons, nav and motion on top of them.
+   ===================================================================== */
+:root{
+  --font-display:'Space Grotesk', system-ui, sans-serif;
+  --font-body:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:'JetBrains Mono', 'IBM Plex Mono', monospace;
+  --radius-sm:10px;
+  --radius:16px;
+  --radius-lg:22px;
+  --glass:rgba(var(--bg-panel-rgb),0.55);
+  --glass-strong:rgba(var(--bg-panel-rgb),0.78);
+  --glass-border:rgba(255,255,255,0.09);
+  --shadow-soft:0 1px 0 rgba(255,255,255,0.04) inset, 0 10px 30px -12px rgba(0,0,0,0.45);
+  --shadow-lift:0 1px 0 rgba(255,255,255,0.06) inset, 0 24px 50px -18px rgba(0,0,0,0.6), 0 0 0 1px rgba(76,217,232,0.25);
+  --grad-accent:linear-gradient(120deg, var(--cyan) 0%, var(--beacon) 100%);
+  --ease-out:cubic-bezier(.22,1,.36,1);
+}
+:root[data-theme="light"]{
+  --glass:rgba(255,255,255,0.62);
+  --glass-strong:rgba(255,255,255,0.82);
+  --glass-border:rgba(18,23,42,0.08);
+  --shadow-soft:0 1px 0 rgba(255,255,255,0.7) inset, 0 10px 30px -14px rgba(18,23,42,0.22);
+  --shadow-lift:0 1px 0 rgba(255,255,255,0.8) inset, 0 22px 44px -18px rgba(18,23,42,0.30), 0 0 0 1px rgba(8,145,168,0.30);
+}
+
+/* ---------- Typography ---------- */
+body{
+  font-family:var(--font-body);
+  font-size:15.5px;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
+  letter-spacing:-0.005em;
+}
+h1, h2, h3, .wig-title, .exp-title, .proj-title, .band-name, .roam-op, .stat-num, .p-name, .node-title, .id-card-name{
+  font-family:var(--font-display);
+  letter-spacing:-0.02em;
+}
+.eyebrow, .stat-title, .band-freq, .roam-vendor, .proj-duration, .proj-meta, .kpi-grid, .scope-label,
+.freq-scale, .freq-unit, .db-scale, .scope-footer, .hero-meta, .wig-list li, .exp-list li,
+.client-group-label, .node-label, .mission-tagline, .handover-note code, .roam-row.head, .roam-now,
+.id-badge-btn, .portrait-info, .lang-trigger, .lang-menu .lang-btn, .hobby-chips li,
+.contact-card-primary, .contact-card-secondary, .contact-card-simple a, .contact-links a, footer,
+.qr-card-caption, .qr-card-link, .id-card-grid div, .id-card-role, .id-card-org, .id-card-id{
+  font-family:var(--font-mono);
+}
+.wig-list li, .exp-list li{ font-family:var(--font-body); font-size:13px; }
+
+/* Eyebrow becomes a soft pill */
+.eyebrow{
+  display:inline-flex; width:fit-content;
+  padding:6px 14px 6px 12px;
+  border-radius:999px;
+  background:rgba(76,217,232,0.08);
+  border:1px solid rgba(76,217,232,0.22);
+  font-size:11px; letter-spacing:0.14em; font-weight:500;
+  backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+}
+.eyebrow-noblink{ padding-left:14px; }
+
+h1.headline{
+  font-weight:700;
+  font-size:clamp(36px, 5vw, 66px);
+  line-height:1.04;
+  letter-spacing:-0.035em;
+}
+h1.headline .accent{
+  background:var(--grad-accent);
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent;
+}
+.hero-sub{ font-size:17px; line-height:1.7; max-width:600px; }
+
+.section-head{ margin-bottom:52px; }
+.section-head h2{
+  font-weight:700;
+  font-size:clamp(28px, 3.6vw, 46px);
+  line-height:1.1;
+  letter-spacing:-0.03em;
+  max-width:820px;
+}
+.section-head p{ font-size:16px; line-height:1.7; max-width:620px; margin-top:14px; }
+
+/* ---------- Header: floating glass pill ---------- */
+.scan-beam{ height:2px; opacity:0.55; }
+.scroll-progress{
+  position:fixed; top:0; left:0; height:2px; width:100%; z-index:101;
+  background:var(--grad-accent);
+  transform-origin:0 50%; transform:scaleX(0);
+  pointer-events:none;
+}
+header.nav{
+  top:14px; left:50%; right:auto;
+  transform:translateX(-50%);
+  width:min(1240px, calc(100% - 28px));
+  padding:10px 12px 10px 22px;
+  border-radius:999px;
+  background:rgba(var(--bg-deep-rgb),0.55);
+  border:1px solid rgba(255,255,255,0.08);
+  box-shadow:0 10px 40px -12px rgba(0,0,0,0.55);
+  backdrop-filter:blur(16px) saturate(1.4);
+  -webkit-backdrop-filter:blur(16px) saturate(1.4);
+  transition:background .3s ease, box-shadow .3s ease, padding .3s var(--ease-out), top .3s var(--ease-out);
+}
+header.nav.scrolled{
+  top:10px;
+  background:rgba(var(--bg-deep-rgb),0.82);
+  box-shadow:0 14px 44px -14px rgba(0,0,0,0.7);
+}
+.nav-mark{ font-family:var(--font-display); font-weight:700; font-size:15px; letter-spacing:0.08em; text-shadow:none; }
+nav.links{
+  gap:2px; font-family:var(--font-body); font-size:13px; font-weight:500;
+  text-shadow:none; color:var(--text-muted);
+}
+nav.links a{
+  padding:8px 12px; border-radius:999px;
+  transition:color .2s ease, background .2s ease;
+  white-space:nowrap;
+}
+nav.links a:hover{ color:var(--text-primary); background:rgba(255,255,255,0.06); }
+nav.links a.active{ color:#0A0E1A; background:var(--cyan); }
+.nav-actions{ display:flex; align-items:center; gap:8px; flex-shrink:0; }
+.theme-toggle, .lang-trigger, .nav-burger{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+}
+.theme-toggle{ width:36px; height:36px; }
+.lang-trigger{ border-radius:999px; padding:9px 13px; }
+.lang-menu{ border-radius:14px; padding:8px; top:calc(100% + 12px); }
+.lang-menu .lang-btn{ border-radius:8px; font-family:var(--font-body); font-size:13px; }
+.nav-burger{
+  display:none;
+  width:36px; height:36px; border-radius:50%;
+  align-items:center; justify-content:center; flex-direction:column; gap:4px;
+  cursor:pointer; color:var(--text-primary);
+}
+.nav-burger span{ display:block; width:15px; height:1.6px; background:currentColor; border-radius:2px; transition:transform .25s var(--ease-out), opacity .2s; }
+header.nav.menu-open .nav-burger span:nth-child(1){ transform:translateY(5.6px) rotate(45deg); }
+header.nav.menu-open .nav-burger span:nth-child(2){ opacity:0; }
+header.nav.menu-open .nav-burger span:nth-child(3){ transform:translateY(-5.6px) rotate(-45deg); }
+
+/* Tighter nav on medium screens so all links fit */
+@media (max-width:1280px) and (min-width:1101px){
+  nav.links a{ padding:7px 9px; font-size:12.5px; }
+}
+@media (max-width:1100px){
+  .nav-burger{ display:inline-flex; }
+  nav.links{
+    display:flex !important;
+    position:absolute; top:calc(100% + 10px); left:0; right:0;
+    flex-direction:column; gap:2px;
+    padding:10px;
+    border-radius:20px;
+    background:#121a30;
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0 24px 50px -16px rgba(0,0,0,0.75);
+    backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+    opacity:0; visibility:hidden; transform:translateY(-6px);
+    transition:opacity .22s ease, transform .22s var(--ease-out), visibility .22s;
+    max-height:75vh; overflow-y:auto;
+  }
+  header.nav.menu-open nav.links{ opacity:1; visibility:visible; transform:none; }
+  nav.links a{ padding:12px 16px; font-size:14.5px; border-radius:12px; }
+}
+@media (max-width:860px){
+  header.nav{ padding:8px 8px 8px 16px; top:10px; width:calc(100% - 20px); }
+}
+
+/* ---------- Buttons ---------- */
+.btn{
+  border-radius:999px;
+  padding:14px 26px;
+  font-family:var(--font-body); font-weight:600; font-size:14px; letter-spacing:0;
+  border:1px solid transparent;
+  background:var(--grad-accent); color:#06101F;
+  box-shadow:0 10px 28px -10px rgba(76,217,232,0.55);
+  transition:transform .25s var(--ease-out), box-shadow .25s ease, background .25s ease, color .25s ease;
+}
+.btn::after{ content:'→'; transition:transform .25s var(--ease-out); }
+.btn:hover{ background:var(--grad-accent); color:#06101F; transform:translateY(-2px); box-shadow:0 16px 34px -10px rgba(76,217,232,0.7); }
+.btn:hover::after{ transform:translateX(3px); }
+.btn-ghost{
+  background:rgba(255,255,255,0.06); color:var(--text-primary);
+  border:1px solid rgba(255,255,255,0.16);
+  box-shadow:none;
+  backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+}
+.btn-ghost::after{ content:none; }
+.btn-ghost:hover{ background:rgba(255,255,255,0.12); color:var(--text-primary); border-color:rgba(255,255,255,0.3); box-shadow:none; }
+html[data-theme="light"] .btn-ghost{ background:rgba(255,255,255,0.55); border-color:rgba(18,23,42,0.14); }
+html[data-theme="light"] .btn-ghost:hover{ background:#fff; border-color:rgba(18,23,42,0.28); }
+
+/* ---------- Hero ---------- */
+.hero{ padding-top:140px; }
+.hero-meta{
+  gap:0; margin-top:36px;
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius);
+  background:var(--glass);
+  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  width:fit-content; max-width:100%;
+  overflow:hidden;
+}
+.hero-meta > div{ padding:14px 20px; border-right:1px solid var(--glass-border); }
+.hero-meta > div:last-child{ border-right:none; }
+.hero-meta div span.label{ color:var(--text-muted); opacity:0.75; }
+.portrait-card, .scope{
+  background:var(--glass);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius-lg);
+  box-shadow:var(--shadow-soft);
+  backdrop-filter:blur(18px) saturate(1.3); -webkit-backdrop-filter:blur(18px) saturate(1.3);
+}
+.portrait-card img{ box-shadow:0 0 0 6px rgba(76,217,232,0.10), 0 12px 30px -8px rgba(76,217,232,0.45); }
+.tems-chart{ border-radius:12px; }
+@media (max-width:640px){
+  .hero-meta{ display:grid; grid-template-columns:1fr 1fr; width:100%; }
+  .hero-meta > div{ border-right:none; border-bottom:1px solid var(--glass-border); }
+  .hero-meta > div:nth-child(odd){ border-right:1px solid var(--glass-border); }
+  .hero-meta > div:nth-last-child(-n+2){ border-bottom:none; }
+}
+
+/* ---------- Cards: glass + lift ---------- */
+.stat-card, .whatido-group, .expertise-card, .mission-card, .proj-item, .handover-note,
+.contact-card, .contact-card-simple, .client-card{
+  background:var(--glass);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow-soft);
+  backdrop-filter:blur(16px) saturate(1.25); -webkit-backdrop-filter:blur(16px) saturate(1.25);
+  transition:transform .35s var(--ease-out), box-shadow .35s ease, border-color .35s ease, background .35s ease;
+}
+.stat-card:hover, .whatido-group:hover, .expertise-card:hover, .proj-item:hover,
+.contact-card:hover, .contact-card-simple:hover{
+  background:var(--glass-strong);
+  border-color:rgba(76,217,232,0.35);
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-lift);
+}
+.client-card:hover{ border-color:rgba(76,217,232,0.35); box-shadow:var(--shadow-lift); }
+.client-card.client-badge{ border-radius:var(--radius); }
+
+.stat-card{ padding:26px 24px; position:relative; overflow:hidden; }
+.stat-card::before{
+  content:''; position:absolute; top:0; left:24px; right:24px; height:2px;
+  background:var(--grad-accent); border-radius:0 0 2px 2px; opacity:0.8;
+}
+.stat-num{
+  font-size:34px; font-weight:700; line-height:1.1; margin-bottom:8px;
+  background:var(--grad-accent);
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent;
+}
+.stat-desc{ font-size:13.5px; line-height:1.6; }
+
+.whatido-group{ padding:28px; }
+.wi-icon, .exp-icon{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:42px; height:42px; border-radius:12px;
+  background:linear-gradient(135deg, rgba(76,217,232,0.18), rgba(31,232,115,0.12));
+  border:1px solid rgba(76,217,232,0.25);
+  font-size:19px; flex-shrink:0;
+}
+.wig-head{ gap:14px; margin-bottom:18px; }
+.wig-title{ font-size:17px; font-weight:600; }
+.expertise-card{ padding:32px; }
+.exp-title{ font-size:19px; }
+
+.mission-card{
+  padding:44px; border-left:1px solid var(--glass-border);
+  border-radius:var(--radius-lg);
+  position:relative; overflow:hidden;
+}
+.mission-card::before{
+  content:''; position:absolute; left:0; top:24px; bottom:24px; width:3px;
+  background:var(--grad-accent); border-radius:0 3px 3px 0;
+}
+.mission-card p{ font-size:clamp(17px, 1.6vw, 20px); line-height:1.65; font-family:var(--font-display); font-weight:500; letter-spacing:-0.01em; }
+
+/* Bands: separate floating tiles */
+.band-grid{ gap:16px; background:none; border:none; border-radius:0; overflow:visible; }
+.band-card{
+  background:var(--glass); border:1px solid var(--glass-border);
+  border-radius:var(--radius); box-shadow:var(--shadow-soft);
+  backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  transition:transform .35s var(--ease-out), box-shadow .35s ease, border-color .35s ease;
+}
+.band-card:hover{ background:var(--glass-strong); transform:translateY(-4px); box-shadow:var(--shadow-lift); border-color:rgba(76,217,232,0.35); }
+.band-name{ font-size:21px; font-weight:700; }
+.band-freq{
+  display:inline-block; width:fit-content;
+  padding:4px 10px; border-radius:999px;
+  background:rgba(76,217,232,0.1); border:1px solid rgba(76,217,232,0.22);
+  font-size:11.5px;
+}
+
+/* Roaming table */
+.roam-table{
+  border:1px solid var(--glass-border); border-radius:var(--radius-lg);
+  box-shadow:var(--shadow-soft);
+  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+}
+.roam-row{ padding:18px 24px; transition:background .2s ease; }
+.roam-row:not(.head):hover{ background:rgba(var(--bg-panel-rgb),0.92); }
+.roam-row.head{ font-size:10.5px; letter-spacing:0.1em; }
+.id-badge-btn{ padding:4px 11px; }
+
+/* Projects */
+.proj-item{ padding:28px 30px; position:relative; }
+.proj-title{ font-size:19px; font-weight:600; }
+.proj-duration{
+  padding:5px 12px; border-radius:999px;
+  background:rgba(255,255,255,0.05); border:1px solid var(--glass-border);
+}
+.proj-meta span.m-label{ color:var(--text-muted); opacity:0.7; }
+.proj-highlights li{ font-size:13.5px; }
+
+/* Clients */
+.client-group-label{ font-size:11.5px; letter-spacing:0.12em; }
+.client-card{ min-height:92px; }
+
+/* Handover */
+.node{ background:transparent; }
+.node .dot{ width:14px; height:14px; box-shadow:0 0 0 4px rgba(31,232,115,0.15), 0 0 14px rgba(31,232,115,0.5); }
+.node.active .dot{ box-shadow:0 0 0 4px rgba(76,217,232,0.18), 0 0 14px rgba(76,217,232,0.6); }
+.node .node-title{ font-size:15px; }
+.handover-track::before{ height:2px; }
+.handover-note{ border-left:1px solid var(--glass-border); padding:22px 26px; position:relative; overflow:hidden; }
+.handover-note::before{ content:''; position:absolute; left:0; top:16px; bottom:16px; width:3px; background:var(--grad-accent); border-radius:0 3px 3px 0; }
+
+/* Hobbies chips */
+.hobby-chips li{
+  font-size:12px; padding:7px 14px;
+  background:rgba(255,255,255,0.04); border:1px solid var(--glass-border);
+  transition:border-color .2s ease, color .2s ease, background .2s ease;
+}
+.hobby-chips li:hover{ border-color:rgba(76,217,232,0.4); color:var(--cyan); background:rgba(76,217,232,0.08); }
+
+/* Contact */
+.contact h2{ font-weight:700; font-size:clamp(30px,4.6vw,54px); line-height:1.08; letter-spacing:-0.035em; max-width:760px; }
+.contact-card, .contact-card-simple{ padding:16px 20px; border-radius:var(--radius); }
+.contact-card-icon{ width:40px; height:40px; border-radius:12px; }
+
+footer{ font-size:11.5px; color:var(--text-muted); }
+footer, .footer-credit{ color:var(--text-muted); }
+
+/* Modals */
+.id-modal-overlay{ backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
+.id-card{ border-radius:var(--radius-lg); }
+
+/* Section spacing — a little more breathing room on large screens */
+@media (min-width:1100px){
+  .about, .bands, .roaming, .clients, .project, .handover, .cloudran, .hobbies, .whatido{ padding-top:120px; padding-bottom:120px; }
+}
+
+/* ---------- Scroll reveal ---------- */
+.reveal{ opacity:0; transform:translateY(22px); transition:opacity .8s var(--ease-out), transform .8s var(--ease-out); }
+.reveal.revealed{ opacity:1; transform:none; }
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed; right:20px; bottom:20px; z-index:60;
+  width:46px; height:46px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:rgba(var(--bg-deep-rgb),0.7);
+  border:1px solid rgba(255,255,255,0.12);
+  color:var(--cyan); cursor:pointer;
+  backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+  box-shadow:0 10px 30px -10px rgba(0,0,0,0.6);
+  opacity:0; visibility:hidden; transform:translateY(10px);
+  transition:opacity .3s ease, transform .3s var(--ease-out), visibility .3s, border-color .2s;
+}
+.to-top.show{ opacity:1; visibility:visible; transform:none; }
+.to-top:hover{ border-color:var(--cyan); }
+.to-top svg{ width:18px; height:18px; }
+html[data-theme="light"] .to-top{ background:rgba(255,255,255,0.8); border-color:rgba(18,23,42,0.12); color:var(--cyan); }
+
+/* Light-mode chip/hover tints */
+html[data-theme="light"] .hobby-chips li,
+html[data-theme="light"] .proj-duration{ background:rgba(255,255,255,0.6); }
+html[data-theme="light"] .hero-meta div span.label{ color:var(--text-muted); }
+
+
+/* Stat cards — fix v2 */
+.stats-grid .stat-card{ display:flex; flex-direction:column; }
+.stat-card::before{ left:0; right:0; height:3px; border-radius:0; opacity:0.9; }
+.stat-num{
+  font-size:clamp(26px, 2.6vw, 32px);
+  letter-spacing:-0.01em;
+  padding:2px 4px 2px 2px; margin-left:-2px;
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+}
+.stat-num-tech{
+  display:flex; flex-wrap:wrap; gap:6px;
+  background:none; -webkit-text-fill-color:currentColor; color:var(--cyan);
+  white-space:normal; padding:2px 0; margin:0 0 8px;
+  min-height:calc(clamp(26px, 2.6vw, 32px) * 1.1 + 4px);
+  align-items:center; align-content:center;
+}
+.stat-num-tech span{
+  font-family:var(--font-mono); font-size:13px; font-weight:600; letter-spacing:0.02em;
+  padding:5px 11px; border-radius:999px;
+  background:rgba(76,217,232,0.10); border:1px solid rgba(76,217,232,0.28);
+  color:var(--cyan); -webkit-text-fill-color:var(--cyan);
+}
+.stat-num-tech span:last-child{ background:rgba(var(--beacon-rgb),0.12); border-color:rgba(var(--beacon-rgb),0.35); color:var(--beacon); -webkit-text-fill-color:var(--beacon); }
+@media (max-width:560px){
+  .stats-grid{ grid-template-columns:1fr; gap:14px; }
+  .stat-num{ white-space:normal; font-size:28px; }
+  .stat-num-tech{ min-height:0; }
+}
+
+
+/* ===== Spectrum analyzer v2 — readable ===== */
+.sa{ margin-top:4px; }
+.sa-legend{ display:flex; flex-wrap:wrap; gap:6px 16px; align-items:center; margin-bottom:12px; font-family:var(--font-body); font-size:12px; color:var(--text-muted); }
+.sa-legend span{ display:inline-flex; align-items:center; gap:7px; }
+.sa-legend i{ display:inline-block; width:16px; height:3px; border-radius:2px; }
+.lg-sig{ background:#4CD9E8; box-shadow:0 0 6px rgba(76,217,232,0.8); }
+.lg-srv{ width:9px !important; height:9px !important; border-radius:50% !important; background:#1FE873; box-shadow:0 0 6px rgba(31,232,115,0.8); }
+.lg-noise{ background:repeating-linear-gradient(90deg, #F2A65A 0 4px, transparent 4px 7px); }
+.sa-unit{ margin-left:auto; font-family:var(--font-mono); font-size:11px; padding:3px 9px; border-radius:999px; border:1px solid var(--glass-border); }
+.sa-body{ display:flex; gap:10px; }
+.sa-y{ position:relative; width:34px; flex-shrink:0; font-family:var(--font-mono); font-size:11px; color:var(--text-muted); }
+.sa-y span{ position:absolute; right:0; transform:translateY(-50%); line-height:1; }
+.sa-plot{
+  position:relative; flex:1; height:170px;
+  background:linear-gradient(180deg, #070c1a 0%, #0c1428 100%);
+  border:1px solid rgba(76,217,232,0.18); border-radius:12px;
+  overflow:visible;
+}
+.sa-svg{ position:absolute; inset:0; width:100%; height:100%; display:block; border-radius:12px; overflow:hidden; }
+.sa-grid line{ stroke:rgba(255,255,255,0.07); stroke-width:1; vector-effect:non-scaling-stroke; }
+.sa-vgrid line{ stroke:rgba(76,217,232,0.10); stroke-width:1; stroke-dasharray:3 4; vector-effect:non-scaling-stroke; }
+.sa-noise{ stroke:#F2A65A; stroke-width:1.2; stroke-dasharray:5 4; opacity:0.75; vector-effect:non-scaling-stroke; }
+.sa-area{ fill:url(#saFill); }
+.sa-trace{ fill:none; stroke:#4CD9E8; stroke-width:2.2; stroke-linejoin:round; vector-effect:non-scaling-stroke; filter:drop-shadow(0 0 5px rgba(76,217,232,0.7)); }
+.sa-peak{ position:absolute; transform:translate(-50%,-50%); z-index:2; pointer-events:none; }
+.sa-peak i{ display:block; width:9px; height:9px; border-radius:50%; background:#fff; box-shadow:0 0 0 3px rgba(76,217,232,0.35), 0 0 10px rgba(76,217,232,0.9); }
+.sa-peak.serving i{ background:#1FE873; box-shadow:0 0 0 3px rgba(31,232,115,0.3), 0 0 12px rgba(31,232,115,0.95); animation:beacon 2s infinite; }
+.sa-tag{
+  position:absolute; bottom:calc(100% + 7px); left:50%; transform:translateX(-50%);
+  white-space:nowrap; font-family:var(--font-mono); font-size:10.5px; line-height:1;
+  padding:4px 7px; border-radius:6px;
+  background:rgba(7,12,26,0.85); border:1px solid rgba(76,217,232,0.35); color:#C9F6FB;
+}
+.sa-tag b{ color:#4CD9E8; font-weight:600; }
+.sa-peak.serving .sa-tag{ border-color:rgba(31,232,115,0.55); color:#D7FBE6; }
+.sa-peak.serving .sa-tag b{ color:#1FE873; }
+.sa-x{ position:relative; height:18px; margin:8px 0 0 44px; font-family:var(--font-mono); font-size:11.5px; color:var(--text-primary); }
+.sa-x span{ position:absolute; transform:translateX(-50%); }
+.sa-xunit{ text-align:center; margin:4px 0 6px 44px; font-family:var(--font-body); font-size:11px; color:var(--text-muted); }
+html[data-theme="light"] .sa-plot{ background:linear-gradient(180deg, #0b1326 0%, #121c36 100%); }
+@media (max-width:520px){
+  .sa-plot{ height:150px; }
+  .sa-tag{ font-size:9px; padding:3px 5px; }
+  .sa-tag .sa-lv{ display:none; }
+  .sa-x{ font-size:10px; }
+  .sa-y{ width:28px; font-size:10px; }
+  .sa-x, .sa-xunit{ margin-left:38px; }
+}
+
+/* ===== Carrier Aggregation (handover) v2 ===== */
+.handover-track.ca-track{
+  display:grid; grid-template-columns:1fr auto 1fr auto 1.15fr; align-items:stretch; gap:14px;
+  margin-top:48px; padding:0;
+}
+.handover-track.ca-track::before{ content:none; }
+.ca-track .node, .ca-sum{
+  position:relative; width:auto; text-align:left; align-items:stretch;
+  display:flex; flex-direction:column; gap:14px;
+  padding:22px 22px 20px;
+  background:var(--glass); border:1px solid var(--glass-border); border-radius:var(--radius);
+  box-shadow:var(--shadow-soft);
+  backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  transition:transform .35s var(--ease-out), box-shadow .35s ease, border-color .35s ease;
+  --ca:#4CD9E8; --ca-rgb:76,217,232;
+}
+.ca-track .ca-sw{ --ca:#1FE873; --ca-rgb:31,232,115; }
+.ca-track .ca-sum{ --ca:#4CD9E8; --ca-rgb:76,217,232;
+  background:linear-gradient(135deg, rgba(76,217,232,0.14), rgba(31,232,115,0.10)), var(--glass);
+  border-color:rgba(76,217,232,0.35);
+}
+.ca-track .node:hover, .ca-sum:hover{ transform:translateY(-4px); box-shadow:var(--shadow-lift); }
+.ca-head{ display:flex; align-items:center; gap:10px; }
+.ca-track .dot, .ca-track .node .dot{
+  width:10px; height:10px; border-radius:50%; border:none; flex-shrink:0;
+  background:var(--ca); box-shadow:0 0 0 3px rgba(var(--ca-rgb),0.18), 0 0 10px rgba(var(--ca-rgb),0.8);
+  animation:none;
+}
+.ca-track .node-label{ font-size:11px; letter-spacing:0.12em; color:var(--text-muted); }
+.ca-badge{
+  margin-left:auto; font-family:var(--font-mono); font-size:10.5px; font-weight:600; letter-spacing:0.06em;
+  padding:3px 9px; border-radius:999px; color:var(--ca);
+  background:rgba(var(--ca-rgb),0.10); border:1px solid rgba(var(--ca-rgb),0.35);
+}
+.ca-track .node-title{ font-size:19px; font-weight:600; line-height:1.3; color:var(--text-primary); }
+.ca-bar{
+  position:relative; height:8px; border-radius:999px; overflow:hidden; margin-top:auto;
+  background:rgba(var(--ca-rgb),0.12);
+}
+.ca-bar i{
+  position:absolute; inset:0; border-radius:999px;
+  background:repeating-linear-gradient(90deg, rgba(var(--ca-rgb),0.95) 0 18px, rgba(var(--ca-rgb),0.45) 18px 30px);
+  background-size:60px 100%;
+  animation:caFlow 1.2s linear infinite;
+  box-shadow:0 0 10px rgba(var(--ca-rgb),0.6);
+}
+.ca-sw .ca-bar i{ right:38%; }
+.ca-sum .ca-bar{ height:12px; background:rgba(255,255,255,0.06); }
+.ca-sum .ca-bar i:first-child{ right:auto; width:58%; --ca-rgb:76,217,232; background:repeating-linear-gradient(90deg, rgba(76,217,232,0.95) 0 18px, rgba(76,217,232,0.45) 18px 30px); background-size:60px 100%; }
+.ca-sum .ca-bar i:last-child{ left:58%; background:repeating-linear-gradient(90deg, rgba(31,232,115,0.95) 0 18px, rgba(31,232,115,0.45) 18px 30px); background-size:60px 100%; box-shadow:0 0 10px rgba(31,232,115,0.6); }
+@keyframes caFlow{ from{ background-position:0 0; } to{ background-position:60px 0; } }
+.ca-meta{ display:flex; justify-content:space-between; gap:10px; font-family:var(--font-mono); font-size:11.5px; color:var(--text-muted); }
+.ca-meta b{ color:var(--ca); font-weight:600; }
+.ca-op{
+  align-self:center; width:38px; height:38px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--font-display); font-size:20px; font-weight:700; color:var(--text-primary);
+  background:var(--glass); border:1px solid var(--glass-border);
+}
+@media (max-width:980px){
+  .handover-track.ca-track{ grid-template-columns:1fr; gap:10px; flex-direction:initial; align-items:stretch; }
+  .ca-track .node{ flex-direction:column; }
+  .ca-op{ justify-self:center; transform:none; }
+}
+
+/* ===== Hero headline v2 ===== */
+h1.headline{
+  font-size:clamp(40px, 5.4vw, 74px);
+  font-weight:700; line-height:1.02; letter-spacing:-0.04em;
+  max-width:820px;
+  background:linear-gradient(180deg, #FFFFFF 0%, #DCE6F7 55%, #A9BCDC 100%);
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:#EDEFF5;
+  padding-bottom:0.12em;
+  animation:headIn 1s var(--ease-out) both;
+}
+html[data-theme="light"] h1.headline{
+  background:linear-gradient(180deg, #0B1022 0%, #1B2547 60%, #2E3B66 100%);
+  -webkit-background-clip:text; background-clip:text;
+}
+h1.headline .accent{
+  position:relative; display:inline-block;
+  background:linear-gradient(90deg, #4CD9E8 0%, #1FE873 35%, #4CD9E8 70%, #1FE873 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text; background-clip:text;
+  -webkit-text-fill-color:transparent; color:transparent;
+  animation:accentFlow 6s linear infinite;
+  filter:drop-shadow(0 0 22px rgba(76,217,232,0.28));
+}
+html[data-theme="light"] h1.headline .accent{
+  background:linear-gradient(90deg, #0891A8 0%, #0E9F52 35%, #0891A8 70%, #0E9F52 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text; background-clip:text;
+  filter:none;
+}
+@keyframes accentFlow{ from{ background-position:0% 50%; } to{ background-position:-220% 50%; } }
+@keyframes waveRun{ from{ background-position:0 50%; } to{ background-position:-1.33em 50%; } }
+@keyframes headIn{ from{ opacity:0; transform:translateY(18px); filter:blur(6px); } to{ opacity:1; transform:none; filter:blur(0); } }
+.hero .eyebrow{ animation:headIn .8s var(--ease-out) both; }
+.hero-sub{ animation:headIn 1s .15s var(--ease-out) both; }
+.hero-meta{ animation:headIn 1s .25s var(--ease-out) both; }
+.hero-cta{ animation:headIn 1s .35s var(--ease-out) both; }
+@media (max-width:520px){
+  h1.headline{ font-size:clamp(34px, 10vw, 44px); letter-spacing:-0.035em; }
+}
+
+/* Stat cards — icons + mini visuals */
+.stats-grid .stat-card{ padding-right:24px; }
+.stat-icon{
+  position:absolute; top:20px; right:20px;
+  width:38px; height:38px; border-radius:11px;
+  display:flex; align-items:center; justify-content:center;
+  color:var(--cyan);
+  background:linear-gradient(135deg, rgba(76,217,232,0.16), rgba(31,232,115,0.10));
+  border:1px solid rgba(76,217,232,0.28);
+}
+.stat-icon svg{ width:18px; height:18px; }
+.stat-card .stat-num{ padding-right:44px; }
+.stat-card .stat-num-tech{ padding-right:0; }
+.stat-viz{ margin-top:auto; padding-top:18px; display:flex; align-items:flex-end; gap:5px; height:44px; }
+.viz-years i{ flex:1; height:8px; border-radius:3px; background:var(--grad-accent); opacity:0.85; }
+.viz-years span{ font-family:var(--font-mono); font-size:13px; font-weight:600; color:var(--beacon); line-height:8px; margin-left:2px; }
+.viz-pins{ gap:10px; align-items:center; }
+.viz-pins i{
+  width:12px; height:12px; border-radius:50%; background:var(--cyan);
+  box-shadow:0 0 0 0 rgba(76,217,232,0.5);
+  animation:pinPulse 2.4s var(--d) infinite;
+}
+.viz-pins i:nth-child(odd){ background:var(--beacon); }
+@keyframes pinPulse{ 0%{ box-shadow:0 0 0 0 rgba(76,217,232,0.5); } 70%{ box-shadow:0 0 0 9px rgba(76,217,232,0); } 100%{ box-shadow:0 0 0 0 rgba(76,217,232,0); } }
+.viz-pins::after{ content:''; flex:1; height:1px; background:linear-gradient(90deg, rgba(76,217,232,0.4), transparent); }
+.viz-bars i{
+  flex:1; height:var(--h); border-radius:3px 3px 1px 1px;
+  background:linear-gradient(180deg, var(--beacon), rgba(76,217,232,0.55));
+  transform-origin:bottom; animation:barGrow 1.1s var(--d) var(--ease-out) both;
+}
+@keyframes barGrow{ from{ transform:scaleY(0.15); opacity:.4; } to{ transform:none; opacity:1; } }
+html[data-theme="light"] .stat-icon{ color:#0891A8; }
+
+/* Company links + ID button in project meta */
+.proj-meta .m-link{ color:var(--cyan); border-bottom:1px dotted rgba(76,217,232,0.5); transition:color .2s, border-color .2s; }
+.proj-meta .m-link:hover{ color:var(--text-primary); border-color:var(--text-primary); }
+.proj-meta .id-badge-btn{ margin-left:8px; vertical-align:middle; }
+.id-card.id-card-photo-mode img[src^="talkpool"]{ max-height:82vh; width:auto; margin:0 auto; }
+
+/* ===== Certifications & HSE ===== */
+.certs{ padding:100px 6vw; border-top:1px solid var(--line); }
+@media (min-width:1100px){ .certs{ padding-top:120px; padding-bottom:120px; } }
+.certs-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:18px; }
+.cert-card{
+  position:relative; overflow:hidden; display:flex; flex-direction:column; gap:14px;
+  padding:28px; border-radius:var(--radius);
+  background:var(--glass); border:1px solid var(--glass-border); box-shadow:var(--shadow-soft);
+  backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  transition:transform .35s var(--ease-out), box-shadow .35s ease, border-color .35s ease;
+}
+.cert-card::before{ content:''; position:absolute; top:0; left:0; right:0; height:3px; background:linear-gradient(90deg, #F2A65A, var(--beacon)); }
+.cert-card:hover{ transform:translateY(-4px); box-shadow:var(--shadow-lift); border-color:rgba(76,217,232,0.35); }
+.cert-top{ display:flex; align-items:center; gap:12px; }
+.cert-icon{ width:42px; height:42px; border-radius:12px; display:flex; align-items:center; justify-content:center; color:#F2A65A; background:rgba(242,166,90,0.12); border:1px solid rgba(242,166,90,0.35); flex-shrink:0; }
+.cert-icon svg{ width:20px; height:20px; }
+.cert-org{ font-family:var(--font-mono); font-size:12px; font-weight:600; letter-spacing:0.14em; color:var(--text-muted); }
+.cert-status{ margin-left:auto; display:inline-flex; align-items:center; gap:6px; font-family:var(--font-mono); font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; padding:4px 10px; border-radius:999px; color:var(--beacon); background:rgba(var(--beacon-rgb),0.10); border:1px solid rgba(var(--beacon-rgb),0.35); }
+.cert-status .pdot{ width:6px; height:6px; border-radius:50%; background:var(--beacon); animation:beacon 2s infinite; }
+.cert-title{ font-family:var(--font-display); font-size:20px; font-weight:600; letter-spacing:-0.02em; line-height:1.3; }
+.cert-desc{ font-size:14px; line-height:1.65; color:var(--text-muted); }
+.cert-foot{ margin-top:auto; padding-top:16px; border-top:1px solid var(--glass-border); display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.cert-date{ font-family:var(--font-mono); font-size:12px; color:var(--text-primary); }
+.cert-date b{ display:block; font-weight:500; font-size:10px; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-muted); margin-bottom:3px; }
+.cert-btn{
+  display:inline-flex; align-items:center; gap:8px; cursor:pointer;
+  padding:10px 18px; border-radius:999px; border:1px solid rgba(76,217,232,0.4);
+  background:rgba(76,217,232,0.08); color:var(--cyan);
+  font-family:var(--font-body); font-size:13px; font-weight:600;
+  transition:background .2s, color .2s, transform .2s;
+}
+.cert-btn::after{ content:'→'; }
+.cert-btn:hover{ background:var(--cyan); color:#06101F; transform:translateY(-1px); }
+@media (max-width:420px){ .certs-grid{ grid-template-columns:1fr; } }
+.id-btns{ display:inline-flex; flex-wrap:wrap; gap:6px; margin-left:10px; vertical-align:middle; }
+.id-btns .id-badge-btn{ margin-left:0; white-space:nowrap; }
+
+/* Roaming table v2 — documents column */
+.roam-row{ grid-template-columns:1.1fr 0.9fr 0.8fr 1fr 1.25fr; }
+.roam-op{ display:flex; align-items:center; flex-wrap:wrap; gap:6px 10px; }
+.roam-op .roam-now{ margin-left:0; }
+.roam-docs{ display:flex; flex-wrap:wrap; gap:8px; }
+.roam-docs.empty{ color:var(--text-muted); opacity:0.4; font-family:var(--font-mono); }
+.roam-docs .id-badge-btn{ margin-left:0; white-space:nowrap; padding:6px 12px; font-size:10px; }
+@media (max-width:700px){
+  .roam-row{ grid-template-columns:1fr 1fr; }
+  .roam-docs{ grid-column:1/-1; }
+  .roam-docs.empty{ display:none; }
+}
+@media (prefers-reduced-motion: reduce){
+  .reveal{ opacity:1 !important; transform:none !important; }
+}
+
 </style>
 </head>
 <body>
 <div class="scan-beam"></div>
+<div class="scroll-progress" aria-hidden="true"></div>
 <div class="noise-overlay"></div>
 <header class="nav">
 <div class="nav-mark">
@@ -1034,10 +1673,10 @@ RAWASEN
 <a href="#projects" data-sw="Miradi" data-ja="プロジェクト" data-ko="프로젝트" data-ar="المشاريع" data-rw="Imishinga" data-zu="Amaphrojekthi" data-xh="Iiprojekthi" data-ur="منصوبے" data-fr="Projets" data-es="Proyectos" data-pt="Projetos" data-zh="项目">Projects</a>
 <a href="#handover" data-sw="Mpito" data-ja="移行" data-ko="전환" data-ar="الانتقال" data-rw="Impinduka" data-zu="Ukudlulisela" data-xh="Unikezelo" data-ur="منتقلی" data-fr="Transition" data-es="Transición" data-pt="Transição" data-zh="过渡">Handover</a>
 <a href="#cloudran" data-sw="Cloud RAN" data-ja="クラウドRAN" data-ko="클라우드 RAN" data-ar="Cloud RAN" data-rw="Cloud RAN" data-zu="Cloud RAN" data-xh="Cloud RAN" data-ur="کلاؤڈ RAN" data-fr="Cloud RAN" data-es="Cloud RAN" data-pt="Cloud RAN" data-zh="云化RAN">Cloud RAN</a>
-<a href="#gallery" data-sw="Picha" data-ja="ギャラリー" data-ko="갤러리" data-ar="معرض الصور" data-rw="Amafoto" data-zu="Igalari" data-xh="Igalari" data-ur="گیلری" data-fr="Galerie" data-es="Galería" data-pt="Galeria" data-zh="相册">Gallery</a>
 <a href="#hobbies" data-sw="Burudani" data-ja="趣味" data-ko="취미" data-ar="الهوايات" data-rw="Ibyo Nkunda" data-zu="Izinto Engizithandayo" data-xh="Izinto Endizithandayo" data-ur="مشاغل" data-fr="Loisirs" data-es="Pasatiempos" data-pt="Hobbies" data-zh="爱好">Hobbies</a>
 <a href="#contact" data-sw="Wasiliana" data-ja="お問い合わせ" data-ko="연락하기" data-ar="تواصل" data-rw="Twandikire" data-zu="Xhumana" data-xh="Qhagamshelana" data-ur="رابطہ کریں" data-fr="Contact" data-es="Contacto" data-pt="Contato" data-zh="联系">Contact</a>
 </nav>
+<div class="nav-actions">
 <div class="lang-dropdown" id="langToggle">
 <button type="button" class="lang-trigger" id="langTrigger" aria-haspopup="true" aria-expanded="false">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
@@ -1064,6 +1703,8 @@ RAWASEN
 <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><line x1="12" y1="2" x2="12" y2="4"></line><line x1="12" y1="20" x2="12" y2="22"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="2" y1="12" x2="4" y2="12"></line><line x1="20" y1="12" x2="22" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
 <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
 </button>
+<button type="button" class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div>
 </header>
 
 <section class="hero">
@@ -1085,7 +1726,7 @@ RAWASEN
 </div>
 <div class="hero-right">
 <div class="portrait-card">
-<img src="data:image/jpeg;base64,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" alt="Rawasen Munisi">
+<img src="rawasen.jpg?v=2" alt="Rawasen Munisi">
 <div class="portrait-info">
 <div class="p-name">Rawasen Munisi</div>
 <div class="p-role" data-sw="Mhandisi wa Mtandao wa RF" data-ja="RFネットワークエンジニア" data-ko="RF 네트워크 엔지니어" data-ar="مهندس شبكات الترددات اللاسلكية" data-rw="Injeniyeri w'Imiyoboro ya RF" data-zu="Injiniyela Yenethiwekhi ye-RF" data-xh="Injineli Yenethiwekhi ye-RF" data-ur="آر ایف نیٹ ورک انجینئر" data-fr="Ingénieur Réseau RF" data-es="Ingeniero de Redes RF" data-pt="Engenheiro de Redes RF" data-zh="射频网络工程师">RF Network Engineer</div>
@@ -1094,52 +1735,32 @@ RAWASEN
 <div class="scope">
 <div class="scope-label"><span data-sw="KICHANGANUZI CHA MASAFA" data-ja="スペクトラムアナライザ" data-ko="스펙트럼 분석기" data-ar="محلل الطيف" data-rw="IGENZURA RY'IMIRASIRE" data-zu="IHLAZIYA LOMKHATHI" data-xh="IHLALUTYO LOBUNGAKANANI" data-ur="سپیکٹرم اینالائزر" data-fr="ANALYSEUR DE SPECTRE" data-es="ANALIZADOR DE ESPECTRO" data-pt="ANALISADOR DE ESPECTRO" data-zh="频谱分析仪">SPECTRUM ANALYZER</span><b data-sw="MOJA KWA MOJA" data-ja="ライブ" data-ko="라이브" data-ar="مباشر" data-rw="BYAKA UBU" data-zu="OKUPHILAYO" data-xh="OKUPHILAYO" data-ur="لائیو" data-fr="EN DIRECT" data-es="EN VIVO" data-pt="AO VIVO" data-zh="实时">LIVE</b></div>
 
-<div class="tems-chart">
-  <div class="db-scale">
-    <span>0</span><span>-20</span><span>-40</span><span>-60</span><span>-80</span><span>-100</span><span>-120</span>
+<div class="sa">
+  <div class="sa-legend">
+    <span><i class="lg-sig"></i>Signal</span><span><i class="lg-srv"></i>Serving</span><span><i class="lg-noise"></i>Noise floor</span><span class="sa-unit">dBm</span>
   </div>
-  <svg class="tems-svg" viewBox="0 0 400 120" preserveAspectRatio="none">
-    <g class="grid-h">
-      <line x1="0" y1="8" x2="400" y2="8"/>
-      <line x1="0" y1="25.3" x2="400" y2="25.3"/>
-      <line x1="0" y1="42.7" x2="400" y2="42.7"/>
-      <line x1="0" y1="60" x2="400" y2="60"/>
-      <line x1="0" y1="77.3" x2="400" y2="77.3"/>
-      <line x1="0" y1="94.7" x2="400" y2="94.7"/>
-      <line x1="0" y1="112" x2="400" y2="112"/>
-    </g>
-    <g class="grid-v">
-      <line x1="33" y1="0" x2="33" y2="120"/>
-      <line x1="100" y1="0" x2="100" y2="120"/>
-      <line x1="167" y1="0" x2="167" y2="120"/>
-      <line x1="233" y1="0" x2="233" y2="120"/>
-      <line x1="300" y1="0" x2="300" y2="120"/>
-      <line x1="367" y1="0" x2="367" y2="120"/>
-    </g>
-    <path class="noise-floor" d="M0,100 Q20,97 40,101 T80,99 T120,102 T160,98 T200,101 T240,99 T280,102 T320,98 T360,101 T400,99">
-      <animate attributeName="d" dur="4.4s" repeatCount="indefinite"
-        values="M0,100 Q20,97 40,101 T80,99 T120,102 T160,98 T200,101 T240,99 T280,102 T320,98 T360,101 T400,99;
-                M0,101 Q20,99 40,98 T80,102 T120,99 T160,101 T200,98 T240,102 T280,99 T320,101 T360,98 T400,101;
-                M0,100 Q20,97 40,101 T80,99 T120,102 T160,98 T200,101 T240,99 T280,102 T320,98 T360,101 T400,99"/>
-    </path>
-    <path class="trace" d="M0,96 L18,92 33,34 48,90 70,86 100,22 130,88 150,84 167,44 184,86 210,82 233,30 256,84 280,80 300,38 324,82 345,78 367,26 384,80 400,84">
-      <animate attributeName="d" dur="3.6s" repeatCount="indefinite"
-        values="M0,96 L18,92 33,34 48,90 70,86 100,22 130,88 150,84 167,44 184,86 210,82 233,30 256,84 280,80 300,38 324,82 345,78 367,26 384,80 400,84;
-                M0,94 L18,90 33,38 48,88 70,84 100,26 130,86 150,82 167,40 184,88 210,80 233,34 256,86 280,78 300,42 324,80 345,80 367,30 384,82 400,86;
-                M0,96 L18,92 33,34 48,90 70,86 100,22 130,88 150,84 167,44 184,86 210,82 233,30 256,84 280,80 300,38 324,82 345,78 367,26 384,80 400,84"/>
-    </path>
-    <circle class="peak" cx="33" cy="34"><animate attributeName="cy" dur="3.6s" repeatCount="indefinite" values="34;38;34"/></circle>
-    <circle class="peak" cx="100" cy="22"><animate attributeName="cy" dur="3.6s" repeatCount="indefinite" values="22;26;22"/></circle>
-    <circle class="peak" cx="167" cy="44"><animate attributeName="cy" dur="3.6s" repeatCount="indefinite" values="44;40;44"/></circle>
-    <circle class="peak" cx="233" cy="30"><animate attributeName="cy" dur="3.6s" repeatCount="indefinite" values="30;34;30"/></circle>
-    <circle class="peak" cx="300" cy="38"><animate attributeName="cy" dur="3.6s" repeatCount="indefinite" values="38;42;38"/></circle>
-    <circle class="peak" cx="367" cy="26"><animate attributeName="cy" dur="3.6s" repeatCount="indefinite" values="26;30;26"/></circle>
-  </svg>
+  <div class="sa-body">
+    <div class="sa-y"><span style="top:0.00%">-40</span><span style="top:25.00%">-60</span><span style="top:50.00%">-80</span><span style="top:75.00%">-100</span><span style="top:100.00%">-120</span></div>
+    <div class="sa-plot">
+      <svg class="sa-svg" viewBox="0 0 400 140" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="saFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#4CD9E8" stop-opacity="0.45"/>
+            <stop offset="100%" stop-color="#4CD9E8" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <g class="sa-grid"><line x1="0" y1="0.0" x2="400" y2="0.0"/><line x1="0" y1="35.0" x2="400" y2="35.0"/><line x1="0" y1="70.0" x2="400" y2="70.0"/><line x1="0" y1="105.0" x2="400" y2="105.0"/><line x1="0" y1="140.0" x2="400" y2="140.0"/></g>
+        <g class="sa-vgrid"><line x1="33.3" y1="0" x2="33.3" y2="140"/><line x1="100.0" y1="0" x2="100.0" y2="140"/><line x1="166.7" y1="0" x2="166.7" y2="140"/><line x1="233.3" y1="0" x2="233.3" y2="140"/><line x1="300.0" y1="0" x2="300.0" y2="140"/><line x1="366.7" y1="0" x2="366.7" y2="140"/></g>
+        <line class="sa-noise" x1="0" y1="119.0" x2="400" y2="119.0"/>
+        <path class="sa-area" d="M0.0,118.9 L2.0,118.2 L4.0,116.7 L6.0,113.8 L8.0,109.1 L10.0,103.2 L12.0,97.1 L14.0,91.3 L16.0,86.0 L18.0,81.3 L20.0,77.2 L22.0,73.6 L24.0,70.6 L26.0,68.0 L28.0,66.0 L30.0,64.4 L32.0,63.4 L34.0,63.0 L36.0,63.2 L38.0,64.1 L40.0,65.7 L42.0,68.0 L44.0,71.0 L46.0,74.8 L48.0,79.2 L50.0,84.3 L52.0,90.1 L54.0,96.3 L56.0,102.7 L58.0,109.0 L60.0,114.2 L62.0,117.4 L64.0,118.7 L66.0,118.8 L68.0,117.9 L70.0,115.5 L72.0,110.9 L74.0,104.5 L76.0,97.5 L78.0,90.7 L80.0,84.5 L82.0,78.9 L84.0,73.9 L86.0,69.6 L88.0,65.9 L90.0,62.7 L92.0,60.1 L94.0,57.9 L96.0,56.3 L98.0,55.1 L100.0,54.5 L102.0,54.5 L104.0,55.2 L106.0,56.4 L108.0,58.4 L110.0,61.1 L112.0,64.6 L114.0,68.8 L116.0,73.6 L118.0,79.2 L120.0,85.4 L122.0,92.1 L124.0,99.1 L126.0,106.2 L128.0,112.4 L130.0,116.4 L132.0,117.6 L134.0,115.6 L136.0,110.3 L138.0,102.7 L140.0,94.5 L142.0,86.6 L144.0,79.2 L146.0,72.6 L148.0,66.6 L150.0,61.4 L152.0,56.8 L154.0,52.9 L156.0,49.6 L158.0,46.8 L160.0,44.6 L162.0,42.8 L164.0,41.6 L166.0,40.9 L168.0,40.7 L170.0,41.1 L172.0,42.1 L174.0,43.8 L176.0,46.2 L178.0,49.3 L180.0,53.2 L182.0,57.8 L184.0,63.1 L186.0,69.1 L188.0,75.7 L190.0,82.9 L192.0,90.5 L194.0,98.5 L196.0,106.4 L198.0,113.0 L200.0,116.5 L202.0,116.0 L204.0,111.8 L206.0,105.1 L208.0,97.6 L210.0,90.2 L212.0,83.3 L214.0,77.1 L216.0,71.6 L218.0,66.8 L220.0,62.6 L222.0,59.1 L224.0,56.2 L226.0,53.9 L228.0,52.0 L230.0,50.7 L232.0,49.9 L234.0,49.6 L236.0,49.8 L238.0,50.7 L240.0,52.1 L242.0,54.2 L244.0,57.0 L246.0,60.6 L248.0,64.9 L250.0,69.9 L252.0,75.6 L254.0,82.0 L256.0,89.0 L258.0,96.4 L260.0,103.9 L262.0,110.9 L264.0,115.9 L266.0,118.4 L268.0,119.0 L270.0,118.6 L272.0,117.1 L274.0,114.2 L276.0,109.5 L278.0,103.8 L280.0,97.8 L282.0,92.3 L284.0,87.3 L286.0,83.0 L288.0,79.3 L290.0,76.2 L292.0,73.7 L294.0,71.8 L296.0,70.3 L298.0,69.4 L300.0,69.0 L302.0,69.1 L304.0,69.7 L306.0,71.0 L308.0,72.8 L310.0,75.4 L312.0,78.6 L314.0,82.5 L316.0,87.1 L318.0,92.5 L320.0,98.3 L322.0,104.4 L324.0,110.3 L326.0,115.0 L328.0,117.8 L330.0,118.8 L332.0,117.8 L334.0,113.9 L336.0,106.9 L338.0,98.5 L340.0,90.0 L342.0,81.8 L344.0,74.2 L346.0,67.3 L348.0,61.2 L350.0,55.8 L352.0,51.1 L354.0,47.1 L356.0,43.7 L358.0,41.1 L360.0,39.0 L362.0,37.4 L364.0,36.4 L366.0,35.9 L368.0,35.9 L370.0,36.4 L372.0,37.4 L374.0,39.1 L376.0,41.4 L378.0,44.3 L380.0,47.9 L382.0,52.3 L384.0,57.4 L386.0,63.3 L388.0,69.8 L390.0,77.1 L392.0,84.9 L394.0,93.2 L396.0,101.7 L398.0,109.6 L400.0,115.6 L400,140 L0,140 Z"><animate attributeName="d" dur="3.8s" repeatCount="indefinite" values="M0.0,118.9 L2.0,118.2 L4.0,116.7 L6.0,113.8 L8.0,109.1 L10.0,103.2 L12.0,97.1 L14.0,91.3 L16.0,86.0 L18.0,81.3 L20.0,77.2 L22.0,73.6 L24.0,70.6 L26.0,68.0 L28.0,66.0 L30.0,64.4 L32.0,63.4 L34.0,63.0 L36.0,63.2 L38.0,64.1 L40.0,65.7 L42.0,68.0 L44.0,71.0 L46.0,74.8 L48.0,79.2 L50.0,84.3 L52.0,90.1 L54.0,96.3 L56.0,102.7 L58.0,109.0 L60.0,114.2 L62.0,117.4 L64.0,118.7 L66.0,118.8 L68.0,117.9 L70.0,115.5 L72.0,110.9 L74.0,104.5 L76.0,97.5 L78.0,90.7 L80.0,84.5 L82.0,78.9 L84.0,73.9 L86.0,69.6 L88.0,65.9 L90.0,62.7 L92.0,60.1 L94.0,57.9 L96.0,56.3 L98.0,55.1 L100.0,54.5 L102.0,54.5 L104.0,55.2 L106.0,56.4 L108.0,58.4 L110.0,61.1 L112.0,64.6 L114.0,68.8 L116.0,73.6 L118.0,79.2 L120.0,85.4 L122.0,92.1 L124.0,99.1 L126.0,106.2 L128.0,112.4 L130.0,116.4 L132.0,117.6 L134.0,115.6 L136.0,110.3 L138.0,102.7 L140.0,94.5 L142.0,86.6 L144.0,79.2 L146.0,72.6 L148.0,66.6 L150.0,61.4 L152.0,56.8 L154.0,52.9 L156.0,49.6 L158.0,46.8 L160.0,44.6 L162.0,42.8 L164.0,41.6 L166.0,40.9 L168.0,40.7 L170.0,41.1 L172.0,42.1 L174.0,43.8 L176.0,46.2 L178.0,49.3 L180.0,53.2 L182.0,57.8 L184.0,63.1 L186.0,69.1 L188.0,75.7 L190.0,82.9 L192.0,90.5 L194.0,98.5 L196.0,106.4 L198.0,113.0 L200.0,116.5 L202.0,116.0 L204.0,111.8 L206.0,105.1 L208.0,97.6 L210.0,90.2 L212.0,83.3 L214.0,77.1 L216.0,71.6 L218.0,66.8 L220.0,62.6 L222.0,59.1 L224.0,56.2 L226.0,53.9 L228.0,52.0 L230.0,50.7 L232.0,49.9 L234.0,49.6 L236.0,49.8 L238.0,50.7 L240.0,52.1 L242.0,54.2 L244.0,57.0 L246.0,60.6 L248.0,64.9 L250.0,69.9 L252.0,75.6 L254.0,82.0 L256.0,89.0 L258.0,96.4 L260.0,103.9 L262.0,110.9 L264.0,115.9 L266.0,118.4 L268.0,119.0 L270.0,118.6 L272.0,117.1 L274.0,114.2 L276.0,109.5 L278.0,103.8 L280.0,97.8 L282.0,92.3 L284.0,87.3 L286.0,83.0 L288.0,79.3 L290.0,76.2 L292.0,73.7 L294.0,71.8 L296.0,70.3 L298.0,69.4 L300.0,69.0 L302.0,69.1 L304.0,69.7 L306.0,71.0 L308.0,72.8 L310.0,75.4 L312.0,78.6 L314.0,82.5 L316.0,87.1 L318.0,92.5 L320.0,98.3 L322.0,104.4 L324.0,110.3 L326.0,115.0 L328.0,117.8 L330.0,118.8 L332.0,117.8 L334.0,113.9 L336.0,106.9 L338.0,98.5 L340.0,90.0 L342.0,81.8 L344.0,74.2 L346.0,67.3 L348.0,61.2 L350.0,55.8 L352.0,51.1 L354.0,47.1 L356.0,43.7 L358.0,41.1 L360.0,39.0 L362.0,37.4 L364.0,36.4 L366.0,35.9 L368.0,35.9 L370.0,36.4 L372.0,37.4 L374.0,39.1 L376.0,41.4 L378.0,44.3 L380.0,47.9 L382.0,52.3 L384.0,57.4 L386.0,63.3 L388.0,69.8 L390.0,77.1 L392.0,84.9 L394.0,93.2 L396.0,101.7 L398.0,109.6 L400.0,115.6 L400,140 L0,140 Z;M0.0,118.1 L2.0,118.0 L4.0,117.4 L6.0,115.6 L8.0,112.0 L10.0,106.8 L12.0,101.0 L14.0,95.1 L16.0,89.6 L18.0,84.5 L20.0,79.8 L22.0,75.7 L24.0,72.2 L26.0,69.3 L28.0,67.1 L30.0,65.6 L32.0,64.9 L34.0,64.9 L36.0,65.6 L38.0,67.0 L40.0,69.1 L42.0,71.7 L44.0,75.0 L46.0,78.8 L48.0,83.1 L50.0,87.9 L52.0,93.2 L54.0,98.8 L56.0,104.5 L58.0,109.9 L60.0,114.1 L62.0,116.6 L64.0,117.5 L66.0,117.6 L68.0,116.9 L70.0,114.6 L72.0,110.0 L74.0,103.8 L76.0,97.1 L78.0,90.4 L80.0,84.2 L82.0,78.5 L84.0,73.2 L86.0,68.4 L88.0,64.1 L90.0,60.4 L92.0,57.3 L94.0,54.8 L96.0,53.0 L98.0,52.0 L100.0,51.6 L102.0,52.0 L104.0,53.1 L106.0,55.0 L108.0,57.5 L110.0,60.6 L112.0,64.2 L114.0,68.5 L116.0,73.2 L118.0,78.4 L120.0,84.2 L122.0,90.3 L124.0,96.9 L126.0,103.7 L128.0,109.9 L130.0,114.4 L132.0,116.2 L134.0,115.0 L136.0,110.7 L138.0,104.0 L140.0,96.5 L142.0,89.1 L144.0,82.1 L146.0,75.7 L148.0,69.8 L150.0,64.4 L152.0,59.6 L154.0,55.2 L156.0,51.3 L158.0,48.0 L160.0,45.3 L162.0,43.2 L164.0,41.9 L166.0,41.2 L168.0,41.3 L170.0,42.1 L172.0,43.6 L174.0,45.8 L176.0,48.7 L178.0,52.3 L180.0,56.3 L182.0,61.0 L184.0,66.1 L186.0,71.8 L188.0,77.9 L190.0,84.6 L192.0,91.7 L194.0,99.1 L196.0,106.5 L198.0,112.4 L200.0,115.2 L202.0,114.1 L204.0,109.4 L206.0,102.7 L208.0,95.4 L210.0,88.4 L212.0,81.9 L214.0,75.9 L216.0,70.4 L218.0,65.4 L220.0,61.0 L222.0,57.0 L224.0,53.6 L226.0,50.7 L228.0,48.4 L230.0,46.8 L232.0,45.8 L234.0,45.6 L236.0,46.1 L238.0,47.3 L240.0,49.3 L242.0,51.9 L244.0,55.2 L246.0,59.2 L248.0,63.7 L250.0,68.7 L252.0,74.3 L254.0,80.3 L256.0,86.9 L258.0,93.8 L260.0,101.0 L262.0,107.9 L264.0,113.4 L266.0,116.5 L268.0,117.5 L270.0,117.5 L272.0,116.7 L274.0,114.7 L276.0,111.0 L278.0,106.0 L280.0,100.7 L282.0,95.4 L284.0,90.5 L286.0,86.0 L288.0,82.0 L290.0,78.4 L292.0,75.4 L294.0,72.9 L296.0,71.0 L298.0,69.8 L300.0,69.3 L302.0,69.4 L304.0,70.4 L306.0,72.0 L308.0,74.4 L310.0,77.4 L312.0,81.1 L314.0,85.5 L316.0,90.3 L318.0,95.6 L320.0,101.2 L322.0,106.8 L324.0,111.9 L326.0,115.7 L328.0,117.6 L330.0,117.7 L332.0,116.0 L334.0,111.4 L336.0,104.1 L338.0,95.8 L340.0,87.5 L342.0,79.9 L344.0,72.8 L346.0,66.4 L348.0,60.7 L350.0,55.4 L352.0,50.8 L354.0,46.6 L356.0,42.9 L358.0,39.8 L360.0,37.1 L362.0,35.1 L364.0,33.6 L366.0,32.8 L368.0,32.7 L370.0,33.3 L372.0,34.6 L374.0,36.6 L376.0,39.4 L378.0,42.9 L380.0,47.0 L382.0,51.8 L384.0,57.1 L386.0,63.0 L388.0,69.4 L390.0,76.2 L392.0,83.6 L394.0,91.4 L396.0,99.4 L398.0,107.2 L400.0,113.4 L400,140 L0,140 Z;M0.0,118.9 L2.0,118.2 L4.0,116.7 L6.0,113.8 L8.0,109.1 L10.0,103.2 L12.0,97.1 L14.0,91.3 L16.0,86.0 L18.0,81.3 L20.0,77.2 L22.0,73.6 L24.0,70.6 L26.0,68.0 L28.0,66.0 L30.0,64.4 L32.0,63.4 L34.0,63.0 L36.0,63.2 L38.0,64.1 L40.0,65.7 L42.0,68.0 L44.0,71.0 L46.0,74.8 L48.0,79.2 L50.0,84.3 L52.0,90.1 L54.0,96.3 L56.0,102.7 L58.0,109.0 L60.0,114.2 L62.0,117.4 L64.0,118.7 L66.0,118.8 L68.0,117.9 L70.0,115.5 L72.0,110.9 L74.0,104.5 L76.0,97.5 L78.0,90.7 L80.0,84.5 L82.0,78.9 L84.0,73.9 L86.0,69.6 L88.0,65.9 L90.0,62.7 L92.0,60.1 L94.0,57.9 L96.0,56.3 L98.0,55.1 L100.0,54.5 L102.0,54.5 L104.0,55.2 L106.0,56.4 L108.0,58.4 L110.0,61.1 L112.0,64.6 L114.0,68.8 L116.0,73.6 L118.0,79.2 L120.0,85.4 L122.0,92.1 L124.0,99.1 L126.0,106.2 L128.0,112.4 L130.0,116.4 L132.0,117.6 L134.0,115.6 L136.0,110.3 L138.0,102.7 L140.0,94.5 L142.0,86.6 L144.0,79.2 L146.0,72.6 L148.0,66.6 L150.0,61.4 L152.0,56.8 L154.0,52.9 L156.0,49.6 L158.0,46.8 L160.0,44.6 L162.0,42.8 L164.0,41.6 L166.0,40.9 L168.0,40.7 L170.0,41.1 L172.0,42.1 L174.0,43.8 L176.0,46.2 L178.0,49.3 L180.0,53.2 L182.0,57.8 L184.0,63.1 L186.0,69.1 L188.0,75.7 L190.0,82.9 L192.0,90.5 L194.0,98.5 L196.0,106.4 L198.0,113.0 L200.0,116.5 L202.0,116.0 L204.0,111.8 L206.0,105.1 L208.0,97.6 L210.0,90.2 L212.0,83.3 L214.0,77.1 L216.0,71.6 L218.0,66.8 L220.0,62.6 L222.0,59.1 L224.0,56.2 L226.0,53.9 L228.0,52.0 L230.0,50.7 L232.0,49.9 L234.0,49.6 L236.0,49.8 L238.0,50.7 L240.0,52.1 L242.0,54.2 L244.0,57.0 L246.0,60.6 L248.0,64.9 L250.0,69.9 L252.0,75.6 L254.0,82.0 L256.0,89.0 L258.0,96.4 L260.0,103.9 L262.0,110.9 L264.0,115.9 L266.0,118.4 L268.0,119.0 L270.0,118.6 L272.0,117.1 L274.0,114.2 L276.0,109.5 L278.0,103.8 L280.0,97.8 L282.0,92.3 L284.0,87.3 L286.0,83.0 L288.0,79.3 L290.0,76.2 L292.0,73.7 L294.0,71.8 L296.0,70.3 L298.0,69.4 L300.0,69.0 L302.0,69.1 L304.0,69.7 L306.0,71.0 L308.0,72.8 L310.0,75.4 L312.0,78.6 L314.0,82.5 L316.0,87.1 L318.0,92.5 L320.0,98.3 L322.0,104.4 L324.0,110.3 L326.0,115.0 L328.0,117.8 L330.0,118.8 L332.0,117.8 L334.0,113.9 L336.0,106.9 L338.0,98.5 L340.0,90.0 L342.0,81.8 L344.0,74.2 L346.0,67.3 L348.0,61.2 L350.0,55.8 L352.0,51.1 L354.0,47.1 L356.0,43.7 L358.0,41.1 L360.0,39.0 L362.0,37.4 L364.0,36.4 L366.0,35.9 L368.0,35.9 L370.0,36.4 L372.0,37.4 L374.0,39.1 L376.0,41.4 L378.0,44.3 L380.0,47.9 L382.0,52.3 L384.0,57.4 L386.0,63.3 L388.0,69.8 L390.0,77.1 L392.0,84.9 L394.0,93.2 L396.0,101.7 L398.0,109.6 L400.0,115.6 L400,140 L0,140 Z"/></path>
+        <path class="sa-trace" d="M0.0,118.9 L2.0,118.2 L4.0,116.7 L6.0,113.8 L8.0,109.1 L10.0,103.2 L12.0,97.1 L14.0,91.3 L16.0,86.0 L18.0,81.3 L20.0,77.2 L22.0,73.6 L24.0,70.6 L26.0,68.0 L28.0,66.0 L30.0,64.4 L32.0,63.4 L34.0,63.0 L36.0,63.2 L38.0,64.1 L40.0,65.7 L42.0,68.0 L44.0,71.0 L46.0,74.8 L48.0,79.2 L50.0,84.3 L52.0,90.1 L54.0,96.3 L56.0,102.7 L58.0,109.0 L60.0,114.2 L62.0,117.4 L64.0,118.7 L66.0,118.8 L68.0,117.9 L70.0,115.5 L72.0,110.9 L74.0,104.5 L76.0,97.5 L78.0,90.7 L80.0,84.5 L82.0,78.9 L84.0,73.9 L86.0,69.6 L88.0,65.9 L90.0,62.7 L92.0,60.1 L94.0,57.9 L96.0,56.3 L98.0,55.1 L100.0,54.5 L102.0,54.5 L104.0,55.2 L106.0,56.4 L108.0,58.4 L110.0,61.1 L112.0,64.6 L114.0,68.8 L116.0,73.6 L118.0,79.2 L120.0,85.4 L122.0,92.1 L124.0,99.1 L126.0,106.2 L128.0,112.4 L130.0,116.4 L132.0,117.6 L134.0,115.6 L136.0,110.3 L138.0,102.7 L140.0,94.5 L142.0,86.6 L144.0,79.2 L146.0,72.6 L148.0,66.6 L150.0,61.4 L152.0,56.8 L154.0,52.9 L156.0,49.6 L158.0,46.8 L160.0,44.6 L162.0,42.8 L164.0,41.6 L166.0,40.9 L168.0,40.7 L170.0,41.1 L172.0,42.1 L174.0,43.8 L176.0,46.2 L178.0,49.3 L180.0,53.2 L182.0,57.8 L184.0,63.1 L186.0,69.1 L188.0,75.7 L190.0,82.9 L192.0,90.5 L194.0,98.5 L196.0,106.4 L198.0,113.0 L200.0,116.5 L202.0,116.0 L204.0,111.8 L206.0,105.1 L208.0,97.6 L210.0,90.2 L212.0,83.3 L214.0,77.1 L216.0,71.6 L218.0,66.8 L220.0,62.6 L222.0,59.1 L224.0,56.2 L226.0,53.9 L228.0,52.0 L230.0,50.7 L232.0,49.9 L234.0,49.6 L236.0,49.8 L238.0,50.7 L240.0,52.1 L242.0,54.2 L244.0,57.0 L246.0,60.6 L248.0,64.9 L250.0,69.9 L252.0,75.6 L254.0,82.0 L256.0,89.0 L258.0,96.4 L260.0,103.9 L262.0,110.9 L264.0,115.9 L266.0,118.4 L268.0,119.0 L270.0,118.6 L272.0,117.1 L274.0,114.2 L276.0,109.5 L278.0,103.8 L280.0,97.8 L282.0,92.3 L284.0,87.3 L286.0,83.0 L288.0,79.3 L290.0,76.2 L292.0,73.7 L294.0,71.8 L296.0,70.3 L298.0,69.4 L300.0,69.0 L302.0,69.1 L304.0,69.7 L306.0,71.0 L308.0,72.8 L310.0,75.4 L312.0,78.6 L314.0,82.5 L316.0,87.1 L318.0,92.5 L320.0,98.3 L322.0,104.4 L324.0,110.3 L326.0,115.0 L328.0,117.8 L330.0,118.8 L332.0,117.8 L334.0,113.9 L336.0,106.9 L338.0,98.5 L340.0,90.0 L342.0,81.8 L344.0,74.2 L346.0,67.3 L348.0,61.2 L350.0,55.8 L352.0,51.1 L354.0,47.1 L356.0,43.7 L358.0,41.1 L360.0,39.0 L362.0,37.4 L364.0,36.4 L366.0,35.9 L368.0,35.9 L370.0,36.4 L372.0,37.4 L374.0,39.1 L376.0,41.4 L378.0,44.3 L380.0,47.9 L382.0,52.3 L384.0,57.4 L386.0,63.3 L388.0,69.8 L390.0,77.1 L392.0,84.9 L394.0,93.2 L396.0,101.7 L398.0,109.6 L400.0,115.6"><animate attributeName="d" dur="3.8s" repeatCount="indefinite" values="M0.0,118.9 L2.0,118.2 L4.0,116.7 L6.0,113.8 L8.0,109.1 L10.0,103.2 L12.0,97.1 L14.0,91.3 L16.0,86.0 L18.0,81.3 L20.0,77.2 L22.0,73.6 L24.0,70.6 L26.0,68.0 L28.0,66.0 L30.0,64.4 L32.0,63.4 L34.0,63.0 L36.0,63.2 L38.0,64.1 L40.0,65.7 L42.0,68.0 L44.0,71.0 L46.0,74.8 L48.0,79.2 L50.0,84.3 L52.0,90.1 L54.0,96.3 L56.0,102.7 L58.0,109.0 L60.0,114.2 L62.0,117.4 L64.0,118.7 L66.0,118.8 L68.0,117.9 L70.0,115.5 L72.0,110.9 L74.0,104.5 L76.0,97.5 L78.0,90.7 L80.0,84.5 L82.0,78.9 L84.0,73.9 L86.0,69.6 L88.0,65.9 L90.0,62.7 L92.0,60.1 L94.0,57.9 L96.0,56.3 L98.0,55.1 L100.0,54.5 L102.0,54.5 L104.0,55.2 L106.0,56.4 L108.0,58.4 L110.0,61.1 L112.0,64.6 L114.0,68.8 L116.0,73.6 L118.0,79.2 L120.0,85.4 L122.0,92.1 L124.0,99.1 L126.0,106.2 L128.0,112.4 L130.0,116.4 L132.0,117.6 L134.0,115.6 L136.0,110.3 L138.0,102.7 L140.0,94.5 L142.0,86.6 L144.0,79.2 L146.0,72.6 L148.0,66.6 L150.0,61.4 L152.0,56.8 L154.0,52.9 L156.0,49.6 L158.0,46.8 L160.0,44.6 L162.0,42.8 L164.0,41.6 L166.0,40.9 L168.0,40.7 L170.0,41.1 L172.0,42.1 L174.0,43.8 L176.0,46.2 L178.0,49.3 L180.0,53.2 L182.0,57.8 L184.0,63.1 L186.0,69.1 L188.0,75.7 L190.0,82.9 L192.0,90.5 L194.0,98.5 L196.0,106.4 L198.0,113.0 L200.0,116.5 L202.0,116.0 L204.0,111.8 L206.0,105.1 L208.0,97.6 L210.0,90.2 L212.0,83.3 L214.0,77.1 L216.0,71.6 L218.0,66.8 L220.0,62.6 L222.0,59.1 L224.0,56.2 L226.0,53.9 L228.0,52.0 L230.0,50.7 L232.0,49.9 L234.0,49.6 L236.0,49.8 L238.0,50.7 L240.0,52.1 L242.0,54.2 L244.0,57.0 L246.0,60.6 L248.0,64.9 L250.0,69.9 L252.0,75.6 L254.0,82.0 L256.0,89.0 L258.0,96.4 L260.0,103.9 L262.0,110.9 L264.0,115.9 L266.0,118.4 L268.0,119.0 L270.0,118.6 L272.0,117.1 L274.0,114.2 L276.0,109.5 L278.0,103.8 L280.0,97.8 L282.0,92.3 L284.0,87.3 L286.0,83.0 L288.0,79.3 L290.0,76.2 L292.0,73.7 L294.0,71.8 L296.0,70.3 L298.0,69.4 L300.0,69.0 L302.0,69.1 L304.0,69.7 L306.0,71.0 L308.0,72.8 L310.0,75.4 L312.0,78.6 L314.0,82.5 L316.0,87.1 L318.0,92.5 L320.0,98.3 L322.0,104.4 L324.0,110.3 L326.0,115.0 L328.0,117.8 L330.0,118.8 L332.0,117.8 L334.0,113.9 L336.0,106.9 L338.0,98.5 L340.0,90.0 L342.0,81.8 L344.0,74.2 L346.0,67.3 L348.0,61.2 L350.0,55.8 L352.0,51.1 L354.0,47.1 L356.0,43.7 L358.0,41.1 L360.0,39.0 L362.0,37.4 L364.0,36.4 L366.0,35.9 L368.0,35.9 L370.0,36.4 L372.0,37.4 L374.0,39.1 L376.0,41.4 L378.0,44.3 L380.0,47.9 L382.0,52.3 L384.0,57.4 L386.0,63.3 L388.0,69.8 L390.0,77.1 L392.0,84.9 L394.0,93.2 L396.0,101.7 L398.0,109.6 L400.0,115.6;M0.0,118.1 L2.0,118.0 L4.0,117.4 L6.0,115.6 L8.0,112.0 L10.0,106.8 L12.0,101.0 L14.0,95.1 L16.0,89.6 L18.0,84.5 L20.0,79.8 L22.0,75.7 L24.0,72.2 L26.0,69.3 L28.0,67.1 L30.0,65.6 L32.0,64.9 L34.0,64.9 L36.0,65.6 L38.0,67.0 L40.0,69.1 L42.0,71.7 L44.0,75.0 L46.0,78.8 L48.0,83.1 L50.0,87.9 L52.0,93.2 L54.0,98.8 L56.0,104.5 L58.0,109.9 L60.0,114.1 L62.0,116.6 L64.0,117.5 L66.0,117.6 L68.0,116.9 L70.0,114.6 L72.0,110.0 L74.0,103.8 L76.0,97.1 L78.0,90.4 L80.0,84.2 L82.0,78.5 L84.0,73.2 L86.0,68.4 L88.0,64.1 L90.0,60.4 L92.0,57.3 L94.0,54.8 L96.0,53.0 L98.0,52.0 L100.0,51.6 L102.0,52.0 L104.0,53.1 L106.0,55.0 L108.0,57.5 L110.0,60.6 L112.0,64.2 L114.0,68.5 L116.0,73.2 L118.0,78.4 L120.0,84.2 L122.0,90.3 L124.0,96.9 L126.0,103.7 L128.0,109.9 L130.0,114.4 L132.0,116.2 L134.0,115.0 L136.0,110.7 L138.0,104.0 L140.0,96.5 L142.0,89.1 L144.0,82.1 L146.0,75.7 L148.0,69.8 L150.0,64.4 L152.0,59.6 L154.0,55.2 L156.0,51.3 L158.0,48.0 L160.0,45.3 L162.0,43.2 L164.0,41.9 L166.0,41.2 L168.0,41.3 L170.0,42.1 L172.0,43.6 L174.0,45.8 L176.0,48.7 L178.0,52.3 L180.0,56.3 L182.0,61.0 L184.0,66.1 L186.0,71.8 L188.0,77.9 L190.0,84.6 L192.0,91.7 L194.0,99.1 L196.0,106.5 L198.0,112.4 L200.0,115.2 L202.0,114.1 L204.0,109.4 L206.0,102.7 L208.0,95.4 L210.0,88.4 L212.0,81.9 L214.0,75.9 L216.0,70.4 L218.0,65.4 L220.0,61.0 L222.0,57.0 L224.0,53.6 L226.0,50.7 L228.0,48.4 L230.0,46.8 L232.0,45.8 L234.0,45.6 L236.0,46.1 L238.0,47.3 L240.0,49.3 L242.0,51.9 L244.0,55.2 L246.0,59.2 L248.0,63.7 L250.0,68.7 L252.0,74.3 L254.0,80.3 L256.0,86.9 L258.0,93.8 L260.0,101.0 L262.0,107.9 L264.0,113.4 L266.0,116.5 L268.0,117.5 L270.0,117.5 L272.0,116.7 L274.0,114.7 L276.0,111.0 L278.0,106.0 L280.0,100.7 L282.0,95.4 L284.0,90.5 L286.0,86.0 L288.0,82.0 L290.0,78.4 L292.0,75.4 L294.0,72.9 L296.0,71.0 L298.0,69.8 L300.0,69.3 L302.0,69.4 L304.0,70.4 L306.0,72.0 L308.0,74.4 L310.0,77.4 L312.0,81.1 L314.0,85.5 L316.0,90.3 L318.0,95.6 L320.0,101.2 L322.0,106.8 L324.0,111.9 L326.0,115.7 L328.0,117.6 L330.0,117.7 L332.0,116.0 L334.0,111.4 L336.0,104.1 L338.0,95.8 L340.0,87.5 L342.0,79.9 L344.0,72.8 L346.0,66.4 L348.0,60.7 L350.0,55.4 L352.0,50.8 L354.0,46.6 L356.0,42.9 L358.0,39.8 L360.0,37.1 L362.0,35.1 L364.0,33.6 L366.0,32.8 L368.0,32.7 L370.0,33.3 L372.0,34.6 L374.0,36.6 L376.0,39.4 L378.0,42.9 L380.0,47.0 L382.0,51.8 L384.0,57.1 L386.0,63.0 L388.0,69.4 L390.0,76.2 L392.0,83.6 L394.0,91.4 L396.0,99.4 L398.0,107.2 L400.0,113.4;M0.0,118.9 L2.0,118.2 L4.0,116.7 L6.0,113.8 L8.0,109.1 L10.0,103.2 L12.0,97.1 L14.0,91.3 L16.0,86.0 L18.0,81.3 L20.0,77.2 L22.0,73.6 L24.0,70.6 L26.0,68.0 L28.0,66.0 L30.0,64.4 L32.0,63.4 L34.0,63.0 L36.0,63.2 L38.0,64.1 L40.0,65.7 L42.0,68.0 L44.0,71.0 L46.0,74.8 L48.0,79.2 L50.0,84.3 L52.0,90.1 L54.0,96.3 L56.0,102.7 L58.0,109.0 L60.0,114.2 L62.0,117.4 L64.0,118.7 L66.0,118.8 L68.0,117.9 L70.0,115.5 L72.0,110.9 L74.0,104.5 L76.0,97.5 L78.0,90.7 L80.0,84.5 L82.0,78.9 L84.0,73.9 L86.0,69.6 L88.0,65.9 L90.0,62.7 L92.0,60.1 L94.0,57.9 L96.0,56.3 L98.0,55.1 L100.0,54.5 L102.0,54.5 L104.0,55.2 L106.0,56.4 L108.0,58.4 L110.0,61.1 L112.0,64.6 L114.0,68.8 L116.0,73.6 L118.0,79.2 L120.0,85.4 L122.0,92.1 L124.0,99.1 L126.0,106.2 L128.0,112.4 L130.0,116.4 L132.0,117.6 L134.0,115.6 L136.0,110.3 L138.0,102.7 L140.0,94.5 L142.0,86.6 L144.0,79.2 L146.0,72.6 L148.0,66.6 L150.0,61.4 L152.0,56.8 L154.0,52.9 L156.0,49.6 L158.0,46.8 L160.0,44.6 L162.0,42.8 L164.0,41.6 L166.0,40.9 L168.0,40.7 L170.0,41.1 L172.0,42.1 L174.0,43.8 L176.0,46.2 L178.0,49.3 L180.0,53.2 L182.0,57.8 L184.0,63.1 L186.0,69.1 L188.0,75.7 L190.0,82.9 L192.0,90.5 L194.0,98.5 L196.0,106.4 L198.0,113.0 L200.0,116.5 L202.0,116.0 L204.0,111.8 L206.0,105.1 L208.0,97.6 L210.0,90.2 L212.0,83.3 L214.0,77.1 L216.0,71.6 L218.0,66.8 L220.0,62.6 L222.0,59.1 L224.0,56.2 L226.0,53.9 L228.0,52.0 L230.0,50.7 L232.0,49.9 L234.0,49.6 L236.0,49.8 L238.0,50.7 L240.0,52.1 L242.0,54.2 L244.0,57.0 L246.0,60.6 L248.0,64.9 L250.0,69.9 L252.0,75.6 L254.0,82.0 L256.0,89.0 L258.0,96.4 L260.0,103.9 L262.0,110.9 L264.0,115.9 L266.0,118.4 L268.0,119.0 L270.0,118.6 L272.0,117.1 L274.0,114.2 L276.0,109.5 L278.0,103.8 L280.0,97.8 L282.0,92.3 L284.0,87.3 L286.0,83.0 L288.0,79.3 L290.0,76.2 L292.0,73.7 L294.0,71.8 L296.0,70.3 L298.0,69.4 L300.0,69.0 L302.0,69.1 L304.0,69.7 L306.0,71.0 L308.0,72.8 L310.0,75.4 L312.0,78.6 L314.0,82.5 L316.0,87.1 L318.0,92.5 L320.0,98.3 L322.0,104.4 L324.0,110.3 L326.0,115.0 L328.0,117.8 L330.0,118.8 L332.0,117.8 L334.0,113.9 L336.0,106.9 L338.0,98.5 L340.0,90.0 L342.0,81.8 L344.0,74.2 L346.0,67.3 L348.0,61.2 L350.0,55.8 L352.0,51.1 L354.0,47.1 L356.0,43.7 L358.0,41.1 L360.0,39.0 L362.0,37.4 L364.0,36.4 L366.0,35.9 L368.0,35.9 L370.0,36.4 L372.0,37.4 L374.0,39.1 L376.0,41.4 L378.0,44.3 L380.0,47.9 L382.0,52.3 L384.0,57.4 L386.0,63.3 L388.0,69.8 L390.0,77.1 L392.0,84.9 L394.0,93.2 L396.0,101.7 L398.0,109.6 L400.0,115.6"/></path>
+      </svg>
+      <div class="sa-peak" style="left:8.33%;top:45.00%"><span class="sa-tag"><b>B28</b> -76</span><i></i></div><div class="sa-peak" style="left:25%;top:38.75%"><span class="sa-tag"><b>B8</b> -71</span><i></i></div><div class="sa-peak serving" style="left:41.67%;top:28.75%"><span class="sa-tag"><b>B3</b> -63</span><i></i></div><div class="sa-peak" style="left:58.33%;top:35.00%"><span class="sa-tag"><b>B1</b> -68</span><i></i></div><div class="sa-peak" style="left:75%;top:48.75%"><span class="sa-tag"><b>B7</b> -79</span><i></i></div><div class="sa-peak serving" style="left:91.67%;top:25.00%"><span class="sa-tag"><b>n78</b> -60</span><i></i></div>
+    </div>
+  </div>
+  <div class="sa-x"><span style="left:8.33%">700</span><span style="left:25%">900</span><span style="left:41.67%">1800</span><span style="left:58.33%">2100</span><span style="left:75%">2600</span><span style="left:91.67%">3500</span></div>
+  <div class="sa-xunit">Frequency (MHz)</div>
 </div>
-<div class="freq-scale">
-  <span>700</span><span>900</span><span>1800</span><span>2100</span><span>2600</span><span>3500</span>
-</div>
-<div class="freq-unit">MHz</div>
 
 <div class="kpi-grid">
   <div class="kpi-col">
@@ -1177,23 +1798,23 @@ RAWASEN
 <p data-sw="Nikiwa na uzoefu wa zaidi ya miaka nane katika <strong>Uboreshaji wa Mitandao ya RF</strong>, naendelea kutoa mitandao ya simu yenye ubora wa hali ya juu huku nikiendeleza suluhisho za kisasa za programu. Lengo langu ni kuunganisha mawasiliano na uhandisi wa programu kutengeneza teknolojia iliyo ya kuaminika, yenye ufanisi, na iliyojengwa kwa ajili ya mustakabali." data-ja="<strong>RFネットワーク最適化</strong>における8年以上の経験を活かし、最新のソフトウェアソリューションを開発しながら、高性能なモバイルネットワークを提供し続けています。私の目標は、通信とソフトウェアエンジニアリングを橋渡しし、信頼性が高く効率的で、将来を見据えた技術を作ることです。" data-ko="<strong>RF 네트워크 최적화</strong> 분야에서 8년 이상의 경험을 바탕으로, 최신 소프트웨어 솔루션을 개발하면서 고성능 모바일 네트워크를 지속적으로 제공하고 있습니다. 저의 목표는 통신과 소프트웨어 엔지니어링을 연결하여 신뢰할 수 있고 효율적이며 미래 지향적인 기술을 만드는 것입니다." data-ar="بخبرة تفوق ثماني سنوات في <strong>تحسين شبكات الترددات اللاسلكية</strong>، أواصل تقديم شبكات محمول عالية الأداء مع تطوير حلول برمجية حديثة. هدفي هو الربط بين الاتصالات وهندسة البرمجيات لبناء تقنية موثوقة وفعّالة ومبنية من أجل المستقبل." data-rw="Mfite uburambe bw'imyaka irenga umunani mu <strong>Kunoza Imiyoboro ya RF</strong>, nkomeza gutanga imiyoboro y'itumanaho ifite ireme rikomeye mu gihe ntera imbere ibisubizo bigezweho bya porogaramu. Intego yanjye ni guhuza itumanaho n'ubwubatsi bwa porogaramu kugira ngo nkore tekinoroji yizerwa, ikora neza, kandi yubatswe ku bw'ejo hazaza." data-zu="Nginamava angaphezu kweminyaka eyisishiyagalombili <strong>Ekuthuthukisweni Kwamanethiwekhi e-RF</strong>, ngiqhubeka nokuletha amanethiwekhi ocingo asebenza kahle kakhulu ngenkathi ngithuthukisa izixazululo zesofthiwe zesimanje. Umgomo wami ukuxhumanisa ucingo nobunjiniyela bezinhlelo ukudala ubuchwepheshe obuthembekile, obusebenza kahle, futhi obakhelwe ikusasa." data-xh="Ndinamava angaphezulu kweminyaka esibhozo <strong>Ekuphuculweni Kwamanethiwekhi e-RF</strong>, ndiqhubeka nokunikezela ngamanethiwekhi omnxeba asebenza kakuhle ngeliya ndiphuhlisa izisombululo zesoftware zale mihla. Injongo yam kukudibanisa unxibelelwano nobunjineli bezinhlelo ukuze ndenze itekhnoloji ethembekileyo, esebenza ngokufanelekileyo, neyakhelwe ikamva." data-ur="<strong>آر ایف نیٹ ورک آپٹیمائزیشن</strong> میں آٹھ سال سے زائد کے تجربے کے ساتھ، میں جدید سافٹ ویئر حل تیار کرتے ہوئے اعلیٰ کارکردگی والے موبائل نیٹ ورکس فراہم کرتا رہتا ہوں۔ میرا مقصد ٹیلی کمیونیکیشن اور سافٹ ویئر انجینئرنگ کو جوڑ کر ایسی ٹیکنالوجی بنانا ہے جو قابل اعتماد، موثر، اور مستقبل کے لیے تیار ہو۔" data-fr="Avec plus de huit ans d'expérience en <strong>optimisation des réseaux RF</strong>, je continue à livrer des réseaux mobiles hautement performants tout en développant des solutions logicielles modernes. Mon objectif est de faire le pont entre les télécommunications et le génie logiciel pour créer une technologie fiable, efficace et tournée vers l'avenir." data-es="Con más de ocho años de experiencia en <strong>Optimización de Redes RF</strong>, continúo entregando redes móviles de alto rendimiento mientras desarrollo soluciones de software modernas. Mi objetivo es conectar las telecomunicaciones con la ingeniería de software para crear tecnología confiable, eficiente y construida para el futuro." data-pt="Com mais de oito anos de experiência em <strong>Otimização de Redes RF</strong>, continuo entregando redes móveis de alto desempenho enquanto desenvolvo soluções de software modernas. Meu objetivo é unir telecomunicações e engenharia de software para criar tecnologia confiável, eficiente e construída para o futuro." data-zh="凭借八年多的<strong>射频网络优化</strong>经验,我持续交付高性能移动网络,同时开发现代软件解决方案。我的目标是连接电信与软件工程,打造可靠、高效、面向未来的技术。">With over eight years of experience in <strong>RF Network Optimization</strong>, I continue to deliver high-performance mobile networks while developing modern software solutions. My goal is to bridge telecommunications and software engineering to create technology that is reliable, efficient, and built for the future.</p>
 </div>
 <div class="stats-grid">
-<div class="stat-card">
+<div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
 <div class="stat-num"><span class="stat-num-value" data-count-to="8">0</span><span class="stat-num-suffix" data-sw="+ Miaka" data-ja="年以上" data-ko="년 이상" data-ar="+ سنوات" data-rw="+ Imyaka" data-zu="+ Iminyaka" data-xh="+ Iminyaka" data-ur="+ سال" data-fr="+ Ans" data-es="+ Años" data-pt="+ Anos" data-zh="+ 年">+ Years</span></div>
 <div class="stat-title" data-sw="Uzoefu" data-ja="経験" data-ko="경력" data-ar="الخبرة" data-rw="Uburambe" data-zu="Ulwazi" data-xh="Amava" data-ur="تجربہ" data-fr="Expérience" data-es="Experiencia" data-pt="Experiência" data-zh="经验">Experience</div>
-<div class="stat-desc" data-sw="Kutoa suluhisho za mawasiliano katika masoko mbalimbali barani Afrika." data-ja="アフリカ各地の市場に通信ソリューションを提供。" data-ko="아프리카 여러 시장에 통신 솔루션을 제공합니다." data-ar="تقديم حلول اتصالات في أسواق متعددة عبر أفريقيا." data-rw="Gutanga ibisubizo by'itumanaho mu masoko atandukanye muri Afurika." data-zu="Ukuletha izixazululo zocingo emakethe ezahlukene eAfrika." data-xh="Ukunikezela izisombululo zonxibelelwano kwiimarike ezahlukeneyo eAfrika." data-ur="افریقہ کی مختلف مارکیٹوں میں ٹیلی کام حل فراہم کرنا۔" data-fr="Livraison de solutions télécoms sur plusieurs marchés en Afrique." data-es="Entrega de soluciones de telecomunicaciones en múltiples mercados de África." data-pt="Entrega de soluções de telecomunicações em vários mercados da África." data-zh="在非洲多个市场提供电信解决方案。">Delivering telecom solutions across multiple markets in Africa.</div>
+<div class="stat-desc" data-sw="Kutoa suluhisho za mawasiliano katika masoko mbalimbali barani Afrika." data-ja="アフリカ各地の市場に通信ソリューションを提供。" data-ko="아프리카 여러 시장에 통신 솔루션을 제공합니다." data-ar="تقديم حلول اتصالات في أسواق متعددة عبر أفريقيا." data-rw="Gutanga ibisubizo by'itumanaho mu masoko atandukanye muri Afurika." data-zu="Ukuletha izixazululo zocingo emakethe ezahlukene eAfrika." data-xh="Ukunikezela izisombululo zonxibelelwano kwiimarike ezahlukeneyo eAfrika." data-ur="افریقہ کی مختلف مارکیٹوں میں ٹیلی کام حل فراہم کرنا۔" data-fr="Livraison de solutions télécoms sur plusieurs marchés en Afrique." data-es="Entrega de soluciones de telecomunicaciones en múltiples mercados de África." data-pt="Entrega de soluções de telecomunicações em vários mercados da África." data-zh="在非洲多个市场提供电信解决方案。">Delivering telecom solutions across multiple markets in Africa.</div><div class="stat-viz viz-years" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span>+</span></div>
 </div>
-<div class="stat-card">
+<div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
 <div class="stat-num"><span class="stat-num-value" data-count-to="5">0</span><span class="stat-num-suffix" data-sw=" Nchi" data-ja=" ヶ国" data-ko=" 개국" data-ar=" دول" data-rw=" Ibihugu" data-zu=" Amazwe" data-xh=" Amazwe" data-ur=" ممالک" data-fr=" Pays" data-es=" Países" data-pt=" Países" data-zh=" 个国家"> Countries</span></div>
 <div class="stat-title" data-sw="Nchi Nilizofanyia Kazi" data-ja="勤務した国" data-ko="근무한 국가" data-ar="الدول التي عملت بها" data-rw="Ibihugu Nakoreyemo" data-zu="Amazwe Engisebenze Kuwo" data-xh="Amazwe Endisebenze Kuwo" data-ur="جن ممالک میں کام کیا" data-fr="Pays où j'ai travaillé" data-es="Países donde trabajé" data-pt="Países onde trabalhei" data-zh="工作过的国家">Worked In</div>
-<div class="stat-desc" data-sw="Uzoefu wa vitendo katika mazingira na teknolojia mbalimbali za mitandao." data-ja="多様なネットワーク環境と技術における実務経験。" data-ko="다양한 네트워크 환경과 기술에서의 실무 경험." data-ar="خبرة عملية في بيئات وتقنيات شبكات متنوعة." data-rw="Uburambe mu bikorwa mu bidukikije n'ikoranabuhanga ry'imiyoboro itandukanye." data-zu="Isipiliyoni yezandla kwizindawo nakobuchwepheshe bamanethiwekhi ahlukene." data-xh="Amava okwenene kwiindawo neetekhnoloji zamanethiwekhi ezahlukeneyo." data-ur="متنوع نیٹ ورک ماحول اور ٹیکنالوجیز میں عملی تجربہ۔" data-fr="Expérience pratique dans divers environnements et technologies de réseau." data-es="Experiencia práctica en diversos entornos y tecnologías de red." data-pt="Experiência prática em diversos ambientes e tecnologias de rede." data-zh="在多样化的网络环境和技术中积累的实践经验。">Hands-on experience in diverse network environments and technologies.</div>
+<div class="stat-desc" data-sw="Uzoefu wa vitendo katika mazingira na teknolojia mbalimbali za mitandao." data-ja="多様なネットワーク環境と技術における実務経験。" data-ko="다양한 네트워크 환경과 기술에서의 실무 경험." data-ar="خبرة عملية في بيئات وتقنيات شبكات متنوعة." data-rw="Uburambe mu bikorwa mu bidukikije n'ikoranabuhanga ry'imiyoboro itandukanye." data-zu="Isipiliyoni yezandla kwizindawo nakobuchwepheshe bamanethiwekhi ahlukene." data-xh="Amava okwenene kwiindawo neetekhnoloji zamanethiwekhi ezahlukeneyo." data-ur="متنوع نیٹ ورک ماحول اور ٹیکنالوجیز میں عملی تجربہ۔" data-fr="Expérience pratique dans divers environnements et technologies de réseau." data-es="Experiencia práctica en diversos entornos y tecnologías de red." data-pt="Experiência prática em diversos ambientes e tecnologias de rede." data-zh="在多样化的网络环境和技术中积累的实践经验。">Hands-on experience in diverse network environments and technologies.</div><div class="stat-viz viz-pins" aria-hidden="true"><i style="--d:0.0s"></i><i style="--d:0.25s"></i><i style="--d:0.5s"></i><i style="--d:0.75s"></i><i style="--d:1.0s"></i></div>
 </div>
-<div class="stat-card">
+<div class="stat-card"><div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 10v12"/><path d="M8 22l4-12 4 12"/><circle cx="12" cy="8" r="2"/><path d="M7.8 4.2a6 6 0 0 0 0 7.6"/><path d="M16.2 4.2a6 6 0 0 1 0 7.6"/></svg></div>
 <div class="stat-num"><span class="stat-num-value" data-count-to="1000">0</span><span class="stat-num-suffix" data-sw="+ Maeneo" data-ja="サイト以上" data-ko="개 사이트 이상" data-ar="+ موقعًا" data-rw="+ Ahantu" data-zu="+ Amasayithi" data-xh="+ Iindawo" data-ur="+ سائٹس" data-fr="+ Sites" data-es="+ Sitios" data-pt="+ Sites" data-zh="+ 个站点">+ Sites</span></div>
 <div class="stat-title" data-sw="Maeneo Niliyoboresha" data-ja="最適化したサイト" data-ko="최적화한 사이트" data-ar="المواقع التي حسّنتها" data-rw="Ahantu Nunguje" data-zu="Amasayithi Engiwathuthukisile" data-xh="Iindawo Endizithuthukisileyo" data-ur="بہتر بنائی گئی سائٹس" data-fr="Optimisés" data-es="Optimizados" data-pt="Otimizados" data-zh="已优化站点">Optimized</div>
-<div class="stat-desc" data-sw="Kuboresha mfikio, uwezo, na uzoefu wa mteja kupitia uboreshaji wa RF." data-ja="RF最適化によりカバレッジ、容量、顧客体験を向上。" data-ko="RF 최적화를 통해 커버리지, 용량, 고객 경험을 개선합니다." data-ar="تحسين التغطية والسعة وتجربة العميل من خلال تحسين الترددات اللاسلكية." data-rw="Kunoza uburebure bw'ikwirakwizwa, ubushobozi, n'uburambe bw'umukiriya binyuze mu kunoza RF." data-zu="Ukuthuthukisa ukufinyeleleka, umthamo, nesipiliyoni yekhasimende nge-RF optimization." data-xh="Ukuphucula ukufikeleleka, umthamo, kunye namava omthengi ngophuculo lwe-RF." data-ur="آر ایف آپٹیمائزیشن کے ذریعے کوریج، صلاحیت اور کسٹمر تجربہ کو بہتر بنانا۔" data-fr="Amélioration de la couverture, de la capacité et de l'expérience client grâce à l'optimisation RF." data-es="Mejorando la cobertura, la capacidad y la experiencia del cliente mediante la optimización RF." data-pt="Melhorando a cobertura, a capacidade e a experiência do cliente através da otimização RF." data-zh="通过射频优化提升覆盖范围、容量与客户体验。">Improving coverage, capacity, and customer experience through RF optimization.</div>
+<div class="stat-desc" data-sw="Kuboresha mfikio, uwezo, na uzoefu wa mteja kupitia uboreshaji wa RF." data-ja="RF最適化によりカバレッジ、容量、顧客体験を向上。" data-ko="RF 최적화를 통해 커버리지, 용량, 고객 경험을 개선합니다." data-ar="تحسين التغطية والسعة وتجربة العميل من خلال تحسين الترددات اللاسلكية." data-rw="Kunoza uburebure bw'ikwirakwizwa, ubushobozi, n'uburambe bw'umukiriya binyuze mu kunoza RF." data-zu="Ukuthuthukisa ukufinyeleleka, umthamo, nesipiliyoni yekhasimende nge-RF optimization." data-xh="Ukuphucula ukufikeleleka, umthamo, kunye namava omthengi ngophuculo lwe-RF." data-ur="آر ایف آپٹیمائزیشن کے ذریعے کوریج، صلاحیت اور کسٹمر تجربہ کو بہتر بنانا۔" data-fr="Amélioration de la couverture, de la capacité et de l'expérience client grâce à l'optimisation RF." data-es="Mejorando la cobertura, la capacidad y la experiencia del cliente mediante la optimización RF." data-pt="Melhorando a cobertura, a capacidade e a experiência do cliente através da otimização RF." data-zh="通过射频优化提升覆盖范围、容量与客户体验。">Improving coverage, capacity, and customer experience through RF optimization.</div><div class="stat-viz viz-bars" aria-hidden="true"><i style="--h:35%;--d:0.00s"></i><i style="--h:55%;--d:0.12s"></i><i style="--h:45%;--d:0.24s"></i><i style="--h:70%;--d:0.36s"></i><i style="--h:60%;--d:0.48s"></i><i style="--h:85%;--d:0.60s"></i><i style="--h:75%;--d:0.72s"></i><i style="--h:100%;--d:0.84s"></i><i style="--h:90%;--d:0.96s"></i><i style="--h:95%;--d:1.08s"></i></div>
 </div>
 <div class="stat-card">
-<div class="stat-num">2G | 3G | LTE | 5G NR</div>
+<div class="stat-num stat-num-tech"><span>2G</span><span>3G</span><span>LTE</span><span>5G NR</span></div>
 <div class="stat-title" data-sw="Utaalamu" data-ja="専門分野" data-ko="전문 분야" data-ar="التخصص" data-rw="Ubuhanga" data-zu="Ubuchwepheshe" data-xh="Ubuchule" data-ur="مہارت" data-fr="Expertise" data-es="Especialización" data-pt="Especialização" data-zh="专业领域">Expertise</div>
 <div class="stat-desc" data-sw="Upimaji, uboreshaji, na uchambuzi wa utendaji katika teknolojia mbalimbali za redio." data-ja="複数の無線技術におけるテスト、最適化、パフォーマンス分析。" data-ko="다양한 무선 기술 전반의 테스트, 최적화, 성능 분석." data-ar="الاختبار والتحسين وتحليل الأداء عبر تقنيات لاسلكية متعددة." data-rw="Ipimwa, kunozwa, n'isesengura ry'imikorere mu ikoranabuhanga ritandukanye rya radiyo." data-zu="Ukuhlolwa, ukuthuthukiswa, nokuhlaziywa kokusebenza kobuchwepheshe bomsakazo obuhlukene." data-xh="Uvavanyo, uphuculo, nohlalutyo lokusebenza kwiitekhnoloji zomsasazo ezahlukeneyo." data-ur="متعدد ریڈیو ٹیکنالوجیز میں ٹیسٹنگ، اصلاح اور کارکردگی کا تجزیہ۔" data-fr="Tests, optimisation et analyse des performances sur plusieurs technologies radio." data-es="Pruebas, optimización y análisis de rendimiento en múltiples tecnologías de radio." data-pt="Testes, otimização e análise de desempenho em várias tecnologias de rádio." data-zh="跨多种无线技术的测试、优化与性能分析。">Testing, optimization, and performance analysis across multiple radio technologies.</div>
 </div>
@@ -1391,43 +2012,51 @@ RAWASEN
 <p data-sw="Kwa zaidi ya miaka 8 iliyopita, nimesaidia makampuni makubwa ya simu Afrika Mashariki na Kusini kupitia miradi ya uboreshaji wa RF, upimaji wa mtandao, na uboreshaji wa mitandao." data-ja="過去8年以上にわたり、RF最適化、ドライブテスト、ネットワーク近代化プロジェクトを通じて、東・南アフリカの主要通信事業者を支援してきました。" data-ko="지난 8년 이상 동안 RF 최적화, 드라이브 테스트, 네트워크 현대화 프로젝트를 통해 동아프리카와 남아프리카의 주요 통신사를 지원해 왔습니다." data-ar="على مدى أكثر من 8 سنوات، دعمت كبرى شركات الاتصالات في شرق وجنوب أفريقيا من خلال مشاريع تحسين الترددات اللاسلكية واختبار الطرق وتحديث الشبكات." data-rw="Mu myaka irenga 8 ishize, nafashije amasosiyete manini ya terefone muri Afurika y'Iburasirazuba n'Amajyepfo binyuze mu mishinga yo kunoza RF, kwipimisha imiyoboro, no kunoza imiyoboro." data-zu="Eminyakeni engaphezu kwengu-8 edlule, ngisize izinkampani ezinkulu zocingo eMpumalanga naseNingizimu ne-Afrika ngamaphrojekthi okuthuthukiswa kwe-RF, ukuhlolwa kwendlela, nokuthuthukiswa kwamanethiwekhi." data-xh="Kwiminyaka engaphezulu kwesi-8 edlulileyo, ndincedise iinkampani ezinkulu zomnxeba kwiMpuma neMzantsi Afrika ngeeprojekthi zophuculo lwe-RF, uvavanyo lwendlela, nophuculo lwamanethiwekhi." data-ur="پچھلے 8 سے زائد سالوں میں، میں نے RF آپٹیمائزیشن، ڈرائیو ٹیسٹنگ، اور نیٹ ورک ماڈرنائزیشن منصوبوں کے ذریعے مشرقی اور جنوبی افریقہ کے بڑے ٹیلی کام آپریٹرز کی مدد کی ہے۔" data-fr="Au cours des 8 dernières années et plus, j'ai soutenu de grands opérateurs télécoms en Afrique de l'Est et australe à travers des projets d'optimisation RF, de tests de terrain et de modernisation de réseaux." data-es="Durante los últimos 8+ años, he apoyado a los principales operadores de telecomunicaciones en África Oriental y Meridional a través de proyectos de optimización RF, pruebas de campo y modernización de redes." data-pt="Ao longo dos últimos 8+ anos, apoiei grandes operadoras de telecomunicações na África Oriental e Austral por meio de projetos de otimização RF, testes de campo e modernização de redes." data-zh="在过去8年多的时间里,我通过射频优化、路测和网络现代化项目,为东非和南部非洲的主要电信运营商提供了支持。">Over the past 8+ years, I've supported major telecom operators across East and Southern Africa through RF optimization, drive testing, and network modernization projects.</p>
 </div>
 <div class="roam-table">
-<div class="roam-row head"><div data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Operator</div><div data-sw="Nchi" data-ja="国" data-ko="국가" data-ar="الدولة" data-rw="Igihugu" data-zu="Izwe" data-xh="Ilizwe" data-ur="ملک" data-fr="Pays" data-es="País" data-pt="País" data-zh="国家">Country</div><div data-sw="Muuzaji" data-ja="ベンダー" data-ko="공급업체" data-ar="المورّد" data-rw="Umucuruzi" data-zu="Umthengisi" data-xh="Umthengisi" data-ur="وینڈر" data-fr="Fournisseur" data-es="Proveedor" data-pt="Fornecedor" data-zh="供应商">Vendor</div><div data-sw="Mwajiri" data-ja="雇用主" data-ko="고용주" data-ar="جهة العمل" data-rw="Umukoresha" data-zu="Umqashi" data-xh="Umqeshi" data-ur="آجر" data-fr="Employeur" data-es="Empleador" data-pt="Empregador" data-zh="雇主">Employer</div></div>
+<div class="roam-row head"><div data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Operator</div><div data-sw="Nchi" data-ja="国" data-ko="국가" data-ar="الدولة" data-rw="Igihugu" data-zu="Izwe" data-xh="Ilizwe" data-ur="ملک" data-fr="Pays" data-es="País" data-pt="País" data-zh="国家">Country</div><div data-sw="Muuzaji" data-ja="ベンダー" data-ko="공급업체" data-ar="المورّد" data-rw="Umucuruzi" data-zu="Umthengisi" data-xh="Umthengisi" data-ur="وینڈر" data-fr="Fournisseur" data-es="Proveedor" data-pt="Fornecedor" data-zh="供应商">Vendor</div><div data-sw="Mwajiri" data-ja="雇用主" data-ko="고용주" data-ar="جهة العمل" data-rw="Umukoresha" data-zu="Umqashi" data-xh="Umqeshi" data-ur="آجر" data-fr="Employeur" data-es="Empleador" data-pt="Empregador" data-zh="雇主">Employer</div><div data-sw="Nyaraka">Documents</div></div>
 <div class="roam-row current">
-<div class="roam-op">Airtel <span class="roam-now"><span class="rdot"></span><span class="blink-word" data-sw="Sasa" data-ja="現在" data-ko="현재" data-ar="حاليًا" data-rw="Ubu" data-zu="Manje" data-xh="Ngoku" data-ur="اب" data-fr="Actuel" data-es="Actual" data-pt="Atual" data-zh="目前">Current</span></span><button type="button" class="id-badge-btn" onclick="document.getElementById('nkModal').classList.add('open')">🪪 <span data-sw="Ona Kitambulisho" data-ja="IDを見る" data-ko="ID 보기" data-ar="عرض البطاقة" data-rw="Reba Ikarita" data-zu="Buka I-ID" data-xh="Jonga I-ID" data-ur="شناختی کارڈ دیکھیں" data-fr="Voir la Carte" data-es="Ver Identificación" data-pt="Ver Identificação" data-zh="查看工作证">View ID</span></button></div>
+<div class="roam-op">Airtel <span class="roam-now"><span class="rdot"></span><span class="blink-word" data-sw="Sasa" data-ja="現在" data-ko="현재" data-ar="حاليًا" data-rw="Ubu" data-zu="Manje" data-xh="Ngoku" data-ur="اب" data-fr="Actuel" data-es="Actual" data-pt="Atual" data-zh="目前">Current</span></span></div>
 <div class="roam-country">Tanzania</div>
 <div class="roam-vendor">Nokia</div>
 <div class="roam-via"><a href="https://maktech.co.tz/" target="_blank" rel="noopener">Maktech</a></div>
-</div>
+<div class="roam-docs"><button type="button" class="id-badge-btn" onclick="document.getElementById('nkModal').classList.add('open')">🪪 <span data-sw="Ona Kitambulisho" data-ja="IDを見る" data-ko="ID 보기" data-ar="عرض البطاقة" data-rw="Reba Ikarita" data-zu="Buka I-ID" data-xh="Jonga I-ID" data-ur="شناختی کارڈ دیکھیں" data-fr="Voir la Carte" data-es="Ver Identificación" data-pt="Ver Identificação" data-zh="查看工作证">View ID</span></button></div></div>
 <div class="roam-row current">
-<div class="roam-op">Vodacom <span class="roam-now"><span class="rdot"></span><span class="blink-word" data-sw="Sasa" data-ja="現在" data-ko="현재" data-ar="حاليًا" data-rw="Ubu" data-zu="Manje" data-xh="Ngoku" data-ur="اب" data-fr="Actuel" data-es="Actual" data-pt="Atual" data-zh="目前">Current</span></span><button type="button" class="id-badge-btn" onclick="document.getElementById('idModal').classList.add('open')">🪪 <span data-sw="Ona Kitambulisho" data-ja="IDを見る" data-ko="ID 보기" data-ar="عرض البطاقة" data-rw="Reba Ikarita" data-zu="Buka I-ID" data-xh="Jonga I-ID" data-ur="شناختی کارڈ دیکھیں" data-fr="Voir la Carte" data-es="Ver Identificación" data-pt="Ver Identificação" data-zh="查看工作证">View ID</span></button></div>
+<div class="roam-op">Vodacom <span class="roam-now"><span class="rdot"></span><span class="blink-word" data-sw="Sasa" data-ja="現在" data-ko="현재" data-ar="حاليًا" data-rw="Ubu" data-zu="Manje" data-xh="Ngoku" data-ur="اب" data-fr="Actuel" data-es="Actual" data-pt="Atual" data-zh="目前">Current</span></span></div>
 <div class="roam-country">Tanzania</div>
 <div class="roam-vendor">Huawei</div>
 <div class="roam-via"><a href="https://www.etelinfra.com/" target="_blank" rel="noopener">ETEL Tanzania</a></div>
-</div>
+<div class="roam-docs"><button type="button" class="id-badge-btn" onclick="document.getElementById('idModal').classList.add('open')">🪪 <span data-sw="Ona Kitambulisho" data-ja="IDを見る" data-ko="ID 보기" data-ar="عرض البطاقة" data-rw="Reba Ikarita" data-zu="Buka I-ID" data-xh="Jonga I-ID" data-ur="شناختی کارڈ دیکھیں" data-fr="Voir la Carte" data-es="Ver Identificación" data-pt="Ver Identificação" data-zh="查看工作证">View ID</span></button><button type="button" class="id-badge-btn" onclick="document.getElementById('spModal').classList.add('open')">🦺 <span data-sw="Pasipoti ya Usalama">Safety Passport</span></button></div></div>
 <div class="roam-row">
 <div class="roam-op">MTN</div><div class="roam-country">Rwanda</div><div class="roam-vendor">Ericsson</div>
 <div class="roam-via"><a href="https://linkquestglobal.com/" target="_blank" rel="noopener">LinkQuest</a></div>
-</div>
+<div class="roam-docs empty">—</div></div>
+<div class="roam-row">
+<div class="roam-op">Tigo</div><div class="roam-country">Tanzania</div><div class="roam-vendor">Ericsson</div>
+<div class="roam-via"><a href="https://linkquestglobal.com/" target="_blank" rel="noopener">LinkQuest</a></div>
+<div class="roam-docs empty">—</div></div>
 <div class="roam-row">
 <div class="roam-op">Tigo</div><div class="roam-country">Tanzania</div><div class="roam-vendor">Ericsson</div>
 <div class="roam-via"><a href="https://talkpool.com/" target="_blank" rel="noopener">Talkpool</a></div>
-</div>
+<div class="roam-docs"><button type="button" class="id-badge-btn" onclick="document.getElementById('tpModal').classList.add('open')">🪪 <span>View ID</span></button></div></div>
+<div class="roam-row">
+<div class="roam-op">Tigo</div><div class="roam-country">Tanzania</div><div class="roam-vendor">Huawei</div>
+<div class="roam-via"><a href="https://egypro.com/" target="_blank" rel="noopener">EGYPRO</a></div>
+<div class="roam-docs empty">—</div></div>
 <div class="roam-row">
 <div class="roam-op">TTCL</div><div class="roam-country">Tanzania</div><div class="roam-vendor">Huawei</div>
-<div class="roam-via"><a href="https://linkers.co.tz/" target="_blank" rel="noopener">Linkers</a></div>
-</div>
+<div class="roam-via"><a href="https://www.linkers.co.tz/" target="_blank" rel="noopener">Linkers</a></div>
+<div class="roam-docs empty">—</div></div>
 <div class="roam-row">
 <div class="roam-op">Vodacom</div><div class="roam-country" data-sw="Msumbiji" data-ja="モザンビーク" data-ko="모잠비크" data-ar="موزمبيق" data-rw="Mozambike" data-zu="IMozambique" data-xh="IMozambiki" data-ur="موزمبیق" data-fr="Mozambique" data-es="Mozambique" data-pt="Moçambique" data-zh="莫桑比克">Mozambique</div><div class="roam-vendor">Huawei</div>
 <div class="roam-via"><a href="https://maktech.co.tz/" target="_blank" rel="noopener">Maktech</a></div>
-</div>
+<div class="roam-docs empty">—</div></div>
 <div class="roam-row">
 <div class="roam-op">Vodacom</div><div class="roam-country" data-sw="Afrika Kusini" data-ja="南アフリカ" data-ko="남아프리카공화국" data-ar="جنوب أفريقيا" data-rw="Afurika y'Epfo" data-zu="INingizimu Afrika" data-xh="IMzantsi Afrika" data-ur="جنوبی افریقہ" data-fr="Afrique du Sud" data-es="Sudáfrica" data-pt="África do Sul" data-zh="南非">South Africa</div><div class="roam-vendor">Nokia</div>
 <div class="roam-via"><a href="https://maktech.co.tz/" target="_blank" rel="noopener">Maktech</a></div>
-</div>
+<div class="roam-docs empty">—</div></div>
 <div class="roam-row">
 <div class="roam-op">Vodacom</div><div class="roam-country">Tanzania</div><div class="roam-vendor">Nokia</div>
 <div class="roam-via"><a href="https://maktech.co.tz/" target="_blank" rel="noopener">Maktech</a></div>
-</div>
+<div class="roam-docs empty">—</div></div>
 </div>
 </section>
 
@@ -1513,22 +2142,27 @@ RAWASEN
 </div>
 <div class="proj-item">
 <div class="proj-top"><div class="proj-title" data-sw="Mradi wa Kundi la Maeneo na Malalamiko ya Wateja wa MTN Rwanda" data-ja="MTNルワンダ クラスター・顧客苦情プロジェクト" data-ko="MTN 르완다 클러스터 및 고객 불만 프로젝트" data-ar="مشروع مجموعات وشكاوى عملاء MTN رواندا" data-rw="Umushinga w'Itsinda ry'Ahantu n'Ibirego by'Abakiriya bya MTN Rwanda" data-zu="Iphrojekthi Yeqoqo Nezikhalazo Zamakhasimende ye-MTN Rwanda" data-xh="Iprojekthi Yeqela Neentyeleko Zabathengi ye-MTN Rwanda" data-ur="MTN روانڈا کلسٹر اور کسٹمر شکایت پراجیکٹ" data-fr="Projet Cluster et Réclamations Clients MTN Rwanda" data-es="Proyecto de Clúster y Quejas de Clientes de MTN Ruanda" data-pt="Projeto de Cluster e Reclamações de Clientes da MTN Ruanda" data-zh="MTN卢旺达集群与客户投诉项目">MTN Rwanda Cluster &amp; Customer Complaint Project</div><div class="proj-duration">2024 – 2025</div></div>
-<div class="proj-meta"><span><span class="m-label" data-sw="Nafasi" data-ja="役職" data-ko="역할" data-ar="المنصب" data-rw="Umwanya" data-zu="Isikhundla" data-xh="Indima" data-ur="کردار" data-fr="Rôle" data-es="Puesto" data-pt="Cargo" data-zh="职位">Role</span><span class="m-val" data-sw="Mhandisi wa Upimaji wa Mtandao" data-ja="ドライブテストエンジニア" data-ko="드라이브 테스트 엔지니어" data-ar="مهندس اختبار الطرق" data-rw="Injeniyeri w'Ipimwa ry'Imiyoboro" data-zu="Injiniyela Wokuhlolwa Kwendlela" data-xh="Injineli Yovavanyo Lwendlela" data-ur="ڈرائیو ٹیسٹ انجینئر" data-fr="Ingénieur Tests de Terrain" data-es="Ingeniero de Pruebas de Campo" data-pt="Engenheiro de Testes de Campo" data-zh="路测工程师">Drive Test Engineer</span></span><span><span class="m-label" data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Company</span><span class="m-val">LinkQuest Tanzania</span></span><span><span class="m-label" data-sw="Mteja" data-ja="顧客" data-ko="고객" data-ar="العميل" data-rw="Umukiriya" data-zu="Ikhasimende" data-xh="Umthengi" data-ur="کسٹمر" data-fr="Client" data-es="Cliente" data-pt="Cliente" data-zh="客户">Customer</span><span class="m-val">MTN Rwanda</span></span></div>
+<div class="proj-meta"><span><span class="m-label" data-sw="Nafasi" data-ja="役職" data-ko="역할" data-ar="المنصب" data-rw="Umwanya" data-zu="Isikhundla" data-xh="Indima" data-ur="کردار" data-fr="Rôle" data-es="Puesto" data-pt="Cargo" data-zh="职位">Role</span><span class="m-val" data-sw="Mhandisi wa Upimaji wa Mtandao" data-ja="ドライブテストエンジニア" data-ko="드라이브 테스트 엔지니어" data-ar="مهندس اختبار الطرق" data-rw="Injeniyeri w'Ipimwa ry'Imiyoboro" data-zu="Injiniyela Wokuhlolwa Kwendlela" data-xh="Injineli Yovavanyo Lwendlela" data-ur="ڈرائیو ٹیسٹ انجینئر" data-fr="Ingénieur Tests de Terrain" data-es="Ingeniero de Pruebas de Campo" data-pt="Engenheiro de Testes de Campo" data-zh="路测工程师">Drive Test Engineer</span></span><span><span class="m-label" data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Company</span><span class="m-val"><a class="m-link" href="https://linkquestglobal.com/" target="_blank" rel="noopener">LinkQuest Tanzania</a></span></span><span><span class="m-label" data-sw="Mteja" data-ja="顧客" data-ko="고객" data-ar="العميل" data-rw="Umukiriya" data-zu="Ikhasimende" data-xh="Umthengi" data-ur="کسٹمر" data-fr="Client" data-es="Cliente" data-pt="Cliente" data-zh="客户">Customer</span><span class="m-val">MTN Rwanda</span></span></div>
 <ul class="proj-highlights"><li data-sw="Upimaji wa Kundi la Maeneo Nchini Rwanda" data-ja="ルワンダ全土でのクラスタードライブテスト" data-ko="르완다 전역 클러스터 드라이브 테스트" data-ar="اختبار طرق المجموعات في رواندا" data-rw="Kwipimisha Itsinda ry'Ahantu mu Rwanda" data-zu="Ukuhlolwa Kwendlela Yeqoqo eRwanda" data-xh="Uvavanyo Lwendlela Yeqela eRwanda" data-ur="روانڈا بھر میں کلسٹر ڈرائیو ٹیسٹنگ" data-fr="Tests de Terrain par Grappe à travers le Rwanda" data-es="Pruebas de Campo por Clúster en Ruanda" data-pt="Testes de Campo em Cluster em Ruanda" data-zh="卢旺达全境集群路测">Cluster Drive Testing Across Rwanda</li><li>Customer Complaint Investigations</li><li data-sw="Utatuzi wa Matatizo ya Mfikio na Ubora" data-ja="カバレッジおよび品質問題の解決" data-ko="커버리지 및 품질 문제 해결" data-ar="حل مشاكل التغطية والجودة" data-rw="Gukemura Ibibazo by'Ikwirakwizwa n'Ireme" data-zu="Ukuxazululwa Kwezinkinga Zokufinyeleleka Neqophelo" data-xh="Ukusonjululwa Kweengxaki Zokufikeleleka Nomgangatho" data-ur="کوریج اور کوالٹی کے مسائل کا حل" data-fr="Résolution des problèmes de couverture et de qualité" data-es="Resolución de Problemas de Cobertura y Calidad" data-pt="Resolução de Problemas de Cobertura e Qualidade" data-zh="覆盖与质量问题解决">Coverage and Quality Issue Resolution</li></ul>
 </div>
 <div class="proj-item">
-<div class="proj-top"><div class="proj-title" data-sw="Mradi wa Ujenzi wa Maeneo Mapya na Uboreshaji wa Tigo" data-ja="Tigo NSBおよび近代化プロジェクト" data-ko="Tigo NSB 및 현대화 프로젝트" data-ar="مشروع بناء مواقع جديدة وتحديث Tigo" data-rw="Umushinga wo Kubaka Ahantu Hashya no Kunoza Tigo" data-zu="Iphrojekthi ye-NSB Nokuthuthukiswa kwe-Tigo" data-xh="Iprojekthi ye-NSB Nophuculo lwe-Tigo" data-ur="Tigo NSB اور ماڈرنائزیشن پراجیکٹ" data-fr="Projet NSB et Modernisation Tigo" data-es="Proyecto de NSB y Modernización de Tigo" data-pt="Projeto de NSB e Modernização da Tigo" data-zh="Tigo新建站点与现代化项目">Tigo NSB &amp; Modernization Project</div><div class="proj-duration">2023 – 2024</div></div>
-<div class="proj-meta"><span><span class="m-label" data-sw="Nafasi" data-ja="役職" data-ko="역할" data-ar="المنصب" data-rw="Umwanya" data-zu="Isikhundla" data-xh="Indima" data-ur="کردار" data-fr="Rôle" data-es="Puesto" data-pt="Cargo" data-zh="职位">Role</span><span class="m-val" data-sw="Mhandisi wa Upimaji wa Mtandao" data-ja="ドライブテストエンジニア" data-ko="드라이브 테스트 엔지니어" data-ar="مهندس اختبار الطرق" data-rw="Injeniyeri w'Ipimwa ry'Imiyoboro" data-zu="Injiniyela Wokuhlolwa Kwendlela" data-xh="Injineli Yovavanyo Lwendlela" data-ur="ڈرائیو ٹیسٹ انجینئر" data-fr="Ingénieur Tests de Terrain" data-es="Ingeniero de Pruebas de Campo" data-pt="Engenheiro de Testes de Campo" data-zh="路测工程师">Drive Test Engineer</span></span><span><span class="m-label" data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Company</span><span class="m-val">Talkpool Tanzania</span></span><span><span class="m-label" data-sw="Mteja" data-ja="顧客" data-ko="고객" data-ar="العميل" data-rw="Umukiriya" data-zu="Ikhasimende" data-xh="Umthengi" data-ur="کسٹمر" data-fr="Client" data-es="Cliente" data-pt="Cliente" data-zh="客户">Customer</span><span class="m-val">Tigo Tanzania</span></span><span><span class="m-label" data-sw="Muuzaji" data-ja="ベンダー" data-ko="공급업체" data-ar="المورّد" data-rw="Umucuruzi" data-zu="Umthengisi" data-xh="Umthengisi" data-ur="وینڈر" data-fr="Fournisseur" data-es="Proveedor" data-pt="Fornecedor" data-zh="供应商">Vendor</span><span class="m-val">Ericsson</span></span></div>
-<ul class="proj-highlights"><li data-sw="Uboreshaji na Ujenzi wa Maeneo Mapya (NSB) Nchi Nzima" data-ja="全国規模の近代化と新規サイト構築 (NSB)" data-ko="전국 규모의 현대화 및 신규 사이트 구축(NSB)" data-ar="تحديث وبناء مواقع جديدة (NSB) على مستوى الدولة" data-rw="Kunoza no Kubaka Ahantu Hashya (NSB) mu Gihugu Hose" data-zu="Ukuthuthukiswa Nokwakhiwa Kwamasayithi Amasha (NSB) Ezweni Lonke" data-xh="Uphuculo Nokwakhiwa Kweendawo Ezintsha (NSB) Kwilizwe Lonke" data-ur="ملک بھر میں ماڈرنائزیشن اور نئی سائٹ کی تعمیر (NSB)" data-fr="Modernisation et construction de nouveaux sites (NSB) à l'échelle nationale" data-es="Modernización y Construcción de Nuevos Sitios (NSB) a Nivel Nacional" data-pt="Modernização e Construção de Novos Sites (NSB) em Todo o País" data-zh="全国范围现代化与新站点建设(NSB)">Nationwide Modernization and New Site Build (NSB)</li><li data-sw="Ukubalifu wa Maeneo na Upimaji wa Mtandao" data-ja="サイト受け入れとドライブテスト" data-ko="사이트 수락 및 드라이브 테스트" data-ar="قبول المواقع واختبار الطرق" data-rw="Kwemeza Ahantu no Kwipimisha Imiyoboro" data-zu="Ukwamukelwa Kwesayithi Nokuhlolwa Kwendlela" data-xh="Ukwamkeleka Kwendawo Novavanyo Lwendlela" data-ur="سائٹ کی قبولیت اور ڈرائیو ٹیسٹنگ" data-fr="Acceptation de site et tests de terrain" data-es="Aceptación de Sitio y Pruebas de Campo" data-pt="Aceitação de Site e Testes de Campo" data-zh="站点验收与路测">Site Acceptance and Drive Testing</li><li data-sw="Uthibitishaji wa Mfikio na KPI" data-ja="カバレッジ検証とKPI確認" data-ko="커버리지 검증 및 KPI 확인" data-ar="التحقق من التغطية ومؤشرات الأداء" data-rw="Kwemeza Ikwirakwizwa na KPI" data-zu="Ukuqinisekiswa Kokufinyeleleka ne-KPI" data-xh="Ukuqinisekiswa Kokufikeleleka ne-KPI" data-ur="کوریج کی توثیق اور KPI ویریفیکیشن" data-fr="Validation de la couverture et vérification des KPI" data-es="Validación de Cobertura y Verificación de KPI" data-pt="Validação de Cobertura e Verificação de KPI" data-zh="覆盖验证与KPI核实">Coverage Validation and KPI Verification</li></ul>
+<div class="proj-top"><div class="proj-title" data-sw="Mradi wa Ujenzi wa Maeneo Mapya wa Tigo (NSB)" data-ja="Tigo NSBプロジェクト" data-ko="Tigo NSB 프로젝트" data-ar="مشروع بناء مواقع جديدة لـ Tigo" data-rw="Umushinga wo Kubaka Ahantu Hashya wa Tigo" data-zu="Iphrojekthi ye-NSB ye-Tigo" data-xh="Iprojekthi ye-NSB ye-Tigo" data-ur="Tigo NSB پراجیکٹ" data-fr="Projet NSB Tigo" data-es="Proyecto NSB de Tigo" data-pt="Projeto NSB da Tigo" data-zh="Tigo新建站点项目">Tigo NSB Project</div><div class="proj-duration">2023 – 2024</div></div>
+<div class="proj-meta"><span><span class="m-label" data-sw="Nafasi" data-ja="役職" data-ko="역할" data-ar="المنصب" data-rw="Umwanya" data-zu="Isikhundla" data-xh="Indima" data-ur="کردار" data-fr="Rôle" data-es="Puesto" data-pt="Cargo" data-zh="职位">Role</span><span class="m-val" data-sw="Mhandisi wa Upimaji wa Mtandao" data-ja="ドライブテストエンジニア" data-ko="드라이브 테스트 엔지니어" data-ar="مهندس اختبار الطرق" data-rw="Injeniyeri w'Ipimwa ry'Imiyoboro" data-zu="Injiniyela Wokuhlolwa Kwendlela" data-xh="Injineli Yovavanyo Lwendlela" data-ur="ڈرائیو ٹیسٹ انجینئر" data-fr="Ingénieur Tests de Terrain" data-es="Ingeniero de Pruebas de Campo" data-pt="Engenheiro de Testes de Campo" data-zh="路测工程师">Drive Test Engineer</span></span><span><span class="m-label" data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Company</span><span class="m-val"><a class="m-link" href="https://linkquestglobal.com/" target="_blank" rel="noopener">LinkQuest Tanzania</a></span></span><span><span class="m-label" data-sw="Mteja" data-ja="顧客" data-ko="고객" data-ar="العميل" data-rw="Umukiriya" data-zu="Ikhasimende" data-xh="Umthengi" data-ur="کسٹمر" data-fr="Client" data-es="Cliente" data-pt="Cliente" data-zh="客户">Customer</span><span class="m-val">Tigo Tanzania</span></span><span><span class="m-label" data-sw="Muuzaji" data-ja="ベンダー" data-ko="공급업체" data-ar="المورّد" data-rw="Umucuruzi" data-zu="Umthengisi" data-xh="Umthengisi" data-ur="وینڈر" data-fr="Fournisseur" data-es="Proveedor" data-pt="Fornecedor" data-zh="供应商">Vendor</span><span class="m-val">Ericsson</span></span></div>
+<ul class="proj-highlights"><li data-sw="Ujenzi wa Maeneo Mapya (NSB) Nchi Nzima" data-ja="全国規模の新規サイト構築 (NSB)" data-ko="전국 규모의 신규 사이트 구축(NSB)" data-ar="بناء مواقع جديدة (NSB) على مستوى الدولة" data-rw="Kubaka Ahantu Hashya (NSB) mu Gihugu Hose" data-zu="Ukwakhiwa Kwamasayithi Amasha (NSB) Ezweni Lonke" data-xh="Ukwakhiwa Kweendawo Ezintsha (NSB) Kwilizwe Lonke" data-ur="ملک بھر میں نئی سائٹ کی تعمیر (NSB)" data-fr="Construction de nouveaux sites (NSB) à l'échelle nationale" data-es="Construcción de Nuevos Sitios (NSB) a Nivel Nacional" data-pt="Construção de Novos Sites (NSB) em Todo o País" data-zh="全国范围新站点建设(NSB)">Nationwide New Site Build (NSB)</li><li data-sw="Ukubalifu wa Maeneo na Upimaji wa Mtandao" data-ja="サイト受け入れとドライブテスト" data-ko="사이트 수락 및 드라이브 테스트" data-ar="قبول المواقع واختبار الطرق" data-rw="Kwemeza Ahantu no Kwipimisha Imiyoboro" data-zu="Ukwamukelwa Kwesayithi Nokuhlolwa Kwendlela" data-xh="Ukwamkeleka Kwendawo Novavanyo Lwendlela" data-ur="سائٹ کی قبولیت اور ڈرائیو ٹیسٹنگ" data-fr="Acceptation de site et tests de terrain" data-es="Aceptación de Sitio y Pruebas de Campo" data-pt="Aceitação de Site e Testes de Campo" data-zh="站点验收与路测">Site Acceptance and Drive Testing</li><li data-sw="Uthibitishaji wa Mfikio na KPI" data-ja="カバレッジ検証とKPI確認" data-ko="커버리지 검증 및 KPI 확인" data-ar="التحقق من التغطية ومؤشرات الأداء" data-rw="Kwemeza Ikwirakwizwa na KPI" data-zu="Ukuqinisekiswa Kokufinyeleleka ne-KPI" data-xh="Ukuqinisekiswa Kokufikeleleka ne-KPI" data-ur="کوریج کی توثیق اور KPI ویریفیکیشن" data-fr="Validation de la couverture et vérification des KPI" data-es="Validación de Cobertura y Verificación de KPI" data-pt="Validação de Cobertura e Verificação de KPI" data-zh="覆盖验证与KPI核实">Coverage Validation and KPI Verification</li></ul>
+</div>
+<div class="proj-item">
+<div class="proj-top"><div class="proj-title" data-sw="Mradi wa Uboreshaji na Swap ya Ericsson wa Tigo" data-ja="Tigo近代化・Ericssonスワッププロジェクト" data-ko="Tigo 현대화 및 Ericsson 스왑 프로젝트" data-ar="مشروع تحديث Tigo واستبدال المعدات بـ Ericsson" data-rw="Umushinga wo Kunoza Tigo no Gusimbuza Ibikoresho na Ericsson" data-zu="Iphrojekthi Yokuthuthukiswa kwe-Tigo Nokushintshwa ku-Ericsson" data-xh="Iprojekthi Yophuculo lwe-Tigo Notshintsho oluya ku-Ericsson" data-ur="Tigo ماڈرنائزیشن اور Ericsson سواپ پراجیکٹ" data-fr="Projet de Modernisation et Swap Ericsson Tigo" data-es="Proyecto de Modernización y Swap a Ericsson de Tigo" data-pt="Projeto de Modernização e Swap para Ericsson da Tigo" data-zh="Tigo现代化及Ericsson设备替换项目">Tigo Modernization &amp; Ericsson Swap Project</div><div class="proj-duration">2022 – 2023</div></div>
+<div class="proj-meta"><span><span class="m-label" data-sw="Nafasi" data-ja="役職" data-ko="역할" data-ar="المنصب" data-rw="Umwanya" data-zu="Isikhundla" data-xh="Indima" data-ur="کردار" data-fr="Rôle" data-es="Puesto" data-pt="Cargo" data-zh="职位">Role</span><span class="m-val" data-sw="Mhandisi wa Upimaji wa Mtandao" data-ja="ドライブテストエンジニア" data-ko="드라이브 테스트 엔지니어" data-ar="مهندس اختبار الطرق" data-rw="Injeniyeri w'Ipimwa ry'Imiyoboro" data-zu="Injiniyela Wokuhlolwa Kwendlela" data-xh="Injineli Yovavanyo Lwendlela" data-ur="ڈرائیو ٹیسٹ انجینئر" data-fr="Ingénieur Tests de Terrain" data-es="Ingeniero de Pruebas de Campo" data-pt="Engenheiro de Testes de Campo" data-zh="路测工程师">Drive Test Engineer</span></span><span><span class="m-label" data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Company</span><span class="m-val"><a class="m-link" href="https://talkpool.com/" target="_blank" rel="noopener">Talkpool Tanzania</a></span></span><span><span class="m-label" data-sw="Mteja" data-ja="顧客" data-ko="고객" data-ar="العميل" data-rw="Umukiriya" data-zu="Ikhasimende" data-xh="Umthengi" data-ur="کسٹمر" data-fr="Client" data-es="Cliente" data-pt="Cliente" data-zh="客户">Customer</span><span class="m-val">Tigo Tanzania</span></span><span><span class="m-label" data-sw="Muuzaji" data-ja="ベンダー" data-ko="공급업체" data-ar="المورّد" data-rw="Umucuruzi" data-zu="Umthengisi" data-xh="Umthengisi" data-ur="وینڈر" data-fr="Fournisseur" data-es="Proveedor" data-pt="Fornecedor" data-zh="供应商">Vendor</span><span class="m-val">Ericsson</span></span></div>
+<ul class="proj-highlights"><li data-sw="Swap ya nchi nzima: kuondoa vifaa vya vendors wote wa zamani na kuweka Ericsson" data-ja="全国規模のスワップ展開：既存ベンダー機器をすべてEricssonに置き換え" data-ko="전국 규모 스왑 롤아웃: 기존 벤더 장비 전체를 Ericsson으로 교체" data-ar="استبدال على مستوى الدولة: إزالة معدات جميع الموردين السابقين وتركيب Ericsson" data-rw="Gusimbuza mu gihugu hose: gukuraho ibikoresho by'abatanga bose ba kera no gushyiraho Ericsson" data-zu="Ukushintshwa ezweni lonke: ukususa yonke imishini yabahlinzeki abadala kufakwe i-Ericsson" data-xh="Utshintsho kwilizwe lonke: ukususa zonke izixhobo zabathengisi abadala kufakwe i-Ericsson" data-ur="ملک گیر سواپ رول آؤٹ: تمام پرانے وینڈرز کے آلات ہٹا کر Ericsson نصب کرنا" data-fr="Swap à l'échelle nationale : remplacement de tous les équipements des anciens fournisseurs par Ericsson" data-es="Swap a nivel nacional: reemplazo de todos los equipos de proveedores anteriores por Ericsson" data-pt="Swap em todo o país: substituição de todos os equipamentos de fornecedores antigos por Ericsson" data-zh="全国范围设备替换：将所有原有厂商设备替换为Ericsson">Nationwide swap rollout: replacing all legacy vendor equipment with Ericsson</li><li data-sw="Ukubalifu wa Maeneo na Upimaji wa Mtandao" data-ja="サイト受け入れとドライブテスト" data-ko="사이트 수락 및 드라이브 테스트" data-ar="قبول المواقع واختبار الطرق" data-rw="Kwemeza Ahantu no Kwipimisha Imiyoboro" data-zu="Ukwamukelwa Kwesayithi Nokuhlolwa Kwendlela" data-xh="Ukwamkeleka Kwendawo Novavanyo Lwendlela" data-ur="سائٹ کی قبولیت اور ڈرائیو ٹیسٹنگ" data-fr="Acceptation de site et tests de terrain" data-es="Aceptación de Sitio y Pruebas de Campo" data-pt="Aceitação de Site e Testes de Campo" data-zh="站点验收与路测">Site Acceptance and Drive Testing</li><li data-sw="Uthibitishaji wa Mfikio na KPI" data-ja="カバレッジ検証とKPI確認" data-ko="커버리지 검증 및 KPI 확인" data-ar="التحقق من التغطية ومؤشرات الأداء" data-rw="Kwemeza Ikwirakwizwa na KPI" data-zu="Ukuqinisekiswa Kokufinyeleleka ne-KPI" data-xh="Ukuqinisekiswa Kokufikeleleka ne-KPI" data-ur="کوریج کی توثیق اور KPI ویریفیکیشن" data-fr="Validation de la couverture et vérification des KPI" data-es="Validación de Cobertura y Verificación de KPI" data-pt="Validação de Cobertura e Verificação de KPI" data-zh="覆盖验证与KPI核实">Coverage Validation and KPI Verification</li></ul>
 </div>
 <div class="proj-item">
 <div class="proj-top"><div class="proj-title" data-sw="Mradi wa Ujenzi wa Maeneo Mapya wa TTCL" data-ja="TTCL NSBプロジェクト" data-ko="TTCL NSB 프로젝트" data-ar="مشروع بناء مواقع جديدة لـ TTCL" data-rw="Umushinga wo Kubaka Ahantu Hashya wa TTCL" data-zu="Iphrojekthi ye-NSB ye-TTCL" data-xh="Iprojekthi ye-NSB ye-TTCL" data-ur="TTCL NSB پراجیکٹ" data-fr="Projet NSB de TTCL" data-es="Proyecto de NSB de TTCL" data-pt="Projeto de NSB da TTCL" data-zh="TTCL新建站点项目">TTCL NSB Project</div><div class="proj-duration">2022 – 2023</div></div>
-<div class="proj-meta"><span><span class="m-label" data-sw="Nafasi" data-ja="役職" data-ko="역할" data-ar="المنصب" data-rw="Umwanya" data-zu="Isikhundla" data-xh="Indima" data-ur="کردار" data-fr="Rôle" data-es="Puesto" data-pt="Cargo" data-zh="职位">Role</span><span class="m-val" data-sw="Mhandisi wa Upimaji wa Mtandao" data-ja="ドライブテストエンジニア" data-ko="드라이브 테스트 엔지니어" data-ar="مهندس اختبار الطرق" data-rw="Injeniyeri w'Ipimwa ry'Imiyoboro" data-zu="Injiniyela Wokuhlolwa Kwendlela" data-xh="Injineli Yovavanyo Lwendlela" data-ur="ڈرائیو ٹیسٹ انجینئر" data-fr="Ingénieur Tests de Terrain" data-es="Ingeniero de Pruebas de Campo" data-pt="Engenheiro de Testes de Campo" data-zh="路测工程师">Drive Test Engineer</span></span><span><span class="m-label" data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Company</span><span class="m-val">LinkQuest Tanzania</span></span><span><span class="m-label" data-sw="Mteja" data-ja="顧客" data-ko="고객" data-ar="العميل" data-rw="Umukiriya" data-zu="Ikhasimende" data-xh="Umthengi" data-ur="کسٹمر" data-fr="Client" data-es="Cliente" data-pt="Cliente" data-zh="客户">Customer</span><span class="m-val">TTCL Tanzania</span></span><span><span class="m-label" data-sw="Muuzaji" data-ja="ベンダー" data-ko="공급업체" data-ar="المورّد" data-rw="Umucuruzi" data-zu="Umthengisi" data-xh="Umthengisi" data-ur="وینڈر" data-fr="Fournisseur" data-es="Proveedor" data-pt="Fornecedor" data-zh="供应商">Vendor</span><span class="m-val">Aviat Networks</span></span></div>
+<div class="proj-meta"><span><span class="m-label" data-sw="Nafasi" data-ja="役職" data-ko="역할" data-ar="المنصب" data-rw="Umwanya" data-zu="Isikhundla" data-xh="Indima" data-ur="کردار" data-fr="Rôle" data-es="Puesto" data-pt="Cargo" data-zh="职位">Role</span><span class="m-val" data-sw="Mhandisi wa Upimaji wa Mtandao" data-ja="ドライブテストエンジニア" data-ko="드라이브 테스트 엔지니어" data-ar="مهندس اختبار الطرق" data-rw="Injeniyeri w'Ipimwa ry'Imiyoboro" data-zu="Injiniyela Wokuhlolwa Kwendlela" data-xh="Injineli Yovavanyo Lwendlela" data-ur="ڈرائیو ٹیسٹ انجینئر" data-fr="Ingénieur Tests de Terrain" data-es="Ingeniero de Pruebas de Campo" data-pt="Engenheiro de Testes de Campo" data-zh="路测工程师">Drive Test Engineer</span></span><span><span class="m-label" data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Company</span><span class="m-val"><a class="m-link" href="https://www.linkers.co.tz/" target="_blank" rel="noopener">Linkers Tanzania</a></span></span><span><span class="m-label" data-sw="Mteja" data-ja="顧客" data-ko="고객" data-ar="العميل" data-rw="Umukiriya" data-zu="Ikhasimende" data-xh="Umthengi" data-ur="کسٹمر" data-fr="Client" data-es="Cliente" data-pt="Cliente" data-zh="客户">Customer</span><span class="m-val">TTCL Tanzania</span></span><span><span class="m-label" data-sw="Muuzaji" data-ja="ベンダー" data-ko="공급업체" data-ar="المورّد" data-rw="Umucuruzi" data-zu="Umthengisi" data-xh="Umthengisi" data-ur="وینڈر" data-fr="Fournisseur" data-es="Proveedor" data-pt="Fornecedor" data-zh="供应商">Vendor</span><span class="m-val">Aviat Networks</span></span></div>
 <ul class="proj-highlights"><li data-sw="Shughuli za Ujenzi wa Maeneo Mapya (NSB)" data-ja="新規サイト構築 (NSB) 業務" data-ko="신규 사이트 구축(NSB) 업무" data-ar="أنشطة بناء المواقع الجديدة (NSB)" data-rw="Ibikorwa byo Kubaka Ahantu Hashya (NSB)" data-zu="Imisebenzi Yokwakhiwa Kwamasayithi Amasha (NSB)" data-xh="Imisebenzi Yokwakhiwa Kweendawo Ezintsha (NSB)" data-ur="نئی سائٹ کی تعمیر (NSB) کی سرگرمیاں" data-fr="Activités de construction de nouveaux sites (NSB)" data-es="Actividades de Construcción de Nuevos Sitios (NSB)" data-pt="Atividades de Construção de Novos Sites (NSB)" data-zh="新建站点(NSB)工作">New Site Build (NSB) Activities</li><li data-sw="Uthibitishaji Baada ya Uunganishaji na Upimaji wa Mtandao" data-ja="統合後検証とドライブテスト" data-ko="통합 후 검증 및 드라이브 테스트" data-ar="التحقق بعد التكامل واختبار الطرق" data-rw="Kwemeza Nyuma yo Guhuza no Kwipimisha Imiyoboro" data-zu="Ukuqinisekiswa Emva Kokuhlangana Nokuhlolwa Kwendlela" data-xh="Ukuqinisekiswa Emva Kodibaniso Novavanyo Lwendlela" data-ur="پوسٹ انٹیگریشن ویریفیکیشن اور ڈرائیو ٹیسٹنگ" data-fr="Vérification post-intégration et tests de terrain" data-es="Verificación Post-Integración y Pruebas de Campo" data-pt="Verificação Pós-Integração e Testes de Campo" data-zh="集成后验证与路测">Post-Integration Verification and Drive Testing</li><li data-sw="Uthibitishaji wa Mfikio na Uchambuzi wa KPI" data-ja="カバレッジ検証とKPI分析" data-ko="커버리지 검증 및 KPI 분석" data-ar="التحقق من التغطية وتحليل مؤشرات الأداء" data-rw="Kwemeza Ikwirakwizwa n'Isesengura rya KPI" data-zu="Ukuqinisekiswa Kokufinyeleleka Nokuhlaziywa kwe-KPI" data-xh="Ukuqinisekiswa Kokufikeleleka Nohlalutyo lwe-KPI" data-ur="کوریج کی توثیق اور KPI تجزیہ" data-fr="Validation de la couverture et analyse des KPI" data-es="Validación de Cobertura y Análisis de KPI" data-pt="Validação de Cobertura e Análise de KPI" data-zh="覆盖验证与KPI分析">Coverage Validation and KPI Analysis</li></ul>
 </div>
 <div class="proj-item">
 <div class="proj-top"><div class="proj-title" data-sw="Mradi wa Uboreshaji wa Tigo Cheetah" data-ja="Tigo Cheetah最適化プロジェクト" data-ko="Tigo Cheetah 최적화 프로젝트" data-ar="مشروع تحسين Tigo Cheetah" data-rw="Umushinga wo Kunoza Tigo Cheetah" data-zu="Iphrojekthi Yokuthuthukiswa kwe-Tigo Cheetah" data-xh="Iprojekthi Yophuculo lwe-Tigo Cheetah" data-ur="Tigo Cheetah آپٹیمائزیشن پراجیکٹ" data-fr="Projet d'optimisation Tigo Cheetah" data-es="Proyecto de Optimización Tigo Cheetah" data-pt="Projeto de Otimização Tigo Cheetah" data-zh="Tigo Cheetah优化项目">Tigo Cheetah Optimization Project</div><div class="proj-duration">2021 – 2022</div></div>
-<div class="proj-meta"><span><span class="m-label" data-sw="Nafasi" data-ja="役職" data-ko="역할" data-ar="المنصب" data-rw="Umwanya" data-zu="Isikhundla" data-xh="Indima" data-ur="کردار" data-fr="Rôle" data-es="Puesto" data-pt="Cargo" data-zh="职位">Role</span><span class="m-val" data-sw="Mhandisi wa Upimaji wa Mtandao" data-ja="ドライブテストエンジニア" data-ko="드라이브 테스트 엔지니어" data-ar="مهندس اختبار الطرق" data-rw="Injeniyeri w'Ipimwa ry'Imiyoboro" data-zu="Injiniyela Wokuhlolwa Kwendlela" data-xh="Injineli Yovavanyo Lwendlela" data-ur="ڈرائیو ٹیسٹ انجینئر" data-fr="Ingénieur Tests de Terrain" data-es="Ingeniero de Pruebas de Campo" data-pt="Engenheiro de Testes de Campo" data-zh="路测工程师">Drive Test Engineer</span></span><span><span class="m-label" data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Company</span><span class="m-val">Talkpool Tanzania</span></span><span><span class="m-label" data-sw="Mteja" data-ja="顧客" data-ko="고객" data-ar="العميل" data-rw="Umukiriya" data-zu="Ikhasimende" data-xh="Umthengi" data-ur="کسٹمر" data-fr="Client" data-es="Cliente" data-pt="Cliente" data-zh="客户">Customer</span><span class="m-val">Tigo Tanzania</span></span><span><span class="m-label" data-sw="Muuzaji" data-ja="ベンダー" data-ko="공급업체" data-ar="المورّد" data-rw="Umucuruzi" data-zu="Umthengisi" data-xh="Umthengisi" data-ur="وینڈر" data-fr="Fournisseur" data-es="Proveedor" data-pt="Fornecedor" data-zh="供应商">Vendor</span><span class="m-val">Ericsson</span></span></div>
+<div class="proj-meta"><span><span class="m-label" data-sw="Nafasi" data-ja="役職" data-ko="역할" data-ar="المنصب" data-rw="Umwanya" data-zu="Isikhundla" data-xh="Indima" data-ur="کردار" data-fr="Rôle" data-es="Puesto" data-pt="Cargo" data-zh="职位">Role</span><span class="m-val" data-sw="Mhandisi wa Upimaji wa Mtandao" data-ja="ドライブテストエンジニア" data-ko="드라이브 테스트 엔지니어" data-ar="مهندس اختبار الطرق" data-rw="Injeniyeri w'Ipimwa ry'Imiyoboro" data-zu="Injiniyela Wokuhlolwa Kwendlela" data-xh="Injineli Yovavanyo Lwendlela" data-ur="ڈرائیو ٹیسٹ انجینئر" data-fr="Ingénieur Tests de Terrain" data-es="Ingeniero de Pruebas de Campo" data-pt="Engenheiro de Testes de Campo" data-zh="路测工程师">Drive Test Engineer</span></span><span><span class="m-label" data-sw="Kampuni" data-ja="会社" data-ko="회사" data-ar="الشركة" data-rw="Isosiyete" data-zu="Inkampani" data-xh="Inkampani" data-ur="کمپنی" data-fr="Entreprise" data-es="Empresa" data-pt="Empresa" data-zh="公司">Company</span><span class="m-val"><a class="m-link" href="https://egypro.com/" target="_blank" rel="noopener">EGYPRO</a></span></span><span><span class="m-label" data-sw="Mteja" data-ja="顧客" data-ko="고객" data-ar="العميل" data-rw="Umukiriya" data-zu="Ikhasimende" data-xh="Umthengi" data-ur="کسٹمر" data-fr="Client" data-es="Cliente" data-pt="Cliente" data-zh="客户">Customer</span><span class="m-val">Tigo Tanzania</span></span><span><span class="m-label" data-sw="Muuzaji" data-ja="ベンダー" data-ko="공급업체" data-ar="المورّد" data-rw="Umucuruzi" data-zu="Umthengisi" data-xh="Umthengisi" data-ur="وینڈر" data-fr="Fournisseur" data-es="Proveedor" data-pt="Fornecedor" data-zh="供应商">Vendor</span><span class="m-val">Huawei</span></span></div>
 <ul class="proj-highlights"><li data-sw="Upimaji wa Kundi la Maeneo Nchi Nzima" data-ja="全国規模のクラスタードライブテスト" data-ko="전국 규모 클러스터 드라이브 테스트" data-ar="اختبار طرق المجموعات على مستوى الدولة" data-rw="Kwipimisha Itsinda ry'Ahantu mu Gihugu Hose" data-zu="Ukuhlolwa Kwendlela Yeqoqo Ezweni Lonke" data-xh="Uvavanyo Lwendlela Yeqela Kwilizwe Lonke" data-ur="ملک بھر میں کلسٹر ڈرائیو ٹیسٹنگ" data-fr="Tests de terrain par grappe à l'échelle nationale" data-es="Pruebas de Campo por Clúster a Nivel Nacional" data-pt="Testes de Campo em Cluster em Todo o País" data-zh="全国范围集群路测">Nationwide Cluster Drive Testing</li><li data-sw="Uboreshaji Nchini Tanzania Nzima" data-ja="タンザニア全土での最適化" data-ko="탄자니아 전역 최적화" data-ar="التحسين في جميع أنحاء تنزانيا" data-rw="Kunoza mu Tanzaniya Yose" data-zu="Ukuthuthukiswa e-Tanzania Yonke" data-xh="Uphuculo e-Tanzania Yonke" data-ur="پورے تنزانیہ میں آپٹیمائزیشن" data-fr="Optimisation à travers la Tanzanie" data-es="Optimización en toda Tanzania" data-pt="Otimização em toda a Tanzânia" data-zh="坦桑尼亚全境优化">Optimization Across Tanzania</li><li data-sw="Uboreshaji wa Uzoefu wa Mteja" data-ja="顧客体験の向上" data-ko="고객 경험 개선" data-ar="تحسين تجربة العميل" data-rw="Kunoza Uburambe bw'Umukiriya" data-zu="Ukuthuthukiswa Kwesipiliyoni Yekhasimende" data-xh="Uphuculo Lwamava Omthengi" data-ur="کسٹمر تجربے میں بہتری" data-fr="Amélioration de l'expérience client" data-es="Mejora de la Experiencia del Cliente" data-pt="Melhoria da Experiência do Cliente" data-zh="客户体验提升">Customer Experience Improvement</li></ul>
 </div>
 <div class="proj-item">
@@ -1560,9 +2194,27 @@ RAWASEN
 <h2 data-sw="Muunganiko wa Njia: Uhandisi wa RF + Uendelezaji wa Programu" data-ja="キャリアアグリゲーション：RFエンジニアリング＋ソフトウェア開発" data-ko="캐리어 어그리게이션: RF 엔지니어링 + 소프트웨어 개발" data-ar="تجميع الحاملات: هندسة الترددات اللاسلكية + تطوير البرمجيات" data-rw="Guhuza Inzira: Ubwubatsi bwa RF + Iterambere rya Porogaramu" data-zu="Ukuhlangana Kwezindlela: Ubunjiniyela be-RF + Ukuthuthukiswa Kwesofthiwe" data-xh="Umanyano Lweendlela: Ubunjineli be-RF + Uphuhliso lweSoftware" data-ur="کیریئر ایگریگیشن: RF انجینئرنگ + سافٹ ویئر ڈیولپمنٹ" data-fr="Agrégation de Porteuses : Ingénierie RF + Développement Logiciel" data-es="Agregación de Portadoras: Ingeniería RF + Desarrollo de Software" data-pt="Agregação de Portadoras: Engenharia RF + Desenvolvimento de Software" data-zh="载波聚合:射频工程 + 软件开发">Carrier Aggregation: RF Engineering + Software Development</h2>
 <p data-sw="Katika mawasiliano, muunganiko wa njia (carrier aggregation) huchanganya njia kadhaa kwa wakati mmoja kupata uwezo zaidi — hakuna muunganiko unaokatika, ni kasi zaidi tu. Hii ndiyo sura hii ya safari yangu." data-ja="通信業界において、キャリアアグリゲーションは複数の帯域を同時に組み合わせて容量を増やす技術です — 接続が途切れることはなく、スループットが向上するだけです。これが私のキャリアのこの章です。" data-ko="통신 분야에서 캐리어 어그리게이션은 여러 대역을 동시에 결합하여 더 큰 용량을 확보하는 기술입니다 — 연결이 끊기지 않고 처리량만 증가합니다. 이것이 제 여정의 이 장입니다." data-ar="في مجال الاتصالات، يجمع تجميع الحاملات (Carrier Aggregation) عدة نطاقات في وقت واحد للحصول على سعة أكبر — دون انقطاع الاتصال، بل بسرعة أعلى فقط. هذا هو هذا الفصل من رحلتي." data-rw="Mu itumanaho, guhuza inzira (carrier aggregation) bihuza inzira nyinshi icyarimwe kugira ngo habeho ubushobozi bwinshi — nta guhuza guhagarara, ni umuvuduko gusa. Iki ni ikigabane cy'urugendo rwanjye." data-zu="Kwezocingo, ukuhlangana kwezindlela (carrier aggregation) kuhlanganisa amabhendi amaningi ngesikhathi esisodwa ukuze kutholakale umthamo owengeziwe — akukho ukuxhumana okuwohlokayo, kuphela ijubane elengeziwe. Lesi yisahluko sami samanje." data-xh="Kunxibelelwano, umanyano lweendlela (carrier aggregation) ludibanisa iibhendi ezininzi ngexesha elinye ukufumana umthamo owongezelelweyo — akukho monxulumano upheleyo, sisantya nje esongezelelweyo. Esi sisahluko sohambo lwam." data-ur="ٹیلی کام میں، کیریئر ایگریگیشن ایک ساتھ متعدد بینڈز کو ملا کر زیادہ صلاحیت فراہم کرتا ہے — کوئی کنکشن نہیں ٹوٹتا، بس زیادہ تھرو پُٹ ملتا ہے۔ یہی میرے سفر کا یہ باب ہے۔" data-fr="En télécoms, l'agrégation de porteuses combine plusieurs bandes à la fois pour plus de capacité — aucune connexion perdue, juste plus de débit. C'est ce chapitre-là." data-es="En telecomunicaciones, la agregación de portadoras combina varias bandas a la vez para obtener más capacidad: sin conexión perdida, solo más rendimiento. Ese es este capítulo." data-pt="Em telecomunicações, a agregação de portadoras combina várias bandas ao mesmo tempo para mais capacidade — nenhuma conexão perdida, apenas mais throughput. Este é esse capítulo." data-zh="在电信领域,载波聚合技术可同时结合多个频段以获得更大容量——不会掉线,只会带来更高的吞吐量。这正是我职业生涯的这一篇章。">In telecom, carrier aggregation combines multiple bands at once for more capacity — no dropped connection, just more throughput. That's this chapter.</p>
 </div>
-<div class="handover-track">
-<div class="node active"><div class="dot"></div><div class="node-label">CARRIER 1</div><div class="node-title" data-sw="Uhandisi wa RF, unaoendelea" data-ja="RFエンジニアリング、継続中" data-ko="RF 엔지니어링, 진행 중" data-ar="هندسة الترددات اللاسلكية، مستمرة" data-rw="Ubwubatsi bwa RF, burakomeje" data-zu="Ubunjiniyela be-RF, oluqhubekayo" data-xh="Ubunjineli be-RF, oluqhubekayo" data-ur="RF انجینئرنگ، جاری ہے" data-fr="Ingénierie RF, en continu" data-es="Ingeniería RF, en curso" data-pt="Engenharia RF, em andamento" data-zh="射频工程,持续进行中">RF engineering, ongoing</div></div>
-<div class="node active"><div class="dot"></div><div class="node-label">CARRIER 2</div><div class="node-title" data-sw="Misingi ya Python" data-ja="Pythonの基礎" data-ko="파이썬 기초" data-ar="أساسيات بايثون" data-rw="Ibanze bya Python" data-zu="Izisekelo ze-Python" data-xh="Izisekelo ze-Python" data-ur="پائتھون کی بنیادی باتیں" data-fr="Fondamentaux de Python" data-es="Fundamentos de Python" data-pt="Fundamentos de Python" data-zh="Python基础">Python fundamentals</div></div>
+<div class="handover-track ca-track">
+<div class="node active ca-cc ca-rf">
+<div class="ca-head"><span class="dot"></span><div class="node-label">CARRIER 1</div><span class="ca-badge">PCC</span></div>
+<div class="node-title" data-sw="Uhandisi wa RF, unaoendelea" data-ja="RFエンジニアリング、継続中" data-ko="RF 엔지니어링, 진행 중" data-ar="هندسة الترددات اللاسلكية، مستمرة" data-rw="Ubwubatsi bwa RF, burakomeje" data-zu="Ubunjiniyela be-RF, oluqhubekayo" data-xh="Ubunjineli be-RF, oluqhubekayo" data-ur="RF انجینئرنگ، جاری ہے" data-fr="Ingénierie RF, en continu" data-es="Ingeniería RF, en curso" data-pt="Engenharia RF, em andamento" data-zh="射频工程,持续进行中">RF engineering, ongoing</div>
+<div class="ca-bar"><i></i></div>
+<div class="ca-meta"><span>Primary</span><b>100%</b></div>
+</div>
+<div class="ca-op" aria-hidden="true">+</div>
+<div class="node active ca-cc ca-sw">
+<div class="ca-head"><span class="dot"></span><div class="node-label">CARRIER 2</div><span class="ca-badge">SCC</span></div>
+<div class="node-title" data-sw="Misingi ya Python" data-ja="Pythonの基礎" data-ko="파이썬 기초" data-ar="أساسيات بايثون" data-rw="Ibanze bya Python" data-zu="Izisekelo ze-Python" data-xh="Izisekelo ze-Python" data-ur="پائتھون کی بنیادی باتیں" data-fr="Fondamentaux de Python" data-es="Fundamentos de Python" data-pt="Fundamentos de Python" data-zh="Python基础">Python fundamentals</div>
+<div class="ca-bar"><i></i></div>
+<div class="ca-meta"><span>Secondary</span><b>Ramping up</b></div>
+</div>
+<div class="ca-op" aria-hidden="true">=</div>
+<div class="ca-sum">
+<div class="ca-head"><span class="dot"></span><div class="node-label">AGGREGATED</div><span class="ca-badge">CA</span></div>
+<div class="node-title">RF + Software</div>
+<div class="ca-bar"><i></i><i></i></div>
+<div class="ca-meta"><span>Throughput</span><b>↑ More capacity</b></div>
+</div>
 </div>
 <div class="handover-note" data-sw="Kwa sasa niko kwenye <code>main</code> — ninajiendeleza katika uhandisi wa programu kupitia Python, CS50P, na miradi ya vitendo huku nikiendelea na uhandisi wa RF kwa muda wote. Lengo ni kutengeneza zana bunifu zinazoboresha uendeshaji wa mawasiliano kupitia mifumo ya kiotomatiki na uchambuzi wa takwimu." data-ja="現在は<code>main</code>ブランチにいます — フルタイムでRFエンジニアリングを続けながら、Python、CS50P、実践的なプロジェクトを通じてソフトウェアエンジニアリングへと領域を広げています。目標は、自動化とデータ分析を通じて通信業務を改善するインテリジェントなツールを構築することです。" data-ko="현재 <code>main</code> 브랜치에 있습니다 — 풀타임 RF 엔지니어링을 계속하면서 Python, CS50P, 실전 프로젝트를 통해 소프트웨어 엔지니어링으로 영역을 확장하고 있습니다. 목표는 자동화와 데이터 분석을 통해 통신 운영을 개선하는 지능형 도구를 만드는 것입니다." data-ar="أنا حاليًا على <code>main</code> — أوسّع مهاراتي في هندسة البرمجيات عبر بايثون ودورة CS50P والمشاريع العملية، مع الاستمرار في هندسة الترددات اللاسلكية بدوام كامل. الهدف هو بناء أدوات ذكية تحسّن عمليات الاتصالات من خلال الأتمتة وتحليل البيانات." data-rw="Ubu ndi kuri <code>main</code> — niteza imbere mu bwubatsi bwa porogaramu binyuze muri Python, CS50P, n'imishinga y'ibikorwa mu gihe nkomeza ubwubatsi bwa RF igihe cyose. Intego ni gukora ibikoresho bishya bunoza imikorere y'itumanaho binyuze muri sisitemu zikora ubwazo n'isesengura ry'imibare." data-zu="Njengamanje ngise <code>main</code> — ngizithuthukisa ebunjiniyeleni bezinhlelo nge-Python, i-CS50P, namaphrojekthi ezandla ngenkathi ngiqhubeka nobunjiniyela be-RF ngokugcwele. Umgomo ukudala amathuluzi ahlakaniphile athuthukisa ukusebenza kocingo ngezinhlelo ezizenzakalelayo nokuhlaziywa kwedatha." data-xh="Okwangoku ndikwi <code>main</code> — ndiziphuhlisa kubunjineli bezinhlelo nge-Python, i-CS50P, kunye neeprojekthi zezandla ngeliya ndiqhubeka nobunjineli be-RF ngokupheleleyo. Injongo kukwenza izixhobo ezihlakaniphileyo eziphucula ukusebenza konxibelelwano ngeenkqubo ezizenzekelayo nohlalutyo lwedatha." data-ur="فی الحال میں <code>main</code> پر ہوں — مکمل وقت RF انجینئرنگ جاری رکھتے ہوئے Python، CS50P، اور عملی منصوبوں کے ذریعے سافٹ ویئر انجینئرنگ میں توسیع کر رہا ہوں۔ مقصد ایسے ذہین اوزار بنانا ہے جو آٹومیشن اور ڈیٹا تجزیہ کے ذریعے ٹیلی کام آپریشنز کو بہتر بنائیں۔" data-fr="Actuellement sur <code>main</code> — j'élargis mes compétences vers le génie logiciel à travers Python, CS50P et des projets pratiques, tout en continuant l'ingénierie RF à temps plein. L'objectif est de créer des outils intelligents qui améliorent les opérations télécoms grâce à l'automatisation et à l'analyse de données." data-es="Actualmente en <code>main</code> — ampliando mis habilidades hacia la ingeniería de software a través de Python, CS50P y proyectos prácticos, mientras continúo con la ingeniería RF a tiempo completo. El objetivo es crear herramientas inteligentes que mejoren las operaciones de telecomunicaciones mediante la automatización y el análisis de datos." data-pt="Atualmente em <code>main</code> — expandindo para a engenharia de software através de Python, CS50P e projetos práticos, enquanto continuo com a engenharia RF em tempo integral. O objetivo é construir ferramentas inteligentes que melhorem as operações de telecomunicações através de automação e análise de dados." data-zh="目前正在 <code>main</code> 分支上——通过Python、CS50P课程及实践项目拓展至软件工程领域,同时继续全职从事射频工程工作。目标是构建智能工具,通过自动化与数据分析来改善电信运营。">Currently on <code>main</code> — expanding into software engineering through Python, CS50P, and hands-on projects while continuing full-time RF engineering. The goal is to build intelligent tools that improve telecom operations through automation and data analysis.</div>
 </section>
@@ -1593,33 +2245,6 @@ RAWASEN
 </div>
 </section>
 
-<section class="gallery" id="gallery">
-<div class="section-head">
-<div class="eyebrow" data-sw="Picha" data-ja="ギャラリー" data-ko="갤러리" data-ar="معرض الصور" data-rw="Amafoto" data-zu="Igalari" data-xh="Igalari" data-ur="گیلری" data-fr="Galerie" data-es="Galería" data-pt="Galeria" data-zh="相册">Gallery</div>
-<h2 data-sw="Maisha ya Kazi Uwandani" data-ja="現場での日々" data-ko="현장에서의 일상" data-ar="الحياة في الميدان" data-rw="Ubuzima bw'Akazi ko Hanze" data-zu="Impilo Ensimini" data-xh="Ubomi Entsimini" data-ur="میدان کی زندگی" data-fr="La Vie sur le Terrain" data-es="La Vida en Campo" data-pt="A Vida no Campo" data-zh="现场生活">Life in the Field</h2>
-<p data-sw="Matukio kutoka drive test, ziara za site, kazi za ufungaji na uandishi wa programu nikiwa safarini barani Afrika." data-ja="アフリカ各地でのドライブテスト、サイト訪問、設置作業、移動中のソフトウェア開発の一コマ。" data-ko="아프리카 전역의 드라이브 테스트, 현장 방문, 설치 작업, 이동 중 소프트웨어 개발의 순간들." data-ar="لقطات من اختبارات الطرق وزيارات المواقع وأعمال التركيب وتطوير البرمجيات أثناء التنقل في أنحاء أفريقيا." data-rw="Amafoto ya drive test, gusura ibibanza, imirimo yo gushyiraho n'ikorwa rya porogaramu mu ngendo muri Afurika." data-zu="Izikhathi ezivela ku-drive test, ekuvakasheni amasayithi, ekufakweni nasekwakheni isofthiwe ngisohambweni e-Afrika." data-xh="Imizuzu evela kwi-drive test, ekutyeleleni iindawo, ekufakweni nasekwakheni isoftware ndisendleleni eAfrika." data-ur="افریقہ بھر میں ڈرائیو ٹیسٹ، سائٹ وزٹس، انسٹالیشن اور سفر کے دوران سافٹ ویئر بنانے کے لمحات۔" data-fr="Des moments de drive tests, de visites de sites, d’installations et de développement logiciel sur la route à travers l’Afrique." data-es="Momentos de drive tests, visitas a sitios, instalaciones y desarrollo de software en ruta por África." data-pt="Momentos de drive tests, visitas a sites, instalações e desenvolvimento de software na estrada pela África." data-zh="在非洲各地路测、站点巡检、设备安装以及途中开发软件的瞬间。">Moments from drive tests, site visits, installations and building software on the road across Africa.</p>
-</div>
-<div class="gal-filters"><button type="button" class="gal-filter active" data-filter="all" data-sw="Zote" data-ja="すべて" data-ko="전체" data-ar="الكل" data-rw="Byose" data-zu="Konke" data-xh="Zonke" data-ur="سب" data-fr="Tout" data-es="Todo" data-pt="Tudo" data-zh="全部">All</button><button type="button" class="gal-filter" data-filter="dt" data-sw="Drive Test" data-ja="Drive Test" data-ko="Drive Test" data-ar="Drive Test" data-rw="Drive Test" data-zu="Drive Test" data-xh="Drive Test" data-ur="Drive Test" data-fr="Drive Test" data-es="Drive Test" data-pt="Drive Test" data-zh="Drive Test">Drive Test</button><button type="button" class="gal-filter" data-filter="install" data-sw="Ufungaji" data-ja="設置" data-ko="설치" data-ar="التركيب" data-rw="Gushyiraho" data-zu="Ukufaka" data-xh="Ukufakwa" data-ur="انسٹالیشن" data-fr="Installation" data-es="Instalación" data-pt="Instalação" data-zh="安装">Installation</button><button type="button" class="gal-filter" data-filter="site" data-sw="Site" data-ja="現場" data-ko="현장" data-ar="في الموقع" data-rw="Ku Kibanza" data-zu="Esayithini" data-xh="Kwindawo" data-ur="سائٹ پر" data-fr="Sur Site" data-es="En Sitio" data-pt="Em Campo" data-zh="现场">On Site</button><button type="button" class="gal-filter" data-filter="soft" data-sw="Programu" data-ja="ソフトウェア" data-ko="소프트웨어" data-ar="البرمجيات" data-rw="Porogaramu" data-zu="Isofthiwe" data-xh="Isoftware" data-ur="سافٹ ویئر" data-fr="Logiciel" data-es="Software" data-pt="Software" data-zh="软件">Software</button></div>
-<div class="gal-grid">
-<button type="button" class="gal-item" data-cat="install" data-type="image" data-src="gallery/g16.jpg" data-caption="Nokia BNG project – Maktech"><img src="gallery/g16-t.jpg" alt="Nokia BNG project – Maktech" loading="lazy"><span class="gal-cap">Nokia BNG project – Maktech</span></button>
-<button type="button" class="gal-item" data-cat="dt" data-type="image" data-src="gallery/g09.jpg" data-caption="Four-UE drive test in the rain"><img src="gallery/g09-t.jpg" alt="Four-UE drive test in the rain" loading="lazy"><span class="gal-cap">Four-UE drive test in the rain</span></button>
-<button type="button" class="gal-item is-video" data-cat="dt" data-type="video" data-src="gallery/v01.mp4" data-caption="Night drive test – live RSRP logging"><img src="gallery/v01-poster.jpg" alt="Night drive test – live RSRP logging" loading="lazy"><span class="gal-play" aria-hidden="true"></span><span class="gal-cap">Night drive test – live RSRP logging</span></button>
-<button type="button" class="gal-item" data-cat="install" data-type="image" data-src="gallery/g15.jpg" data-caption="Data centre installation – Nokia / Maktech"><img src="gallery/g15-t.jpg" alt="Data centre installation – Nokia / Maktech" loading="lazy"><span class="gal-cap">Data centre installation – Nokia / Maktech</span></button>
-<button type="button" class="gal-item" data-cat="dt" data-type="image" data-src="gallery/g05.jpg" data-caption="Live logging with TEMS Investigation"><img src="gallery/g05-t.jpg" alt="Live logging with TEMS Investigation" loading="lazy"><span class="gal-cap">Live logging with TEMS Investigation</span></button>
-<button type="button" class="gal-item" data-cat="site" data-type="image" data-src="gallery/g04.jpg" data-caption="Site visit"><img src="gallery/g04-t.jpg" alt="Site visit" loading="lazy"><span class="gal-cap">Site visit</span></button>
-<button type="button" class="gal-item" data-cat="dt" data-type="image" data-src="gallery/g12.jpg" data-caption="12-phone drive test rig"><img src="gallery/g12-t.jpg" alt="12-phone drive test rig" loading="lazy"><span class="gal-cap">12-phone drive test rig</span></button>
-<button type="button" class="gal-item" data-cat="dt" data-type="image" data-src="gallery/g01.jpg" data-caption="Drive test at a hilltop site"><img src="gallery/g01-t.jpg" alt="Drive test at a hilltop site" loading="lazy"><span class="gal-cap">Drive test at a hilltop site</span></button>
-<button type="button" class="gal-item" data-cat="dt" data-type="image" data-src="gallery/g07.jpg" data-caption="Single site verification under the tower"><img src="gallery/g07-t.jpg" alt="Single site verification under the tower" loading="lazy"><span class="gal-cap">Single site verification under the tower</span></button>
-<button type="button" class="gal-item" data-cat="install" data-type="image" data-src="gallery/g14.jpg" data-caption="Ready for site work"><img src="gallery/g14-t.jpg" alt="Ready for site work" loading="lazy"><span class="gal-cap">Ready for site work</span></button>
-<button type="button" class="gal-item" data-cat="soft" data-type="image" data-src="gallery/g11.jpg" data-caption="Coding this website between drives"><img src="gallery/g11-t.jpg" alt="Coding this website between drives" loading="lazy"><span class="gal-cap">Coding this website between drives</span></button>
-<button type="button" class="gal-item" data-cat="dt" data-type="image" data-src="gallery/g02.jpg" data-caption="On the road with the drive test team"><img src="gallery/g02-t.jpg" alt="On the road with the drive test team" loading="lazy"><span class="gal-cap">On the road with the drive test team</span></button>
-<button type="button" class="gal-item" data-cat="site" data-type="image" data-src="gallery/g08.jpg" data-caption="Field team on site"><img src="gallery/g08-t.jpg" alt="Field team on site" loading="lazy"><span class="gal-cap">Field team on site</span></button>
-<button type="button" class="gal-item" data-cat="dt" data-type="image" data-src="gallery/g06.jpg" data-caption="Multi-device drive test setup"><img src="gallery/g06-t.jpg" alt="Multi-device drive test setup" loading="lazy"><span class="gal-cap">Multi-device drive test setup</span></button>
-<button type="button" class="gal-item" data-cat="site" data-type="image" data-src="gallery/g03.jpg" data-caption="Solar-powered rural site"><img src="gallery/g03-t.jpg" alt="Solar-powered rural site" loading="lazy"><span class="gal-cap">Solar-powered rural site</span></button>
-<button type="button" class="gal-item" data-cat="site" data-type="image" data-src="gallery/g10.jpg" data-caption="On site"><img src="gallery/g10-t.jpg" alt="On site" loading="lazy"><span class="gal-cap">On site</span></button>
-<button type="button" class="gal-item" data-cat="soft" data-type="image" data-src="gallery/g13.jpg" data-caption="Working remotely on the road"><img src="gallery/g13-t.jpg" alt="Working remotely on the road" loading="lazy"><span class="gal-cap">Working remotely on the road</span></button>
-</div>
-</section>
 <section class="hobbies" id="hobbies">
 <div class="section-head">
 <div class="eyebrow" data-sw="Nje ya Kazi" data-ja="仕事の外で" data-ko="일 너머의 삶" data-ar="خارج العمل" data-rw="Hanze y&#x27;Akazi" data-zu="Ngale Komsebenzi" data-xh="Ngaphandle Komsebenzi" data-ur="کام سے ہٹ کر" data-fr="Hors du travail" data-es="Más allá del trabajo" data-pt="Além do trabalho" data-zh="工作之外">Beyond Work</div>
@@ -1726,6 +2351,26 @@ document.addEventListener('keydown', function(e){
 });
 </script>
 
+<div class="id-modal-overlay" id="tpModal">
+<div class="id-card id-card-photo-mode">
+<button type="button" class="id-card-close" onclick="document.getElementById('tpModal').classList.remove('open')">✕</button>
+<img src="talkpool-id-card.jpg" alt="Rawasen Munisi — Talkpool Network Services ID (Oct 2022 – Mar 2023)" class="id-card-real-img">
+</div>
+</div>
+<script>
+document.getElementById('tpModal').addEventListener('click', function(e){ if(e.target === this){ this.classList.remove('open'); } });
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ document.getElementById('tpModal').classList.remove('open'); } });
+</script>
+<div class="id-modal-overlay" id="spModal">
+<div class="id-card id-card-photo-mode" style="max-width:min(96vw, 1000px);">
+<button type="button" class="id-card-close" onclick="document.getElementById('spModal').classList.remove('open')">✕</button>
+<img src="vodacom-safety-passport.jpg" alt="Rawasen Munisi — Vodacom / Huawei Safety Passport (Emerald Telecom)" class="id-card-real-img">
+</div>
+</div>
+<script>
+document.getElementById('spModal').addEventListener('click', function(e){ if(e.target === this){ this.classList.remove('open'); } });
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ document.getElementById('spModal').classList.remove('open'); } });
+</script>
 <div class="id-modal-overlay" id="idModal">
 <div class="id-card id-card-photo-mode">
 <button type="button" class="id-card-close" onclick="document.getElementById('idModal').classList.remove('open')">✕</button>
@@ -1946,46 +2591,105 @@ document.addEventListener('keydown', function(e){
   });
 })();
 </script>
-<div class="gal-lightbox" id="galLightbox" aria-hidden="true">
-<button type="button" class="gal-lb-close" aria-label="Close">✕</button>
-<button type="button" class="gal-lb-nav prev" aria-label="Previous">‹</button>
-<figure class="gal-lb-figure"><div class="gal-lb-media"></div><figcaption class="gal-lb-cap"></figcaption></figure>
-<button type="button" class="gal-lb-nav next" aria-label="Next">›</button>
-</div>
+<button type="button" class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg></button>
 <script>
+/* ---- Modern refresh: header state, scroll progress, active link,
+   mobile menu, scroll reveal, back-to-top ---- */
 (function(){
-  var grid=document.querySelector('#gallery .gal-grid'); if(!grid) return;
-  var items=[].slice.call(grid.querySelectorAll('.gal-item'));
-  var filters=[].slice.call(document.querySelectorAll('#gallery .gal-filter'));
-  var lb=document.getElementById('galLightbox'), media=lb.querySelector('.gal-lb-media'), cap=lb.querySelector('.gal-lb-cap');
-  var visible=items.slice(), idx=0, tx=null;
-  filters.forEach(function(f){ f.addEventListener('click',function(){
-    filters.forEach(function(x){x.classList.remove('active');}); f.classList.add('active');
-    var c=f.getAttribute('data-filter');
-    items.forEach(function(it){ it.style.display=(c==='all'||it.getAttribute('data-cat')===c)?'':'none'; });
-    visible=items.filter(function(it){return it.style.display!=='none';});
-  });});
-  function show(i){
-    idx=(i+visible.length)%visible.length; var it=visible[idx];
-    media.innerHTML='';
-    if(it.getAttribute('data-type')==='video'){
-      var v=document.createElement('video'); v.src=it.getAttribute('data-src'); v.poster=it.querySelector('img').src; v.controls=true; v.autoplay=true; v.muted=true; v.playsInline=true; v.loop=true; media.appendChild(v);
-    } else {
-      var im=document.createElement('img'); im.src=it.getAttribute('data-src'); im.alt=it.getAttribute('data-caption'); media.appendChild(im);
-    }
-    cap.textContent=it.getAttribute('data-caption')+'  ·  '+(idx+1)+' / '+visible.length;
+  var header = document.querySelector('header.nav');
+  var progress = document.querySelector('.scroll-progress');
+  var toTop = document.querySelector('.to-top');
+  var burger = document.getElementById('navBurger');
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.links a[href^="#"]'));
+
+  /* Mobile menu */
+  if(burger && header){
+    burger.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = header.classList.toggle('menu-open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    links.forEach(function(a){
+      a.addEventListener('click', function(){
+        header.classList.remove('menu-open');
+        burger.setAttribute('aria-expanded', 'false');
+      });
+    });
+    document.addEventListener('click', function(e){
+      if(header.classList.contains('menu-open') && !header.contains(e.target)){
+        header.classList.remove('menu-open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ header.classList.remove('menu-open'); burger.setAttribute('aria-expanded', 'false'); }
+    });
   }
-  function open(it){ idx=visible.indexOf(it); show(idx); lb.classList.add('open'); lb.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; }
-  function close(){ lb.classList.remove('open'); lb.setAttribute('aria-hidden','true'); media.innerHTML=''; document.body.style.overflow=''; }
-  items.forEach(function(it){ it.addEventListener('click',function(){ open(it); }); });
-  lb.querySelector('.gal-lb-close').addEventListener('click',close);
-  lb.querySelector('.prev').addEventListener('click',function(e){e.stopPropagation(); show(idx-1);});
-  lb.querySelector('.next').addEventListener('click',function(e){e.stopPropagation(); show(idx+1);});
-  lb.addEventListener('click',function(e){ if(e.target===lb||e.target.classList.contains('gal-lb-figure')) close(); });
-  document.addEventListener('keydown',function(e){ if(!lb.classList.contains('open')) return;
-    if(e.key==='Escape') close(); else if(e.key==='ArrowLeft') show(idx-1); else if(e.key==='ArrowRight') show(idx+1); });
-  lb.addEventListener('touchstart',function(e){ tx=e.touches[0].clientX; },{passive:true});
-  lb.addEventListener('touchend',function(e){ if(tx===null) return; var dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>50) show(idx+(dx<0?1:-1)); tx=null; });
+
+  /* Scroll-driven bits */
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    if(progress){ progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')'; }
+    if(header){ header.classList.toggle('scrolled', y > 40); }
+    if(toTop){ toTop.classList.toggle('show', y > 700); }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ requestAnimationFrame(onScroll); ticking = true; }
+  }, { passive:true });
+  onScroll();
+
+  if(toTop){
+    toTop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
+  }
+
+  /* Active nav link (scrollspy) */
+  if('IntersectionObserver' in window && links.length){
+    var map = {};
+    links.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      var sec = document.getElementById(id);
+      if(sec){ map[id] = a; }
+    });
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(!entry.isIntersecting) return;
+        var a = map[entry.target.id];
+        if(!a) return;
+        links.forEach(function(l){ l.classList.remove('active'); });
+        a.classList.add('active');
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    Object.keys(map).forEach(function(id){ spy.observe(document.getElementById(id)); });
+  }
+
+  /* Scroll reveal for cards and section headings */
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce && 'IntersectionObserver' in window){
+    var targets = document.querySelectorAll(
+      '.section-head, .stat-card, .whatido-group, .expertise-card, .mission-card, .band-card, ' +
+      '.roam-table, .proj-item, .cert-card, .handover-track, .handover-note, .contact-card, .contact-card-simple, .about-grid > div'
+    );
+    var rev = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(!entry.isIntersecting) return;
+        var t = entry.target;
+        t.classList.add('revealed');
+        rev.unobserve(t);
+        /* clear the stagger so hover effects respond instantly afterwards */
+        setTimeout(function(){ t.style.transitionDelay = ''; }, 1300);
+      });
+    }, { threshold:0.12, rootMargin:'0px 0px -40px 0px' });
+    targets.forEach(function(el){
+      /* small stagger for siblings in the same grid */
+      var idx = Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.style.transitionDelay = Math.min(idx, 5) * 70 + 'ms';
+      el.classList.add('reveal');
+      rev.observe(el);
+    });
+  }
 })();
 </script>
 </body>
