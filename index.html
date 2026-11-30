@@ -75,15 +75,7 @@
 <link rel="preload" as="image" href="tower-light.webp">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script>
-(function(){try{
-  var q=(location.search.match(/[?&]device=(ios|android|desktop)/)||[])[1];
-  var ua=navigator.userAgent||'';
-  var ios=/iPhone|iPod/.test(ua)||(/iPad/.test(ua))||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1&&window.innerWidth<900);
-  var and=/Android/i.test(ua);
-  var d=q||(ios?'ios':and?'android':'desktop');
-  if(d!=='desktop'&&window.innerWidth>=1100&&!q){d='desktop';}
-  document.documentElement.classList.add('dev-'+d);
-}catch(e){document.documentElement.classList.add('dev-desktop');}})();
+document.documentElement.classList.add('dev-desktop');
 </script>
 <style>
 :root{
@@ -1661,101 +1653,86 @@ html[data-theme="light"] .stat-icon{ color:#0891A8; }
   .roam-docs.empty{ display:none; }
 }
 
-/* =====================================================================
-   DEVICE-AWARE HEADER
-   iPhone  → Dynamic Island (compact black pill, expands on tap)
-   Android → Top bar with a hanging notch showing the current section
-   PC      → Floating glass pill (default above)
-   ===================================================================== */
-.island-status{ display:none; }
-
-/* ---------- iPhone: Dynamic Island ---------- */
-html.dev-ios header.nav{
-  top:calc(env(safe-area-inset-top, 0px) + 8px);
-  left:50%; right:auto; transform:translateX(-50%);
-  width:236px; max-width:calc(100% - 16px);
-  padding:10px 14px 10px 16px; gap:10px;
-  justify-content:flex-start; flex-wrap:wrap; align-items:center;
-  border-radius:999px;
-  background:#000; border:none;
-  box-shadow:0 10px 34px -8px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.04);
-  backdrop-filter:none; -webkit-backdrop-filter:none;
-  cursor:pointer; overflow:hidden;
-  transition:width .55s cubic-bezier(.32,1.35,.45,1), border-radius .45s cubic-bezier(.32,1.2,.45,1), padding .4s ease, top .3s ease;
-}
-html.dev-ios header.nav.scrolled{ top:calc(env(safe-area-inset-top, 0px) + 6px); background:#000; }
-html.dev-ios .nav-mark{ font-size:13px; letter-spacing:0.1em; color:#fff; }
-html.dev-ios .island-status{
-  display:inline-flex; align-items:center; gap:7px; margin-left:auto;
-  font-family:var(--font-mono); font-size:11px; color:#C9F6FB; white-space:nowrap;
-  max-width:120px; overflow:hidden;
-}
-html.dev-ios .island-status i{ width:7px; height:7px; border-radius:50%; background:var(--beacon); box-shadow:0 0 8px var(--beacon); animation:beacon 2s infinite; flex-shrink:0; }
-html.dev-ios .island-status b{ font-weight:500; overflow:hidden; text-overflow:ellipsis; }
-html.dev-ios .nav-actions,
-html.dev-ios nav.links{ display:none !important; }
-html.dev-ios .nav-burger{ display:none !important; }
-
-html.dev-ios header.nav.island-open{
-  width:calc(100% - 16px);
-  border-radius:30px;
-  padding:16px;
-  cursor:default;
-}
-html.dev-ios header.nav.island-open .island-status{ display:none; }
-html.dev-ios header.nav.island-open .nav-actions{ display:flex !important; margin-left:auto; animation:islandIn .4s .12s both; }
-html.dev-ios header.nav.island-open nav.links{
-  display:flex !important; position:static; order:3; width:100%;
-  flex-direction:column; gap:2px; margin-top:10px; padding:8px 0 0;
-  background:none; border:none; border-top:1px solid rgba(255,255,255,0.1); border-radius:0; box-shadow:none;
-  opacity:1; visibility:visible; transform:none;
-  max-height:62vh; overflow-y:auto;
-  animation:islandIn .45s .1s both;
-}
-html.dev-ios header.nav.island-open nav.links a{ padding:12px 14px; font-size:15px; border-radius:14px; color:#C3CBDB; }
-html.dev-ios header.nav.island-open nav.links a.active{ color:#06101F; }
-html.dev-ios .lang-menu{ right:0; left:auto; transform:none; }
-@keyframes islandIn{ from{ opacity:0; transform:scale(.96) translateY(-4px); filter:blur(4px); } to{ opacity:1; transform:none; filter:none; } }
-html.dev-ios .hero{ padding-top:calc(env(safe-area-inset-top, 0px) + 96px); }
-
-/* ---------- Android: top bar + hanging notch ---------- */
-html.dev-android header.nav{
-  top:0; left:0; right:0; transform:none; width:100%;
-  padding:calc(env(safe-area-inset-top, 0px) + 12px) 14px 12px 18px;
-  border-radius:0 0 24px 24px;
-  background:rgba(var(--bg-deep-rgb),0.94);
-  border:1px solid rgba(255,255,255,0.07); border-top:none;
-  box-shadow:0 12px 30px -14px rgba(0,0,0,0.7);
-}
-html.dev-android header.nav.scrolled{ top:0; }
-html.dev-android .island-status{
-  display:inline-flex; align-items:center; gap:7px;
-  position:absolute; top:100%; left:50%; transform:translateX(-50%);
-  margin-top:-1px; padding:4px 14px 6px;
-  background:rgba(var(--bg-deep-rgb),0.94);
-  border:1px solid rgba(255,255,255,0.07); border-top:none;
-  border-radius:0 0 14px 14px;
-  font-family:var(--font-mono); font-size:10.5px; letter-spacing:0.04em; color:#C9F6FB; white-space:nowrap;
-  transition:opacity .2s ease;
-}
-html.dev-android .island-status::before, html.dev-android .island-status::after{
-  content:''; position:absolute; top:0; width:12px; height:12px;
-  background:radial-gradient(circle at 0 100%, transparent 11px, rgba(var(--bg-deep-rgb),0.94) 12px);
-}
-html.dev-android .island-status::before{ left:-12px; }
-html.dev-android .island-status::after{ right:-12px; transform:scaleX(-1); }
-html.dev-android .island-status i{ width:6px; height:6px; border-radius:50%; background:var(--beacon); box-shadow:0 0 6px var(--beacon); }
-html.dev-android header.nav.menu-open .island-status{ opacity:0; pointer-events:none; }
-html.dev-android nav.links{ top:calc(100% + 8px); left:10px; right:10px; border-radius:22px; }
-html.dev-android .hero{ padding-top:calc(env(safe-area-inset-top, 0px) + 110px); }
-
-/* ---------- PC: floating glass pill polish ---------- */
+/* ---------- Header: floating glass pill (all devices) ---------- */
 html.dev-desktop header.nav{ box-shadow:0 10px 40px -12px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,255,255,0.06); }
 html.dev-desktop header.nav:hover{ background:rgba(var(--bg-deep-rgb),0.82); }
+
+/* ---------- Compact header ---------- */
+header.nav{ width:min(1080px, calc(100% - 28px)); padding:6px 8px 6px 18px; top:12px; }
+header.nav.scrolled{ top:8px; }
+.nav-mark{ font-size:13px; }
+.signal-bars{ height:12px; }
+nav.links{ font-size:12px; }
+nav.links a{ padding:6px 10px; }
+.nav-actions{ gap:6px; }
+.theme-toggle, .nav-burger{ width:30px; height:30px; }
+.theme-toggle svg{ width:13px; height:13px; }
+.lang-trigger{ padding:6px 10px; font-size:10.5px; }
+@media (max-width:1280px) and (min-width:1101px){
+  nav.links a{ padding:5px 8px; font-size:11.5px; }
+}
+@media (max-width:1100px){
+  nav.links a{ padding:10px 14px; font-size:14px; }
+  /* pill hugs its content — no empty gap in the middle */
+  header.nav{ width:max-content; max-width:calc(100% - 24px); gap:22px; }
+  nav.links{ left:auto; right:0; width:240px; }
+}
+@media (max-width:860px){
+  header.nav{ padding:5px 6px 5px 14px; top:8px; gap:16px; }
+  .nav-mark{ font-size:12px; gap:6px; }
+  .theme-toggle, .nav-burger{ width:28px; height:28px; }
+  .lang-trigger{ padding:5px 9px; font-size:10px; }
+}
 @media (prefers-reduced-motion: reduce){
   .reveal{ opacity:1 !important; transform:none !important; }
 }
 
+
+/* =====================================================================
+   DESIGN REFRESH — section rhythm + mobile polish
+   ===================================================================== */
+/* 1) Alternating "deep" bands so sections don't blur together */
+#expertise, #installation, #roaming, #projects, #cloudran{
+  background:linear-gradient(180deg, rgba(4,7,16,0.55) 0%, rgba(4,7,16,0.35) 100%);
+  border-top:none;
+}
+#expertise::after, #installation::after, #roaming::after, #projects::after, #cloudran::after{
+  content:''; position:absolute; top:0; left:50%; transform:translateX(-50%);
+  width:min(560px, 70%); height:1px; z-index:3; pointer-events:none;
+  background:linear-gradient(90deg, transparent, var(--cyan), var(--beacon), transparent);
+  box-shadow:0 0 18px 1px rgba(76,217,232,0.45);
+}
+#expertise, #installation, #roaming, #projects, #cloudran{ position:relative; }
+html[data-theme="light"] #expertise, html[data-theme="light"] #installation,
+html[data-theme="light"] #roaming, html[data-theme="light"] #projects, html[data-theme="light"] #cloudran{
+  background:linear-gradient(180deg, rgba(18,23,42,0.05), rgba(18,23,42,0.02));
+}
+/* Centered headings on a few sections to break the left-aligned repetition */
+#bands .section-head, #clients .section-head, #hobbies .section-head, #mission .section-head{
+  text-align:center; margin-left:auto; margin-right:auto; max-width:760px;
+}
+#bands .section-head p, #clients .section-head p, #hobbies .section-head p{ margin-left:auto; margin-right:auto; }
+#bands .section-head .eyebrow, #clients .section-head .eyebrow, #hobbies .section-head .eyebrow{ margin-left:auto; margin-right:auto; }
+/* Bigger, bolder section number feel: thin accent under headings */
+.section-head h2::after{
+  content:''; display:block; width:44px; height:3px; border-radius:3px; margin-top:16px;
+  background:linear-gradient(90deg, var(--cyan), var(--beacon));
+}
+#bands .section-head h2::after, #clients .section-head h2::after, #hobbies .section-head h2::after{ margin-left:auto; margin-right:auto; }
+
+/* 5) Mobile polish */
+@media (max-width:520px){
+  h1.headline{ font-size:clamp(30px, 8.6vw, 38px); line-height:1.06; }
+  .hero{ padding-top:96px; min-height:auto; gap:28px; }
+  .hero-sub{ font-size:15px; line-height:1.6; margin-top:16px; }
+  .hero-cta{ margin-top:22px; gap:10px; }
+  .hero-cta .btn{ padding:12px 20px; font-size:13.5px; }
+  .section-head{ margin-bottom:32px; }
+  .whatido, .bands, .roaming, .clients, .project, .handover, .cloudran, .hobbies{ padding-top:64px; padding-bottom:64px; }
+  .to-top{ width:36px; height:36px; right:12px; bottom:12px; opacity:0; background:rgba(var(--bg-deep-rgb),0.55); }
+  .to-top.show{ opacity:0.75; }
+  .to-top svg{ width:15px; height:15px; }
+}
 </style>
 </head>
 <body>
@@ -1767,7 +1744,6 @@ html.dev-desktop header.nav:hover{ background:rgba(var(--bg-deep-rgb),0.82); }
 <div class="signal-bars"><span></span><span></span><span></span><span></span></div>
 RAWASEN
 </div>
-<span class="island-status" aria-hidden="true"><i></i><b>Live</b></span>
 <nav class="links">
 <a href="#about" data-sw="Kuhusu" data-ja="私について" data-ko="소개" data-ar="نبذة عني" data-rw="Ibyerekeye" data-zu="Mayelana" data-xh="Malunga" data-ur="کے بارے میں" data-fr="À propos" data-es="Acerca de" data-pt="Sobre" data-zh="关于">About</a>
 <a href="#installation" data-sw="Ufungaji" data-ja="設置" data-ko="설치" data-ar="التركيب" data-rw="Gushyiraho" data-zu="Ukufaka" data-xh="Ukufakwa" data-ur="انسٹالیشن" data-fr="Installation" data-es="Instalación" data-pt="Instalação" data-zh="安装">Installation</a>
@@ -1929,7 +1905,6 @@ RAWASEN
 <div class="section-head">
 <div class="eyebrow" data-sw="Ninachofanya" data-ja="私の仕事" data-ko="제가 하는 일" data-ar="ماذا أفعل" data-rw="Ibyo Nkora" data-zu="Engikwenzayo" data-xh="Endikwenzayo" data-ur="میں کیا کرتا ہوں" data-fr="Ce Que Je Fais" data-es="Lo Que Hago" data-pt="O Que Eu Faço" data-zh="我的工作">What I Do</div>
 <h2 data-sw="Mahali Mawasiliano Yanapokutana na Programu" data-ja="通信とコードが出会う場所" data-ko="통신과 코드가 만나는 곳" data-ar="حيث تلتقي الاتصالات بالبرمجة" data-rw="Aho Itumanaho Rihura na Porogaramu" data-zu="Lapho Ucingo Luhlangana Nekhodi" data-xh="Apho Unxibelelwano Ludibana Nekhowudi" data-ur="جہاں ٹیلی کام کوڈ سے ملتا ہے" data-fr="Là où les télécoms rencontrent le code" data-es="Donde las telecomunicaciones se encuentran con el código" data-pt="Onde as telecomunicações encontram o código" data-zh="电信与代码的交汇之处">Where telecom meets code</h2>
-<p data-sw="Habari, mimi ni Rawasen Munisi. Nimebobea katika Uboreshaji wa Mitandao ya RF na Upimaji wa Mitandao (Drive Testing), nikiwa na uzoefu wa zaidi ya miaka 8 wa kutoa suluhisho za mawasiliano kote Afrika. Kuanzia uthibitishaji wa eneo moja (SSV) na uboreshaji wa makundi hadi ufungaji na uzinduzi wa vifaa na Cloud RAN, ninaleta ujuzi wa vitendo wa kazini. Pembeni, najifunza uundaji wa programu na kutengeneza tovuti kwa wateja." data-fr="Bonjour, je suis Rawasen Munisi. Je suis spécialisé en optimisation de réseaux RF et en tests de terrain, avec plus de 8 ans d'expérience dans la fourniture de solutions télécoms à travers l'Afrique. De la vérification de site (SSV) et l'optimisation de clusters à l'installation et la mise en service d'équipements et au Cloud RAN, j'apporte une expertise terrain concrète. En parallèle, j'apprends le développement logiciel et je crée des sites web pour des clients." data-es="Hola, soy Rawasen Munisi. Me especializo en optimización de redes RF y pruebas de campo, con más de 8 años de experiencia ofreciendo soluciones de telecomunicaciones en África. Desde la verificación de sitios (SSV) y la optimización de clústeres hasta la instalación y puesta en marcha de equipos y Cloud RAN, aporto experiencia práctica de campo. Paralelamente, estoy aprendiendo desarrollo de software y creando sitios web para clientes." data-pt="Olá, sou Rawasen Munisi. Sou especializado em otimização de redes RF e testes de campo, com mais de 8 anos de experiência entregando soluções de telecomunicações em toda a África. Da verificação de sites (SSV) e otimização de clusters à instalação e comissionamento de equipamentos e Cloud RAN, trago experiência prática de campo. Paralelamente, estou aprendendo desenvolvimento de software e criando sites para clientes." data-zh="你好，我是 Rawasen Munisi。我专注于RF网络优化与路测，拥有8年以上在非洲各地交付电信解决方案的经验。从单站验证（SSV）、簇优化到设备安装调测以及Cloud RAN，我具备扎实的现场实战经验。同时，我正在学习软件开发，并为客户搭建网站。" data-ja="こんにちは、Rawasen Munisiです。RFネットワーク最適化とドライブテストを専門とし、アフリカ各地で通信ソリューションを提供してきた8年以上の経験があります。単一サイト検証（SSV）やクラスタ最適化から、機器の設置・立ち上げ、Cloud RANまで、現場での実践的な専門性を持っています。並行して、ソフトウェア開発を学びながらお客様のウェブサイトを制作しています。" data-ko="안녕하세요, 저는 Rawasen Munisi입니다. 저는 RF 네트워크 최적화와 드라이브 테스트를 전문으로 하며, 아프리카 전역에서 통신 솔루션을 제공한 8년 이상의 경험이 있습니다. 단일 사이트 검증(SSV)과 클러스터 최적화부터 장비 설치 및 시운전, Cloud RAN까지 현장 실무 전문성을 갖추고 있습니다. 동시에 소프트웨어 개발을 배우며 고객을 위한 웹사이트를 만들고 있습니다." data-ar="مرحبًا، أنا Rawasen Munisi. أتخصص في تحسين شبكات RF واختبارات الطرق، بخبرة تزيد عن 8 سنوات في تقديم حلول الاتصالات في أنحاء أفريقيا. من التحقق من المواقع (SSV) وتحسين المجموعات إلى تركيب المعدات وتشغيلها وCloud RAN، أقدم خبرة ميدانية عملية. وإلى جانب ذلك، أتعلم تطوير البرمجيات وأبني مواقع ويب للعملاء." data-ur="ہیلو، میں Rawasen Munisi ہوں۔ میں RF نیٹ ورک آپٹیمائزیشن اور ڈرائیو ٹیسٹنگ میں مہارت رکھتا ہوں اور افریقہ بھر میں ٹیلی کام حل فراہم کرنے کا 8 سال سے زائد تجربہ رکھتا ہوں۔ سنگل سائٹ ویریفیکیشن اور کلسٹر آپٹیمائزیشن سے لے کر آلات کی انسٹالیشن اور کمیشننگ اور Cloud RAN تک، میں عملی فیلڈ مہارت رکھتا ہوں۔ اس کے ساتھ، میں سافٹ ویئر ڈیولپمنٹ سیکھ رہا ہوں اور کلائنٹس کے لیے ویب سائٹس بنا رہا ہوں۔" data-rw="Muraho, nitwa Rawasen Munisi. Nzobereye mu kunoza imiyoboro ya RF no kwipimisha imiyoboro (Drive Testing), mfite uburambe bw'imyaka irenga 8 mu gutanga ibisubizo by'itumanaho muri Afurika. Kuva ku kwemeza ahantu hamwe (SSV) no kunoza amatsinda kugeza ku gushyiraho no gutangiza ibikoresho na Cloud RAN, nzana ubumenyi ngiro bwo mu kazi. Ku ruhande, ndiga gukora porogaramu kandi nkora imbuga za interineti z'abakiriya." data-zu="Sawubona, ngingu-Rawasen Munisi. Ngikhethekile ekuthuthukisweni kwamanethiwekhi e-RF nokuhlolwa kwendlela (Drive Testing), nginolwazi olungaphezu kweminyaka engu-8 ngiletha izixazululo zezokuxhumana kulo lonke elase-Afrika. Kusukela ekuqinisekisweni kwesayithi elilodwa (SSV) nasekuthuthukisweni kwamaqoqo kuya ekufakweni nasekuqalisweni kwemishini ne-Cloud RAN, ngiletha ulwazi olusebenzayo lwasemsebenzini. Eceleni, ngifunda ukuthuthukisa isofthiwe futhi ngakhela amakhasimende amawebhusayithi." data-xh="Molo, ndinguRawasen Munisi. Ndinobuchule ekuphuculeni iinethiwekhi ze-RF novavanyo lwendlela (Drive Testing), ndinamava angaphezu kweminyaka esi-8 ndinikezela ngezisombululo zonxibelelwano kulo lonke elaseAfrika. Ukususela ekuqinisekiseni indawo enye (SSV) nokuphucula amaqela ukuya ekufakweni nasekuqalisweni kwezixhobo ne-Cloud RAN, ndizisa ubuchule obusebenzayo basemsebenzini. Ecaleni, ndifunda uphuhliso lwesoftware kwaye ndakhela abathengi iiwebhusayithi.">Hello, I am Rawasen Munisi. I specialize in RF Network Optimization and Drive Testing, with more than 8 years of experience delivering telecommunications solutions across Africa. From single site verification and cluster optimization to equipment installation &amp; commissioning and Cloud RAN, I bring hands-on field expertise. On the side, I am learning software development and building websites for clients.</p>
 </div>
 <div class="whatido-grid">
 <div class="whatido-group">
@@ -2123,7 +2098,7 @@ RAWASEN
 <div class="roam-country">Tanzania</div>
 <div class="roam-vendor">Huawei</div>
 <div class="roam-via"><a href="https://www.etelinfra.com/" target="_blank" rel="noopener">ETEL Tanzania</a></div>
-<div class="roam-docs"><button type="button" class="id-badge-btn" onclick="document.getElementById('idModal').classList.add('open')">🪪 <span data-sw="Ona Kitambulisho" data-ja="IDを見る" data-ko="ID 보기" data-ar="عرض البطاقة" data-rw="Reba Ikarita" data-zu="Buka I-ID" data-xh="Jonga I-ID" data-ur="شناختی کارڈ دیکھیں" data-fr="Voir la Carte" data-es="Ver Identificación" data-pt="Ver Identificação" data-zh="查看工作证">View ID</span></button><button type="button" class="id-badge-btn" onclick="document.getElementById('spModal').classList.add('open')">🦺 <span data-sw="Pasipoti ya Usalama">Safety Passport</span></button></div></div>
+<div class="roam-docs"><button type="button" class="id-badge-btn" onclick="document.getElementById('idModal').classList.add('open')">🪪 <span data-sw="Ona Kitambulisho" data-ja="IDを見る" data-ko="ID 보기" data-ar="عرض البطاقة" data-rw="Reba Ikarita" data-zu="Buka I-ID" data-xh="Jonga I-ID" data-ur="شناختی کارڈ دیکھیں" data-fr="Voir la Carte" data-es="Ver Identificación" data-pt="Ver Identificação" data-zh="查看工作证">View ID</span></button></div></div>
 <div class="roam-row">
 <div class="roam-op">MTN</div><div class="roam-country">Rwanda</div><div class="roam-vendor">Ericsson</div>
 <div class="roam-via"><a href="https://linkquestglobal.com/" target="_blank" rel="noopener">LinkQuest</a></div>
@@ -2460,16 +2435,6 @@ document.addEventListener('keydown', function(e){
 document.getElementById('tpModal').addEventListener('click', function(e){ if(e.target === this){ this.classList.remove('open'); } });
 document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ document.getElementById('tpModal').classList.remove('open'); } });
 </script>
-<div class="id-modal-overlay" id="spModal">
-<div class="id-card id-card-photo-mode" style="max-width:min(96vw, 1000px);">
-<button type="button" class="id-card-close" onclick="document.getElementById('spModal').classList.remove('open')">✕</button>
-<img src="vodacom-safety-passport.jpg" alt="Rawasen Munisi — Vodacom / Huawei Safety Passport (Emerald Telecom)" class="id-card-real-img">
-</div>
-</div>
-<script>
-document.getElementById('spModal').addEventListener('click', function(e){ if(e.target === this){ this.classList.remove('open'); } });
-document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ document.getElementById('spModal').classList.remove('open'); } });
-</script>
 <div class="id-modal-overlay" id="idModal">
 <div class="id-card id-card-photo-mode">
 <button type="button" class="id-card-close" onclick="document.getElementById('idModal').classList.remove('open')">✕</button>
@@ -2732,7 +2697,7 @@ document.addEventListener('keydown', function(e){
     var max = document.documentElement.scrollHeight - window.innerHeight;
     if(progress){ progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')'; }
     if(header){ header.classList.toggle('scrolled', y > 40); }
-    if(toTop){ toTop.classList.toggle('show', y > 700); }
+    if(toTop){ toTop.classList.toggle('show', y > 1400); }
     ticking = false;
   }
   window.addEventListener('scroll', function(){
@@ -2789,37 +2754,6 @@ document.addEventListener('keydown', function(e){
       rev.observe(el);
     });
   }
-})();
-</script>
-<script>
-/* ---- Device-aware header: island toggle + live section label ---- */
-(function(){
-  var root=document.documentElement, header=document.querySelector('header.nav');
-  var label=document.querySelector('.island-status b');
-  if(!header||!label) return;
-  var isIOS=root.classList.contains('dev-ios');
-  function current(){
-    var a=document.querySelector('nav.links a.active');
-    var y=window.scrollY||window.pageYOffset;
-    var t=(a&&y>200)?a.textContent.trim():'Live';
-    if(label.textContent!==t) label.textContent=t;
-  }
-  var tk=false;
-  window.addEventListener('scroll',function(){ if(!tk){ tk=true; requestAnimationFrame(function(){ current(); tk=false; }); } },{passive:true});
-  setTimeout(current,400);
-  if(!isIOS) return;
-  header.addEventListener('click',function(e){
-    if(header.classList.contains('island-open')){
-      if(e.target.closest('nav.links a') || e.target.closest('.nav-mark')){ header.classList.remove('island-open'); }
-      return;
-    }
-    if(e.target.closest('.nav-actions')) return;
-    header.classList.add('island-open');
-  });
-  document.addEventListener('click',function(e){
-    if(header.classList.contains('island-open') && !header.contains(e.target)) header.classList.remove('island-open');
-  });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape') header.classList.remove('island-open'); });
 })();
 </script>
 </body>
